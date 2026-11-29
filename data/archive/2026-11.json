@@ -40192,7 +40192,7 @@
         "excerpt": "A hippo calf is born at Longleat Safari Park as part of a European breeding programme."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -40220,7 +40220,7 @@
         "excerpt": "Eric Freeman was a pioneering advocate for local rare breeds on his farm in Gloucestershire."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -41123,7 +41123,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7bcb43d2c51ea9d49277",
@@ -41150,7 +41151,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "02f82584fbcda3ebd120",
@@ -41177,7 +41179,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b5d54d8e22d828ef9145",
@@ -41204,7 +41207,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3bedfc9c4f0458ad3078",
@@ -41212,7 +41216,7 @@
     "category": "U.S.",
     "published_at": "2026-11-28T16:42:51Z",
     "first_seen_at": "2026-11-28T18:57:08.901466Z",
-    "updated_at": "2026-11-28T18:57:08.901466Z",
+    "updated_at": "2026-11-29T00:38:40.825364Z",
     "sources": [
       {
         "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
@@ -41222,6 +41226,15 @@
         "published_at": "2026-11-28T16:42:51Z",
         "primary": false,
         "excerpt": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making materialThere are no indications of elevated lead levels in Iowa’s drinking water following the detonation of the nation’s entire stockpile of lead azide, a chemical used to make explosives, the Environmental Protection Agency (EPA) said on Saturday.On 25 November, military explosive experts detonated degraded lead azide at the Iowa army ammunition plant in Middletown, Iowa. Continue reading..."
+      },
+      {
+        "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-11-28T21:24:22Z",
+        "primary": false,
+        "excerpt": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers."
       }
     ],
     "tier": "brief",
@@ -41231,7 +41244,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7a0f235daac17635309b",
@@ -41258,7 +41272,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7a8cd2d5cf0d2756588f",
@@ -41285,7 +41300,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "db367a35fb282de990d7",
@@ -41312,7 +41328,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bd0ed2699aaa42692176",
@@ -41330,6 +41347,178 @@
         "published_at": "2026-11-28T18:37:22Z",
         "primary": false,
         "excerpt": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe.Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "8d9e8ef60ce0ec83954e",
+    "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+    "category": "Elections",
+    "published_at": "2026-11-28T22:29:03Z",
+    "first_seen_at": "2026-11-29T00:38:40.825364Z",
+    "updated_at": "2026-11-29T00:38:40.825364Z",
+    "sources": [
+      {
+        "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+        "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-11-28T22:29:03Z",
+        "primary": false,
+        "excerpt": "This week alone, Trump appeared to reject the kind of postelection pivot that presidents before him have made. Instead, he recommitted himself to tariffs, tech billionaires, and autocrats, and he did nothing to correct course and respond to the affordability pressures that caused voters to spurn Republicans."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6da2944df8e5f2a5445c",
+    "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+    "category": "U.S.",
+    "published_at": "2026-11-28T22:30:32Z",
+    "first_seen_at": "2026-11-29T00:38:40.825364Z",
+    "updated_at": "2026-11-29T00:38:40.825364Z",
+    "sources": [
+      {
+        "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-28T22:30:32Z",
+        "primary": false,
+        "excerpt": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1a1dee86a60b5fccb8d1",
+    "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+    "category": "U.S.",
+    "published_at": "2026-11-28T22:57:54Z",
+    "first_seen_at": "2026-11-29T00:38:40.825364Z",
+    "updated_at": "2026-11-29T00:38:40.825364Z",
+    "sources": [
+      {
+        "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+        "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-28T22:57:54Z",
+        "primary": false,
+        "excerpt": "Nicole Hockley was still in a fog of grief when she carried a photo of her 6-year-old son Dylan to the Connecticut Capitol. The image of his bright blue eyes and sweep of brown hair was marked with the year he was born and the year he was killed by shots from an AR-15-style rifle."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d12a3b811f92da25a127",
+    "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+    "category": "World",
+    "published_at": "2026-11-28T22:24:42Z",
+    "first_seen_at": "2026-11-29T00:38:40.825364Z",
+    "updated_at": "2026-11-29T00:38:40.825364Z",
+    "sources": [
+      {
+        "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-11-28T22:24:42Z",
+        "primary": false,
+        "excerpt": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "addc74eca72deb2dc841",
+    "title": "Video shows what could be oil rising from SS United States",
+    "category": "Outdoors",
+    "published_at": "2026-11-28T22:28:41Z",
+    "first_seen_at": "2026-11-29T00:38:40.825364Z",
+    "updated_at": "2026-11-29T00:38:40.825364Z",
+    "sources": [
+      {
+        "title": "Video shows what could be oil rising from SS United States",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6054099/video-shows-what-could-be-oil-rising-from-ss-united-states",
+        "publisher": "NPR",
+        "category": "Outdoors",
+        "published_at": "2026-11-28T22:28:41Z",
+        "primary": false,
+        "excerpt": "After being sunk as a tourist destination and home for marine life, divers captured video showing what looked like some oil leaking from the SS United States."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4de8d8258c608ac9109f",
+    "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+    "category": "Outdoors",
+    "published_at": "2026-11-28T21:47:53Z",
+    "first_seen_at": "2026-11-29T00:38:40.825364Z",
+    "updated_at": "2026-11-29T00:38:40.825364Z",
+    "sources": [
+      {
+        "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+        "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-11-28T21:47:53Z",
+        "primary": false,
+        "excerpt": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rainRivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.The increased flooding, which stretched along the Pacific coast from Ecuador’s border with Colombia into northern Peru, came after weeks of heavy rain fuelled by a particularly powerful El Niño. Continue reading..."
+      },
+      {
+        "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+        "url": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-28T21:41:52Z",
+        "primary": false,
+        "excerpt": "Along these normally dry coasts, the downpours have killed at least 34 people in Ecuador since late August, according to the country's risk management agency. Two died Friday when a mudslide crashed into their homes."
       }
     ],
     "tier": "second",
