@@ -40164,7 +40164,7 @@
         "excerpt": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -41321,7 +41321,7 @@
         "excerpt": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolvedBelgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the original terms of the planning permission did not have approval.“Inspectors visited the site and observed that the building was almost finished, with the structural work completed, even though the permit had been refused,” Raphaël Stokis, a Wallonia regional official, told the public broadcaster RTBF. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -41349,7 +41349,7 @@
         "excerpt": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe.Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -41384,7 +41384,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6da2944df8e5f2a5445c",
@@ -41411,7 +41412,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1a1dee86a60b5fccb8d1",
@@ -41438,7 +41440,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d12a3b811f92da25a127",
@@ -41465,7 +41468,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "addc74eca72deb2dc841",
@@ -41492,7 +41496,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4de8d8258c608ac9109f",
@@ -41521,7 +41526,926 @@
         "excerpt": "Along these normally dry coasts, the downpours have killed at least 34 people in Ecuador since late August, according to the country's risk management agency. Two died Friday when a mudslide crashed into their homes."
       }
     ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "9ec8b9a8c02a1aaf4824",
+    "title": "Beach Boys co-founder Mike Love dies aged 85",
+    "category": "U.S.",
+    "published_at": "2026-11-29T06:29:30Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Beach Boys co-founder Mike Love dies aged 85",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-29T06:29:30Z",
+        "primary": false,
+        "excerpt": "Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fdb7b029a036ddfbcd70",
+    "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
+    "category": "Outdoors",
+    "published_at": "2026-11-29T08:00:04Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
+        "url": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-11-29T08:00:04Z",
+        "primary": false,
+        "excerpt": "Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030A fund set up after Sir David Attenborough’s revelations of marine pollution shocked the UK appears to be facing a £200m cut, the Guardian has learned.The Blue Planet Fund was set up in 2021, at the G7 summit held in Cornwall, in recognition of the impact of the naturalist’s work in his Blue Planet 2 series, which in 2017 provoked public outcry when it showed how plastic pollution and overfishing were destroying marine life. Continue reading..."
+      }
+    ],
     "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "747174c3457a2bba99e7",
+    "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+    "category": "Technology",
+    "published_at": "2026-11-29T08:00:03Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+        "url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-11-29T08:00:03Z",
+        "primary": false,
+        "excerpt": "Many are returning to Leonida’s violent underworld with less spare time and more worries about its family-unfriendly themesAfter putting his kids to bed last Thursday, Chris Ailey went on a crime spree. He nicked a van and slammed it into a street corner before hopping on a speedboat to collect a shipment of drugs. Though it was a wild night, it was soon time for bed. The school run was in a few hours’ time. The 48-year-old was joined by many other middle-aged gamers coming out of retirement to wreak havoc on Leonida, Grand Theft Auto VI’s fictional take on Florida.As the world has gone wild f"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e26e152631aebe16b3f1",
+    "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+    "category": "Science",
+    "published_at": "2026-11-29T07:00:03Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+        "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-11-29T07:00:03Z",
+        "primary": false,
+        "excerpt": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into spaceEuropean leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme.Ministers will meet in Rome on 15 December to decide whether to give the green light to a programme that will ultimately cost €10bn (£8.4bn) and aim to cut Europe’s dependence on the US for getting astronauts into space. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "29cdd7c68fdbdf41c318",
+    "title": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
+    "category": "Technology",
+    "published_at": "2026-11-29T06:00:03Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
+        "url": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-11-29T06:00:03Z",
+        "primary": false,
+        "excerpt": "The experts who treat gambling and substance misuse are increasingly seeing online shopping addicts, too. But fixing the problem isn’t as simple as just deleting the appsOne Monday morning, eight days before I got married, I sat on my bathroom floor staring at my phone, convinced that the success of the wedding depended on whether I bought the Prada patent peep-toes or the Miu Miu wedges with small, triangular crystals. It was 4.30am.Both pairs were secondhand, cost less than £100 and had been stalking me on Vinted, the online marketplace, for more than a fortnight. But as any secondhand shopp"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b6d11add6dede23560d7",
+    "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+    "category": "U.S.",
+    "published_at": "2026-11-28T15:38:03Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+        "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-28T15:38:03Z",
+        "primary": false,
+        "excerpt": "A federal class action, backed by the American Civil Liberties Union, seeks a court order enjoining the Justice Department and Department of Homeland Security from conducting a \"bad-faith investigation\" that violates the anonymous individuals' First Amendment free speech rights."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "11b1dc5da55088537c72",
+    "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+    "category": "U.S.",
+    "published_at": "2026-11-28T12:00:39Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+        "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-11-28T12:00:39Z",
+        "primary": false,
+        "excerpt": "Democrats pledge aggressive investigations into Trump-allied billionaires and how president’s policies have boosted their bottom linesFor an elite circle of Donald Trump billionaire allies who lavished tens of millions of dollars on his campaign, vanity projects and crypto ventures, his second administration has boosted their bottom lines through lax oversight, tax breaks, federal contracts and other perks.But with Democrats winning control of Congress in the midterms, House and Senate investigations are being planned for 2027 into several Maga oligarchs in hi-tech and crypto industries, exami"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7ea881c678ec23a5d159",
+    "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    "category": "World",
+    "published_at": "2026-11-29T02:17:31Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-11-29T02:17:31Z",
+        "primary": false,
+        "excerpt": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a34c4236bcf75c85cc82",
+    "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+    "category": "World",
+    "published_at": "2026-11-28T12:14:49Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+        "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-11-28T12:14:49Z",
+        "primary": false,
+        "excerpt": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of HamasIsraeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said.MSF said Israel had directly struck the clinic, despite the fact that its location was known to the Israeli military and that it was well marked with MSF logos. The organisation denounced the attack and said that with the deaths of the two security guards on Saturday, Israel had killed 17 of its staff members during the war in Gaza. Continue read"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2bc62f8821c2385173aa",
+    "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+    "category": "U.S.",
+    "published_at": "2026-11-29T02:03:19Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-29T02:03:19Z",
+        "primary": false,
+        "excerpt": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "dc87623e3c0f41555ff6",
+    "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake",
+    "category": "U.S.",
+    "published_at": "2026-11-29T02:00:28Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake",
+        "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-11-29T02:00:28Z",
+        "primary": false,
+        "excerpt": "A magnitude 5.0 earthquake hit southern California on Saturday, followed by more than 40 aftershocks."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "30b7a6b41378cae67237",
+    "title": "What are AI chips, and what's so special about Nvidia's?",
+    "category": "U.S.",
+    "published_at": "2026-11-28T21:27:08Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "What are AI chips, and what's so special about Nvidia's?",
+        "url": "https://www.pbs.org/newshour/science/what-are-ai-chips-and-whats-so-special-about-nvidias",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-28T21:27:08Z",
+        "primary": false,
+        "excerpt": "The answer comes down to graphics processing units, or GPUs, and how far they've come from their humble beginnings as sidekicks to computers' main chips: central processing units, or CPUs."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b0ecee0b28db072efe6a",
+    "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+    "category": "U.S.",
+    "published_at": "2026-11-28T20:25:52Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+        "url": "https://www.pbs.org/newshour/science/south-african-citizen-scientists-uncover-hidden-urban-world-with-hotels-for-solitary-bees",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-28T20:25:52Z",
+        "primary": false,
+        "excerpt": "The hive-dwelling managed western honeybee is among the world's best-studied insects, but most of the more than 20,000 bee species known worldwide are solitary, making them harder to locate and monitor."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ff4c5612ba861a866e63",
+    "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+    "category": "U.S.",
+    "published_at": "2026-11-28T19:54:16Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-11-28T19:54:16Z",
+        "primary": false,
+        "excerpt": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9a4b5b0019792d05a1fa",
+    "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+    "category": "U.S.",
+    "published_at": "2026-11-28T14:28:45Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-28T14:28:45Z",
+        "primary": false,
+        "excerpt": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0788c134a18a48a051a5",
+    "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
+    "category": "U.S.",
+    "published_at": "2026-11-28T15:53:36Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
+        "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-28T15:53:36Z",
+        "primary": false,
+        "excerpt": "An airstrike in the Yemeni capital Sanaa early Saturday wounded at least 15 people, according to the Iran-backed Houthis, and another strike in a Red Sea port city ignited a fire at a power plant."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2eb261dd952c4f5a9863",
+    "title": "Perspective: A hero's name lives on",
+    "category": "U.S.",
+    "published_at": "2026-11-28T13:00:00Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Perspective: A hero's name lives on",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-28T13:00:00Z",
+        "primary": false,
+        "excerpt": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "efa3009cdc2b45b4d80d",
+    "title": "UN warns hunger will deepen in the Middle East as war, fuel costs and aid cuts collide",
+    "category": "U.S.",
+    "published_at": "2026-11-28T15:26:26Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "UN warns hunger will deepen in the Middle East as war, fuel costs and aid cuts collide",
+        "url": "https://www.pbs.org/newshour/world/un-warns-hunger-will-deepen-in-the-middle-east-as-war-fuel-costs-and-aid-cuts-collide",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-28T15:26:26Z",
+        "primary": false,
+        "excerpt": "The Food and Agriculture Organization and the World Food Program's Hunger Hotspots report covers December through May 2026. It places Sudan, Yemen, South Sudan, Somalia and northern Nigeria at the highest level of concern."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ffd8fc3e8aabeb880499",
+    "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
+    "category": "U.S.",
+    "published_at": "2026-11-28T12:39:24Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-28T12:39:24Z",
+        "primary": false,
+        "excerpt": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "12ccd3f99b5cd0b9b989",
+    "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+    "category": "U.S.",
+    "published_at": "2026-11-28T11:32:37Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-28T11:32:37Z",
+        "primary": false,
+        "excerpt": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cebe4f26bf4c6916b017",
+    "title": "Michigan’s Chick-fil-A sandwiches go up in smoke after record loss to Ohio State",
+    "category": "U.S.",
+    "published_at": "2026-11-29T02:22:49Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Michigan’s Chick-fil-A sandwiches go up in smoke after record loss to Ohio State",
+        "url": "https://www.theguardian.com/sport/2026/nov/28/michigan-ohio-state-45-0-kyle-whittingham-locker-room-fire",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-11-29T02:22:49Z",
+        "primary": false,
+        "excerpt": "Wolverines suffer worst loss in 122 rivalry meetingsPostgame sandwich warmer catches fire at stadiumKyle Whittingham’s future remains uncertainLeave it to a warming container outside the locker room to encapsulate a nightmare week for Michigan.After the Wolverines suffered their worst loss to Ohio State in 122 meetings of ‘The Game’, the container holding their postgame Chick-fil-A sandwiches caught fire as coach Kyle Whittingham and his players were trying to process a 45-0 drubbing at Ohio Stadium. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "19d49dd756ae35ae2c8d",
+    "title": "Tua Tagovailoa released by Falcons after just three passes thrown for Atlanta",
+    "category": "U.S.",
+    "published_at": "2026-11-28T21:11:53Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Tua Tagovailoa released by Falcons after just three passes thrown for Atlanta",
+        "url": "https://www.theguardian.com/sport/2026/nov/28/atlanta-falcons-release-tua-tagovailoa",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-11-28T21:11:53Z",
+        "primary": false,
+        "excerpt": "Tagovailoa made one appearance for Atlanta this seasonOblique injury kept him out of Atlanta’s season openerQuarterback spent his first six NFL seasons with MiamiTua Tagovailoa’s time with the Atlanta Falcons is over after less than a season.The Falcons released the quarterback on Saturday, a day before their road game against the Minnesota Vikings. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e01629c34664153f5a14",
+    "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
+    "category": "U.S.",
+    "published_at": "2026-11-28T15:20:13Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
+        "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-11-28T15:20:13Z",
+        "primary": false,
+        "excerpt": "New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptionsThe rescheduled Macy’s Thanksgiving Day parade kicked off on Saturday in New York City after severe storms brought heavy rain, winds and flooding that disrupted travel across the country.Bands scheduled to perform in New York rallied to adjust their schedules, hotel stays and travel after the parade was postponed for the first time in its 100-year history. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c80c7a7ad4359ba1dc2a",
+    "title": "The picture-perfect California beach where visitors keep dying",
+    "category": "U.S.",
+    "published_at": "2026-11-28T12:00:40Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "The picture-perfect California beach where visitors keep dying",
+        "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-11-28T12:00:40Z",
+        "primary": false,
+        "excerpt": "The deaths of four people and the disappearance of another in six months have raised questions about Panther beach and what can be done to keep people saferPanther state beach in California looks like something out of a dream: it lies among the coastal coves between Santa Cruz and Half Moon Bay, open directly to the Pacific. Dramatic shale cliffs climb 50ft into the air, while tiny pocket beaches sit between them, pummeled by large waves.In this wild-seeming place, young people flock to escape city life: take pictures, build fires, and have colorful adventures that drip from postcards and Inst"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "78d4406c5a4620505247",
+    "title": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
+    "category": "U.S.",
+    "published_at": "2026-11-28T12:00:39Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
+        "url": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-11-28T12:00:39Z",
+        "primary": false,
+        "excerpt": "Concern that settlement to resolve suit against pair may stymie legal claims that involve child sexual abuse materialAs the clock ticks toward final settlement for a sex-trafficking-related lawsuit against Jeffrey Epstein’s accountant and attorney, some experts are expressing concern that the agreement might stymie survivors’ search for justice in other litigation involving child sexual abuse images.The suit involves Darren Indyke and Richard D Kahn, who for decades worked as Epstein’s personal lawyer and accountant respectively. Both men also serve as executors of Epstein’s estate. Indyke and"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "12ef8c59f72196219cf7",
+    "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+    "category": "Science",
+    "published_at": "2026-11-28T17:30:49Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+        "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-11-28T17:30:49Z",
+        "primary": false,
+        "excerpt": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "12ead7c29904d533c934",
+    "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "category": "Technology",
+    "published_at": "2026-11-28T11:35:34Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-11-28T11:35:34Z",
+        "primary": false,
+        "excerpt": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7be43de7275e3a45827e",
+    "title": "Somali American Uber driver attacked in alleged hate crime has died, says Cair",
+    "category": "World",
+    "published_at": "2026-11-28T21:47:15Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Somali American Uber driver attacked in alleged hate crime has died, says Cair",
+        "url": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-11-28T21:47:15Z",
+        "primary": false,
+        "excerpt": "Mohamed Yusuf passes away in hospital after passenger assaulted him in suburban Minnesota cityThe Somali American Uber driver who was the victim of a brutal attack earlier this month in what his family called a “hate crime” died on Saturday morning at Hennepin County medical center from injuries sustained during the attack, said the Minnesota chapter of the Council on American-Islamic Relations (Cair).Mohamed Yusuf’s cousin told the Somali Brief that the alleged attack took place early on 14 November, after a passenger in Hopkins, a suburban city south-west of Minneapolis, asked Yusuf’s name a"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "af2615e398ecd112c7d6",
+    "title": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
+    "category": "Technology",
+    "published_at": "2026-11-28T12:39:37Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
+        "publisher": "NPR",
+        "category": "Technology",
+        "published_at": "2026-11-28T12:39:37Z",
+        "primary": false,
+        "excerpt": "Jensen Huang, NVIDIA's newly reinstated CEO, will be in Washington, D.C., next week facing tough questions from lawmakers."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "035c1668d39a8ece5f25",
+    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+    "category": "World",
+    "published_at": "2026-11-28T16:00:44Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+        "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-11-28T16:00:44Z",
+        "primary": false,
+        "excerpt": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of optionsThe small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all. The maize is just a few inches tall, and some plots are completely bare.Lidia Molina is nursing her two-and-a-half-year-old daughter, Karla, sitting on a dusty step next to skinny dogs and chickens. “We haven’t planted our maize yet; it"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6860f9ab99f7dd2235e0",
+    "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
+    "category": "Technology",
+    "published_at": "2026-11-28T12:39:26Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
+        "publisher": "NPR",
+        "category": "Technology",
+        "published_at": "2026-11-28T12:39:26Z",
+        "primary": false,
+        "excerpt": "Mathematicians are trying to work out whether AI really has solved a century old problem."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2f05e24f1ba00d3f711a",
+    "title": "US regulators eye kratom as overdose deaths mount",
+    "category": "World",
+    "published_at": "2026-11-28T14:00:41Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "US regulators eye kratom as overdose deaths mount",
+        "url": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-11-28T14:00:41Z",
+        "primary": false,
+        "excerpt": "Kratom advocates say a ‘critical distinction’ should be made between natural and chemically enhanced versions of drugThe US government is paying more attention to kratom after the apparent overdose deaths of young people, but advocates say the synthetic drug hurting people is not the same as the supplement and users should be aware of the difference.But chemical dependency specialists and law enforcement figures warn that the distinction may not be enough to curb an increasing number of fatalities and treatment center admissions for synthetic and semisynthetic kratom derivatives rather than na"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0c1f8a31e59cc9f7f024",
+    "title": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
+    "category": "Technology",
+    "published_at": "2026-11-28T10:00:36Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
+        "url": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-11-28T10:00:36Z",
+        "primary": false,
+        "excerpt": "Monia Indge, 58, who has terminal cancer, escorted from supermarket after staff using FaceWatch technology misidentified herA woman with terminal cancer has been left “traumatised and violated” after being falsely accused of shoplifting and banned from Sainsbury’s by staff using facial recognition technology.Monia Indge, 58, was shopping with her husband in the Walters Yard branch of Sainsbury’s in Bromley on 7 November when she was suddenly told to leave by a member of staff who told her she was “banned for life” from the store. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f749c50e535f4978b2ea",
+    "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+    "category": "Science",
+    "published_at": "2026-11-29T05:05:00Z",
+    "first_seen_at": "2026-11-29T08:46:21.567382Z",
+    "updated_at": "2026-11-29T08:46:21.567382Z",
+    "sources": [
+      {
+        "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+        "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-11-29T05:05:00Z",
+        "primary": true,
+        "excerpt": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark […]"
+      }
+    ],
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
