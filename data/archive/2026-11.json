@@ -41489,7 +41489,7 @@
         "excerpt": "After being sunk as a tourist destination and home for marine life, divers captured video showing what looked like some oil leaking from the SS United States."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -41561,7 +41561,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fdb7b029a036ddfbcd70",
@@ -41588,7 +41589,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "747174c3457a2bba99e7",
@@ -41615,7 +41617,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e26e152631aebe16b3f1",
@@ -41642,7 +41645,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "29cdd7c68fdbdf41c318",
@@ -41669,7 +41673,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b6d11add6dede23560d7",
@@ -41696,7 +41701,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "11b1dc5da55088537c72",
@@ -41723,7 +41729,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7ea881c678ec23a5d159",
@@ -41750,7 +41757,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a34c4236bcf75c85cc82",
@@ -41777,7 +41785,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2bc62f8821c2385173aa",
@@ -41804,7 +41813,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "dc87623e3c0f41555ff6",
@@ -41831,7 +41841,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "30b7a6b41378cae67237",
@@ -41858,7 +41869,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b0ecee0b28db072efe6a",
@@ -41885,7 +41897,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ff4c5612ba861a866e63",
@@ -41912,7 +41925,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9a4b5b0019792d05a1fa",
@@ -41939,7 +41953,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0788c134a18a48a051a5",
@@ -41966,7 +41981,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2eb261dd952c4f5a9863",
@@ -41993,7 +42009,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "efa3009cdc2b45b4d80d",
@@ -42020,7 +42037,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ffd8fc3e8aabeb880499",
@@ -42047,7 +42065,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "12ccd3f99b5cd0b9b989",
@@ -42074,7 +42093,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cebe4f26bf4c6916b017",
@@ -42101,7 +42121,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "19d49dd756ae35ae2c8d",
@@ -42128,7 +42149,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e01629c34664153f5a14",
@@ -42155,7 +42177,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c80c7a7ad4359ba1dc2a",
@@ -42182,7 +42205,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "78d4406c5a4620505247",
@@ -42209,7 +42233,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "12ef8c59f72196219cf7",
@@ -42236,7 +42261,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "12ead7c29904d533c934",
@@ -42263,7 +42289,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7be43de7275e3a45827e",
@@ -42290,7 +42317,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "af2615e398ecd112c7d6",
@@ -42317,7 +42345,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "035c1668d39a8ece5f25",
@@ -42344,7 +42373,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6860f9ab99f7dd2235e0",
@@ -42371,7 +42401,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2f05e24f1ba00d3f711a",
@@ -42398,7 +42429,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0c1f8a31e59cc9f7f024",
@@ -42425,7 +42457,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f749c50e535f4978b2ea",
@@ -42443,6 +42476,448 @@
         "published_at": "2026-11-29T05:05:00Z",
         "primary": true,
         "excerpt": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark […]"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "72c9a3cef73c173f3647",
+    "title": "5 ways states could expand voting access after Democrats' election gains",
+    "category": "Elections",
+    "published_at": "2026-11-29T10:00:00Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "5 ways states could expand voting access after Democrats' election gains",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-11-29T10:00:00Z",
+        "primary": false,
+        "excerpt": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "49d91d154c9a4b670e68",
+    "title": "Spaniards vote in contentious election that could see far-right gains",
+    "category": "Elections",
+    "published_at": "2026-11-29T09:38:16Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "Spaniards vote in contentious election that could see far-right gains",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-11-29T09:38:16Z",
+        "primary": false,
+        "excerpt": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3a2bfe4633f3360f53b8",
+    "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
+    "category": "Elections",
+    "published_at": "2026-11-29T11:00:06Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
+        "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+        "publisher": "Guardian",
+        "category": "Elections",
+        "published_at": "2026-11-29T11:00:06Z",
+        "primary": false,
+        "excerpt": "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15mIf the Republicans’ thumping rejection in the midterms was meant as a rebuke over voters’ fears about rising corruption, Donald Trump’s brazen actions over Nvidia suggest he was oblivious.Trump’s dramatic intervention to pressure the company’s board into reinstalling Jensen Huang as chief executive sent Nvidia’s stock market value soaring by 33% – and increased his personal wealth by $15m, according to Democracy Defenders Fund, an ethics watchdog. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d900308217acbd1032e0",
+    "title": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas",
+    "category": "U.S.",
+    "published_at": "2026-11-29T17:21:01Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas",
+        "url": "https://www.pbs.org/newshour/nation/thanksgiving-travel-weekend-ends-with-foul-weather-in-the-forecast-in-some-areas",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-29T17:21:01Z",
+        "primary": false,
+        "excerpt": "A low pressure system was expected to bring rainfall and thunderstorms across the eastern U.S. into Monday, with heavy rainfall possible by Monday along the West Coast and parts of the South, the National Weather Service warned."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "685f7cef6412368cc2a3",
+    "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+    "category": "U.S.",
+    "published_at": "2026-11-29T17:12:09Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+        "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-29T17:12:09Z",
+        "primary": false,
+        "excerpt": "The discussions took on new urgency after Netanyahu announced Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement under a possible unity deal."
+      },
+      {
+        "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-29T11:46:08Z",
+        "primary": false,
+        "excerpt": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4061b295f0e02c941660",
+    "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
+    "category": "U.S.",
+    "published_at": "2026-11-29T16:25:33Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
+        "url": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-29T16:25:33Z",
+        "primary": false,
+        "excerpt": "Excluding purchases of gasoline and automobiles, retail sales both in stores and online were up 5.8% compared with last year's Black Friday, according to Mastercard SpendingPulse, which tracks all payment forms including cash."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2ae38a55c7f8a9555814",
+    "title": "Mike Love, co-founder of the Beach Boys, has died at 85",
+    "category": "U.S.",
+    "published_at": "2026-11-29T16:15:15Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "Mike Love, co-founder of the Beach Boys, has died at 85",
+        "url": "https://www.pbs.org/newshour/arts/mike-love-co-founder-of-the-beach-boys-has-died-at-85",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-11-29T16:15:15Z",
+        "primary": false,
+        "excerpt": "The preppy, blond-haired Love helped start the Beach Boys in the early 1960s along with his cousins and fellow California suburbanites, the Wilson brothers. Within a few years, joined by family friend Al Jardine, they would rise from rehearsing in the Wilsons' garage to international fame as harmonizers of surfing, cars and girls."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bf0f4eb1bb5d3123cc2c",
+    "title": "College Board says hackers likely used AI to access student accounts",
+    "category": "U.S.",
+    "published_at": "2026-11-29T16:32:50Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "College Board says hackers likely used AI to access student accounts",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-29T16:32:50Z",
+        "primary": false,
+        "excerpt": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cbcca7c4f85336ac98ea",
+    "title": "From Nixon’s ping pong paddle to Obama’s BlackBerry – a history of the US presidency in 20 objects",
+    "category": "U.S.",
+    "published_at": "2026-11-29T16:30:13Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "From Nixon’s ping pong paddle to Obama’s BlackBerry – a history of the US presidency in 20 objects",
+        "url": "https://www.theguardian.com/us-news/2026/nov/29/from-nixons-ping-pong-paddle-to-obamas-blackberry-a-history-of-the-us-presidency-in-20-objects",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-11-29T16:30:13Z",
+        "primary": false,
+        "excerpt": "The eclectic items stored in the presidential libraries offer a unique insight into the former residents of the White House, found photographer Peter Adams. Here are some of the most intriguing …Perhaps the least surprising revelation about the future Donald J Trump presidential library is that it will apparently contain next to no books. If the AI-generated video Trump posted in March, depicting the structure that will arise in Miami, Florida when he leaves office, is any guide, it will be a huge skyscraper, emblazoned with the Trump name in block capitals – a second Trump Tower. It will feat"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0a326198e041f824ac9d",
+    "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
+    "category": "World",
+    "published_at": "2026-11-29T16:39:45Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
+        "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-11-29T16:39:45Z",
+        "primary": false,
+        "excerpt": "Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weatherThe chaotic Thanksgiving travel weekend headed toward a close on Sunday as US travelers faced possible foul weather and lingering worries about recent technology failures while they headed home after the national holiday.Threatening weather awaited some. A low pressure system was expected to bring rainfall and thunderstorms across the eastern US into Monday, with heavy rainfall possible by Monday along the west coast and parts of the south, the National Weather Service warned. "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d4185b8f0ef1b36925e6",
+    "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+    "category": "Technology",
+    "published_at": "2026-11-29T15:47:03Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+        "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-11-29T15:47:03Z",
+        "primary": false,
+        "excerpt": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access servicesDepartment for Work and Pensions confirms cyber-attack on its systemsUK politics live – latest updatesCyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits services.Lucy Powell, the education secretary, refused to speculate on whether Russia could be behind the attack and was unable to say when the Department for Work and Pensions online system would be restore"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9d13cd2bcc2b3a1cec07",
+    "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+    "category": "World",
+    "published_at": "2026-11-29T10:00:06Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+        "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-11-29T10:00:06Z",
+        "primary": false,
+        "excerpt": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin to “legitimise” its aggression.Speaking to the Guardian, Estonia’s prime minister, Kristen Michal, said he was optimistic the EU would stop Russians from taking part in sports competitions under their national flag and symbols. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "330b86b2828fcf81a22c",
+    "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+    "category": "U.S.",
+    "published_at": "2026-11-29T13:31:15Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-29T13:31:15Z",
+        "primary": false,
+        "excerpt": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "62a7744a22371bcc2dab",
+    "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+    "category": "U.S.",
+    "published_at": "2026-11-29T13:06:18Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-29T13:06:18Z",
+        "primary": false,
+        "excerpt": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "faddfae81410061bd1f1",
+    "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+    "category": "U.S.",
+    "published_at": "2026-11-29T12:00:00Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-11-29T12:00:00Z",
+        "primary": false,
+        "excerpt": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b1f36b39e36a2a378b3c",
+    "title": "The Maga-lib meet-cute: the DC singles choosing to date across the political aisle",
+    "category": "U.S.",
+    "published_at": "2026-11-29T14:00:13Z",
+    "first_seen_at": "2026-11-29T17:51:06.804980Z",
+    "updated_at": "2026-11-29T17:51:06.804980Z",
+    "sources": [
+      {
+        "title": "The Maga-lib meet-cute: the DC singles choosing to date across the political aisle",
+        "url": "https://www.theguardian.com/us-news/2026/nov/29/washington-dc-dating-politics-desert-5",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-11-29T14:00:13Z",
+        "primary": false,
+        "excerpt": "In a city defined by politics, some young people are willing to put ideology aside in search of a mateDesert 5 Spot, Washington DC’s newest country bar, is the perfect place for a bipartisan meet-cute. On a recent Saturday night, a mostly millennial crowd in boots and trucker hats danced to a live band playing Take It Easy on the ground floor, while gen Zers upstairs took pictures in the photo booth and turns on the mechanical bull. Any political talk was drowned out by loudspeakers and the clanking of beer-filled mason jars.Bartenders said it’s just as common for a Democrat as it is for a con"
       }
     ],
     "tier": "brief",
