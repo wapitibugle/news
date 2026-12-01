@@ -43103,7 +43103,7 @@
         "excerpt": "A Met Office yellow warning is in place from the southern coast to the Highlands for heavy rain."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -43131,7 +43131,7 @@
         "excerpt": "A new study finds 251 genes are more active in bats exposed to lighting, including stress triggers."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -43215,7 +43215,7 @@
         "excerpt": "Teams are working to survey and conserve rare species of Lady's mantle in Teesdale and Weardale."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -43243,7 +43243,7 @@
         "excerpt": "Dozens of young people are to be helped gain skills in climate and conservation roles."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -43271,7 +43271,7 @@
         "excerpt": "The scheme will \"bring partners and communities together\" in the Surrey Hills National Landscape."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -43539,7 +43539,7 @@
     "category": "U.S.",
     "published_at": "2026-11-29T18:43:58Z",
     "first_seen_at": "2026-11-30T08:31:37.294756Z",
-    "updated_at": "2026-11-30T08:31:37.294756Z",
+    "updated_at": "2026-12-01T11:50:23.255497Z",
     "sources": [
       {
         "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
@@ -43549,6 +43549,15 @@
         "published_at": "2026-11-29T18:43:58Z",
         "primary": false,
         "excerpt": "How to best help homeowners rebuild — and protect homes from burning in the first place — has become an increasingly important political issue in California, where some of the state's most destructive wildfires have sparked in recent years."
+      },
+      {
+        "title": "New California commissioner has bold plan for state-run wildfire insurance",
+        "url": "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-11-30T15:00:56Z",
+        "primary": false,
+        "excerpt": "Jane Kim’s election could transform how California insures homes against increasingly devastating wildfiresThe ascension of progressive Jane Kim into one of California’s most powerful yet overlooked statewide offices could lead to a big transformation of how the state insures homes against increasingly catastrophic wildfires.Kim, a former San Francisco county supervisor backed by Bernie Sanders, was elected as insurance commissioner in November after campaigning to overhaul the state’s troubled homeowner insurance market with a publicly run wildfire insurance plan. It would guarantee every hom"
       }
     ],
     "tier": "brief",
@@ -43950,7 +43959,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4a96884e9773998bc15c",
@@ -43977,7 +43987,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1c03e6dfd0f0cbb39051",
@@ -44004,7 +44015,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "89dbfeb50711e225be9c",
@@ -44031,7 +44043,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3a2b729177a8091a9a13",
@@ -44058,7 +44071,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ddbd91e99ff18d5143b3",
@@ -44085,7 +44099,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9cfbaec92b160c404878",
@@ -44112,7 +44127,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "de4308973e5932f3089a",
@@ -44139,7 +44155,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ccab1d090426b81ee6e9",
@@ -44166,7 +44183,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f2fde2f91b34cfade32a",
@@ -44193,7 +44211,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "48e32585e2f4632d5030",
@@ -44220,7 +44239,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7fed7600b38bef021476",
@@ -44247,7 +44267,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cdf62936942c8365de86",
@@ -44274,7 +44295,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e1aadddde55eea55e9f7",
@@ -44301,7 +44323,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4d81d86fb2d6e4e6dc79",
@@ -44328,6 +44351,7 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   }
 ]

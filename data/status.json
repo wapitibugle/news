@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T22:34:03.356428Z",
+  "collected_at": "2026-12-01T11:50:23.255497Z",
   "feeds": [
     {
       "feed": "BBC World",
@@ -94,14 +94,14 @@
       "ok": true
     }
   ],
-  "ai_accounted_usd": 3.464646,
+  "ai_accounted_usd": 0.0,
   "ai_enabled": true,
   "ai": {
     "state": "pricing_review_due",
     "model": "gpt-6.1-sol",
     "calls_this_run": 0,
-    "accounted_usd": 3.464646,
+    "accounted_usd": 0.0,
     "monthly_limit_usd": 20
   },
-  "stories": 2325
+  "stories": 2360
 }
