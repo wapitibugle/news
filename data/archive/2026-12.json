@@ -24,7 +24,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d7cb301a545bc7a18832",
@@ -51,7 +52,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "50cc2dda9f515c3351fd",
@@ -78,7 +80,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0dadcb97c82e55bc2ffb",
@@ -105,7 +108,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "02ca23f23cc78280715f",
@@ -132,7 +136,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "44ed213feb3e99ce35d9",
@@ -159,7 +164,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7d64e5d1ea5b46604367",
@@ -186,7 +192,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "09903081e036f6aff127",
@@ -213,7 +220,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "12b921d59225ce40c879",
@@ -240,7 +248,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0e4e1b092ae47e77e51e",
@@ -267,7 +276,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6310cb5ea633c50eb7d9",
@@ -294,7 +304,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1ab96ecc84fc993bfe56",
@@ -321,7 +332,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "147769edf4bb998fe219",
@@ -348,7 +360,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5a51066c1629b63f9df4",
@@ -375,7 +388,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "83dafbff17d884b069d3",
@@ -402,7 +416,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6a7869b6c2e64da1c75f",
@@ -429,7 +444,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c7e345722f645623d118",
@@ -456,7 +472,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5613d4248e03d6c208af",
@@ -483,7 +500,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "625974da84317a238346",
@@ -510,7 +528,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "97a3168436b6dd4af111",
@@ -537,7 +556,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6f3fc2e2568477934822",
@@ -564,7 +584,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "898defab02cb750c0246",
@@ -591,7 +612,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1c2049ab6969d5895d32",
@@ -611,14 +633,15 @@
         "excerpt": "Parents detained by Immigration and Customs Enforcement have been separated from children with chronic health conditions who rely on them for care. Medical providers say that these disruptions can have lifelong impacts on the children’s well-being."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4e09ec5f57de626c8611",
@@ -638,14 +661,15 @@
         "excerpt": "Trust says \"a wilder Essex is a better place for all of us\" as it launches the Great Nature Appeal."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "33e320d9ff3be8331c4d",
@@ -665,14 +689,15 @@
         "excerpt": "Weighing the cost of health coverage against the risk of going without it? Here’s what to consider before making that call."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6e805fa9660428962ffb",
@@ -699,7 +724,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4bf46313edc8dd53339c",
@@ -719,14 +745,15 @@
         "excerpt": "Exposure to a bacterial toxin in early life has emerged as a leading suspect in the rise of bowel cancer among the under 50s. Cases of early-onset bowel cancer have doubled in many countries in the past two decades, and while rising obesity and a fall in physical activity are contributors, researchers believe other factors must also be involved. Science editor and co-host Ian Sample tells Madeleine Finlay why scientists are now zeroing in on a toxin named colibactin, and how understanding its role could lead to potential early life interventions. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f075482285ddb367f8a8",
@@ -753,7 +780,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e9e691f0b3dfa4323f4b",
@@ -780,7 +808,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f7a9ce63c63d6e4658b6",
@@ -807,7 +836,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "10d972a5eff7e4e8a2af",
@@ -834,7 +864,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "844d263e76114f8acc70",
@@ -861,7 +892,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d70519be953ad685c18c",
@@ -888,7 +920,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "066a43de39288f1a39fa",
@@ -915,7 +948,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8ceda91a9ddd6dd40bba",
@@ -933,6 +967,952 @@
         "published_at": "2026-11-30T23:40:42Z",
         "primary": false,
         "excerpt": "On Tuesday, Senate Democrats are set to choose their leaders. Ahead of the vote, Geoff Bennett spoke with Sen. Chris Van Hollen about his leadership bid and the expected congressional testimony of Nvidia CEO Jensen Huang."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "089304ff41ca6594507b",
+    "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+    "category": "World",
+    "published_at": "2026-12-02T10:12:34Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+        "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-02T10:12:34Z",
+        "primary": false,
+        "excerpt": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "756bf1ff96a88f243acf",
+    "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
+    "category": "U.S.",
+    "published_at": "2026-12-02T10:00:00Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-02T10:00:00Z",
+        "primary": false,
+        "excerpt": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2b3e2baf402ecc2f01de",
+    "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+    "category": "World",
+    "published_at": "2026-12-02T10:00:58Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+        "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-02T10:00:58Z",
+        "primary": false,
+        "excerpt": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civiliansGaza documentary NAZA to stream on the Guardian for free on 7 December• NAZA is in cinemas worldwide and will screen for free on the Guardian’s website on 7 December. Sign up here to be emailed a link when the film is live Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "569253c33424f9fdf0fb",
+    "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+    "category": "U.S.",
+    "published_at": "2026-12-02T10:22:26Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-02T10:22:26Z",
+        "primary": false,
+        "excerpt": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3a13eff2e7d48aee159f",
+    "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+    "category": "World",
+    "published_at": "2026-12-02T10:51:48Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-02T10:51:48Z",
+        "primary": false,
+        "excerpt": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7ae4a552dbbcae334a56",
+    "title": "What’s wrong with Josh Allen, and can the Bills fix it?",
+    "category": "U.S.",
+    "published_at": "2026-12-02T09:30:27Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "What’s wrong with Josh Allen, and can the Bills fix it?",
+        "url": "https://www.theguardian.com/sport/2026/dec/02/josh-allen-buffalo-bills-nfl",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-02T09:30:27Z",
+        "primary": false,
+        "excerpt": "The Buffalo quarterback remains one of the most dangerous players in the league. But, by his own high standards, his passing has been off this seasonBy most measures, the Buffalo Bills are in great shape. Their 10-1 record is the AFC’s best, and only the NFC’s San Francisco 49ers can match them in that department. James Cook is one of the NFL’s most productive running backs. The receiver group, led by Khalil Shakir, is good enough, if not truly transcendent. The defense under first-year coordinator Jim Leonhard has shown significant improvement in the second half of the season, jumping from 16"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bead0d88080bf35ee646",
+    "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
+    "category": "World",
+    "published_at": "2026-12-02T10:00:29Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
+        "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-02T10:00:29Z",
+        "primary": false,
+        "excerpt": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiencesNAZA: how and where to watch the Guardian’s acclaimed Gaza documentaryNAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December.The film, which features anonymous accounts by soldiers and military insiders, is named after an acronym euphemistically used by "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a8985894cdb1b50d9cef",
+    "title": "U.S. faces likely population loss for first time in nation's history",
+    "category": "U.S.",
+    "published_at": "2026-12-02T10:00:00Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "U.S. faces likely population loss for first time in nation's history",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-02T10:00:00Z",
+        "primary": false,
+        "excerpt": "The U.S. is expected to join countries like Japan, Italy and China that are grappling with sustained population loss. A new analysis blamed Trump's tough immigration policies for the decline."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f54d180de067e4cfaa7e",
+    "title": "Chinese cuisine gains Unesco cultural heritage status",
+    "category": "World",
+    "published_at": "2026-12-02T08:23:26Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Chinese cuisine gains Unesco cultural heritage status",
+        "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-02T08:23:26Z",
+        "primary": false,
+        "excerpt": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f970c6a08b9c8f3d2c27",
+    "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+    "category": "U.S.",
+    "published_at": "2026-12-02T10:00:00Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-02T10:00:00Z",
+        "primary": false,
+        "excerpt": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "03d9e1b78f44164786a1",
+    "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+    "category": "U.S.",
+    "published_at": "2026-12-02T10:00:00Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-02T10:00:00Z",
+        "primary": false,
+        "excerpt": "Since his first term, President Trump has sought to restrict a policy that allows millions of people with incomes slightly above the federal eligibility limit to gain access to food benefits."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d4fba57d497be14dd7fd",
+    "title": "Morning news brief",
+    "category": "U.S.",
+    "published_at": "2026-12-02T09:44:00Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Morning news brief",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-02T09:44:00Z",
+        "primary": false,
+        "excerpt": "Lawmakers say Jensen Huang's closed-door testimony raises concerns about the CEO's behavior, massive storm triggers flooding in Southern California, investor Warren Buffett dies at 96."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1dacd557109ee331de69",
+    "title": "Many IVF Clinics Set Age Limits. Doctors and Policymakers Are Pushing Back.",
+    "category": "Health",
+    "published_at": "2026-12-02T10:00:00Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Many IVF Clinics Set Age Limits. Doctors and Policymakers Are Pushing Back.",
+        "url": "https://kffhealthnews.org/health-industry/ivf-clinics-age-limits-doctors-policymakers-push-back/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-02T10:00:00Z",
+        "primary": false,
+        "excerpt": "Patients older than 45 often can’t use their own eggs for IVF. Those in their 50s may be turned away altogether. Even someone younger may be rejected if doctors aren’t convinced the procedure will succeed or fear it may lead to complications."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "df51507184e37b7cdcaa",
+    "title": "Gaia has now spotted 26 hidden black holes by tracking stars",
+    "category": "Science",
+    "published_at": "2026-12-02T09:00:00Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Gaia has now spotted 26 hidden black holes by tracking stars",
+        "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+        "publisher": "Science News",
+        "category": "Science",
+        "published_at": "2026-12-02T09:00:00Z",
+        "primary": false,
+        "excerpt": "Dormant black holes are nearly impossible to spot. Europe’s Gaia observatory has just revealed 23 of the hidden beasts."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c2c8920f1589ae5fb798",
+    "title": "Gavin Newsom Took On Homelessness. As He Exits, California’s Crisis Remains.",
+    "category": "Health",
+    "published_at": "2026-12-02T10:00:00Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Gavin Newsom Took On Homelessness. As He Exits, California’s Crisis Remains.",
+        "url": "https://kffhealthnews.org/health-industry/gavin-newsom-homelessness-crisis-promises-affordable-housing-california-governor/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-02T10:00:00Z",
+        "primary": false,
+        "excerpt": "The Democratic governor and likely White House hopeful has dedicated unprecedented taxpayer money to tackling homelessness. His ambitious agenda has moved thousands of people indoors, yet the crisis has gotten worse during his eight years in office."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "756326c3b954082ab218",
+    "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+    "category": "Science",
+    "published_at": "2026-12-02T09:00:26Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+        "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-02T09:00:26Z",
+        "primary": false,
+        "excerpt": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to comeAstronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope.The record-breaking mission studied 2.8bn stars and other celestial objects in the galaxy and beyond to produce a “goldmine” of information that researchers will pore over for decades to come. The data, more than 400 terabytes worth, was released on Wednesday. Continue readin"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "975dab3d86bf9c48c2ee",
+    "title": "National Trust launches 'radical' river restoration",
+    "category": "Science",
+    "published_at": "2026-12-02T08:29:02Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "National Trust launches 'radical' river restoration",
+        "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-02T08:29:02Z",
+        "primary": false,
+        "excerpt": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "024a72c7704800dee92b",
+    "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "category": "World",
+    "published_at": "2026-12-02T10:18:44Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-02T10:18:44Z",
+        "primary": false,
+        "excerpt": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d9ee58fbac69bd74e4df",
+    "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
+    "category": "Science",
+    "published_at": "2026-12-01T16:00:00Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
+        "url": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
+        "publisher": "Science News",
+        "category": "Science",
+        "published_at": "2026-12-01T16:00:00Z",
+        "primary": false,
+        "excerpt": "A deep-sea bacteria compound inhibited growth of the amoeba in cell experiments, raising hope for a new treatment for the rare but often deadly infection."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "43069e464f2f08a0a074",
+    "title": "China tested a new space-based weapon, Pentagon says",
+    "category": "World",
+    "published_at": "2026-12-02T04:17:13Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "China tested a new space-based weapon, Pentagon says",
+        "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-02T04:17:13Z",
+        "primary": false,
+        "excerpt": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1eca409c45a9ef9add31",
+    "title": "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults",
+    "category": "U.S.",
+    "published_at": "2026-12-02T00:20:00Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults",
+        "url": "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-02T00:20:00Z",
+        "primary": false,
+        "excerpt": "The post Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "73607036c03aa91e84f4",
+    "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment",
+    "category": "U.S.",
+    "published_at": "2026-12-01T23:25:32Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment",
+        "url": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-01T23:25:32Z",
+        "primary": false,
+        "excerpt": "On Wednesday, the Supreme Court takes up a question it has avoided for years: Does the Second Amendment protect the AR-15, the most popular rifle style in the country, or can states and cities ban it? The court's conservative majority has often sided with gun owners in recent years, but a ruling here would be one of its biggest yet. Stephanie Sy has a look at what's at stake."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "baf1a0334ee27c81e21e",
+    "title": "LISTEN LIVE: Supreme Court weighs arguments on whether AR-15 bans are constitutional",
+    "category": "U.S.",
+    "published_at": "2026-12-01T23:05:06Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "LISTEN LIVE: Supreme Court weighs arguments on whether AR-15 bans are constitutional",
+        "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-weighs-arguments-on-whether-ar-15-bans-are-constitutional",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-01T23:05:06Z",
+        "primary": false,
+        "excerpt": "The conservative-majority Supreme Court will hear arguments Wednesday over whether state and local assault weapons bans violate the Second Amendment's right \"to keep and bear arms,\" putting the justices at the center of one of the most bitterly contested issues in firearms law."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e7fc7fa69cbea8b11eb2",
+    "title": "UN migration agency to stop assisting U.S. deportees sent to Cameroon",
+    "category": "U.S.",
+    "published_at": "2026-12-01T22:24:29Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "UN migration agency to stop assisting U.S. deportees sent to Cameroon",
+        "url": "https://www.pbs.org/newshour/world/un-migration-agency-to-stop-assisting-u-s-deportees-sent-to-cameroon",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-01T22:24:29Z",
+        "primary": false,
+        "excerpt": "The agency says the Cameroonian government has failed to meet conditions meant to protect their rights."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c239f4244d62f2204479",
+    "title": "Trump withdraws judge nomination after outgoing Texas Republican Sen. John Cornyn objected",
+    "category": "U.S.",
+    "published_at": "2026-12-01T22:04:49Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Trump withdraws judge nomination after outgoing Texas Republican Sen. John Cornyn objected",
+        "url": "https://www.pbs.org/newshour/politics/trump-withdraws-judge-nomination-after-outgoing-texas-republican-sen-john-cornyn-objected",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-01T22:04:49Z",
+        "primary": false,
+        "excerpt": "The development comes as the GOP-led Congress navigates the final days of its majority and the White House focuses on confirming its nominees before Democrats take over the House and Senate in January."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a017951e1693a40100da",
+    "title": "White House hologram Christmas tree experiences technical difficulties – video",
+    "category": "U.S.",
+    "published_at": "2026-12-01T16:44:58Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "White House hologram Christmas tree experiences technical difficulties – video",
+        "url": "https://www.theguardian.com/us-news/video/2026/dec/01/white-house-hologram-christmas-tree-experiences-technical-difficulties-video",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-01T16:44:58Z",
+        "primary": false,
+        "excerpt": "A hologram Christmas tree at the White House went dark for about two minutes and 18 seconds when first lady Melania Trump was hosting a Christmas celebration with foster care and military children on 30 November Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b50de1f6ee30437c33f6",
+    "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+    "category": "U.S.",
+    "published_at": "2026-12-01T23:33:52Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+        "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-01T23:33:52Z",
+        "primary": false,
+        "excerpt": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bdeffa2ed5e893f6ce56",
+    "title": "Quebec lawmakers refuse to take oath to King Charles after court allows it",
+    "category": "U.S.",
+    "published_at": "2026-12-01T20:28:25Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Quebec lawmakers refuse to take oath to King Charles after court allows it",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy4v9dgyddo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-01T20:28:25Z",
+        "primary": false,
+        "excerpt": "The lawmakers are being allowed to sit without taking the oath while the issue goes through the courts."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b31b5503e9ac5e6c2af1",
+    "title": "Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks",
+    "category": "World",
+    "published_at": "2026-12-01T16:23:10Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks",
+        "url": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-01T16:23:10Z",
+        "primary": false,
+        "excerpt": "Residents of Narva, mostly Russian speakers, say closure will make life more difficult, causing more collateral damage from warA scything wind blasted flurries of snow across the empty car park. The gates leading to the Friendship Bridge were firmly shut. In the gloom of the deserted border post, offices and cabins were dark, but green lights above the inspection lanes still blinked. No one had yet thought to turn them to red.In Narva, the small Estonian frontier city that was until Tuesday morning a key point of passage from the European Union into Russia, there was a sense of desolation. Loc"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e1e2bf9dfa1db6d609ec",
+    "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+    "category": "World",
+    "published_at": "2026-12-02T07:19:41Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+        "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-02T07:19:41Z",
+        "primary": false,
+        "excerpt": "The man said he targeted the woman so that he would receive the death penalty."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6d249d9ca1147dc78bb8",
+    "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+    "category": "World",
+    "published_at": "2026-12-02T00:01:48Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+        "url": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-02T00:01:48Z",
+        "primary": false,
+        "excerpt": "After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep their tires inflated."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7d8339d9cd2de292afa2",
+    "title": "North Korea and China pledged closer ties in Kim's first state visit",
+    "category": "World",
+    "published_at": "2026-12-02T05:04:02Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "North Korea and China pledged closer ties in Kim's first state visit",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-02T05:04:02Z",
+        "primary": false,
+        "excerpt": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7bf55f3126c654977940",
+    "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+    "category": "World",
+    "published_at": "2026-12-02T01:54:24Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+        "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-02T01:54:24Z",
+        "primary": false,
+        "excerpt": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7e5267048ba40d672176",
+    "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+    "category": "World",
+    "published_at": "2026-12-02T00:23:36Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+        "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-02T00:23:36Z",
+        "primary": false,
+        "excerpt": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0ba376a74262306aff16",
+    "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+    "category": "World",
+    "published_at": "2026-12-01T17:47:29Z",
+    "first_seen_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "sources": [
+      {
+        "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+        "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-01T17:47:29Z",
+        "primary": false,
+        "excerpt": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”."
       }
     ],
     "tier": "brief",
