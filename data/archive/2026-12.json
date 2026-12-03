@@ -1004,7 +1004,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "756bf1ff96a88f243acf",
@@ -1031,7 +1032,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2b3e2baf402ecc2f01de",
@@ -1058,7 +1060,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "569253c33424f9fdf0fb",
@@ -1066,7 +1069,7 @@
     "category": "U.S.",
     "published_at": "2026-12-02T10:22:26Z",
     "first_seen_at": "2026-12-02T10:52:22.441071Z",
-    "updated_at": "2026-12-02T10:52:22.441071Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
     "sources": [
       {
         "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
@@ -1076,6 +1079,15 @@
         "published_at": "2026-12-02T10:22:26Z",
         "primary": false,
         "excerpt": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer."
+      },
+      {
+        "title": "Xi and Kim agree to deepen cooperation between China and North Korea",
+        "url": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-03T00:22:27Z",
+        "primary": false,
+        "excerpt": "Relations between China and North Korea have warmed in recent months, following a period in which Kim focused more heavily on strengthening ties with Russia over its war in Ukraine."
       }
     ],
     "tier": "brief",
@@ -1085,7 +1097,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3a13eff2e7d48aee159f",
@@ -1112,7 +1125,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7ae4a552dbbcae334a56",
@@ -1139,7 +1153,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bead0d88080bf35ee646",
@@ -1166,7 +1181,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a8985894cdb1b50d9cef",
@@ -1193,7 +1209,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f54d180de067e4cfaa7e",
@@ -1220,7 +1237,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f970c6a08b9c8f3d2c27",
@@ -1247,7 +1265,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "03d9e1b78f44164786a1",
@@ -1274,7 +1293,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d4fba57d497be14dd7fd",
@@ -1301,7 +1321,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1dacd557109ee331de69",
@@ -1321,14 +1342,15 @@
         "excerpt": "Patients older than 45 often can’t use their own eggs for IVF. Those in their 50s may be turned away altogether. Even someone younger may be rejected if doctors aren’t convinced the procedure will succeed or fear it may lead to complications."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "df51507184e37b7cdcaa",
@@ -1348,14 +1370,15 @@
         "excerpt": "Dormant black holes are nearly impossible to spot. Europe’s Gaia observatory has just revealed 23 of the hidden beasts."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c2c8920f1589ae5fb798",
@@ -1375,14 +1398,15 @@
         "excerpt": "The Democratic governor and likely White House hopeful has dedicated unprecedented taxpayer money to tackling homelessness. His ambitious agenda has moved thousands of people indoors, yet the crisis has gotten worse during his eight years in office."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "756326c3b954082ab218",
@@ -1402,14 +1426,15 @@
         "excerpt": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to comeAstronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope.The record-breaking mission studied 2.8bn stars and other celestial objects in the galaxy and beyond to produce a “goldmine” of information that researchers will pore over for decades to come. The data, more than 400 terabytes worth, was released on Wednesday. Continue readin"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "975dab3d86bf9c48c2ee",
@@ -1436,7 +1461,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "024a72c7704800dee92b",
@@ -1463,7 +1489,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d9ee58fbac69bd74e4df",
@@ -1483,14 +1510,15 @@
         "excerpt": "A deep-sea bacteria compound inhibited growth of the amoeba in cell experiments, raising hope for a new treatment for the rare but often deadly infection."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "43069e464f2f08a0a074",
@@ -1517,7 +1545,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1eca409c45a9ef9add31",
@@ -1544,7 +1573,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "73607036c03aa91e84f4",
@@ -1571,7 +1601,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "baf1a0334ee27c81e21e",
@@ -1598,7 +1629,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e7fc7fa69cbea8b11eb2",
@@ -1625,7 +1657,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c239f4244d62f2204479",
@@ -1652,7 +1685,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a017951e1693a40100da",
@@ -1679,7 +1713,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b50de1f6ee30437c33f6",
@@ -1706,7 +1741,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bdeffa2ed5e893f6ce56",
@@ -1733,7 +1769,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b31b5503e9ac5e6c2af1",
@@ -1760,7 +1797,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e1e2bf9dfa1db6d609ec",
@@ -1787,7 +1825,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6d249d9ca1147dc78bb8",
@@ -1814,7 +1853,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7d8339d9cd2de292afa2",
@@ -1841,7 +1881,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7bf55f3126c654977940",
@@ -1868,7 +1909,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7e5267048ba40d672176",
@@ -1895,7 +1937,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0ba376a74262306aff16",
@@ -1913,6 +1956,952 @@
         "published_at": "2026-12-01T17:47:29Z",
         "primary": false,
         "excerpt": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "9edf68d860f0ef4587bf",
+    "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+    "category": "World",
+    "published_at": "2026-12-03T11:04:20Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+        "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-03T11:04:20Z",
+        "primary": false,
+        "excerpt": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "10f43f261bafadbb1b07",
+    "title": "New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway",
+    "category": "U.S.",
+    "published_at": "2026-12-03T13:00:52Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway",
+        "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-03T13:00:52Z",
+        "primary": false,
+        "excerpt": "The state passed one of the most aggressive moratoriums in the US, yet hasn’t ruled on its impact on a major projectWhen Grandell Logan was growing up, his dad would take him into the Big Woods, a 400-hectare (1,000 acre) forest on the Tonawanda reservation near Buffalo, New York, to teach him about plant medicines and the spirituality behind them. “It’s something that I cherish: the fact that he had taken the time to do that with me,” said Logan, who is a member of the Tonawanda Seneca Nation and its language resource coordinator. His father, Scott Logan, is one of the Nation’s chiefs.The Big"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "187752789f78de29ce7c",
+    "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+    "category": "U.S.",
+    "published_at": "2026-12-03T12:24:02Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+        "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-03T12:24:02Z",
+        "primary": false,
+        "excerpt": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e6baaec7f193416e513b",
+    "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
+    "category": "World",
+    "published_at": "2026-12-03T12:49:10Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
+        "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-03T12:49:10Z",
+        "primary": false,
+        "excerpt": "Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concernsJensen Huang, the CEO of Nvidia, will say he is “deeply sorry” as he testifies publicly for the first time since becoming embroiled in what US intelligence believes to be an international espionage scandal.After a closed-door session earlier this week, Huang faces an open hearing in Washington on Thursday – where he will claim he “did not see clearly enough, until recently” his company’s “place in geopolitics”. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2fec9ec12b33ee29b60c",
+    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "category": "World",
+    "published_at": "2026-12-03T12:24:39Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-03T12:24:39Z",
+        "primary": false,
+        "excerpt": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8c44e805a85a8f7d9ebf",
+    "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
+    "category": "U.S.",
+    "published_at": "2026-12-03T12:01:00Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-03T12:01:00Z",
+        "primary": false,
+        "excerpt": "If you're looking for a new direction in midlife, try this no-pressure approach to finding your passion."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4dccaa4cee074be08299",
+    "title": "Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
+    "category": "U.S.",
+    "published_at": "2026-12-03T12:43:21Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
+        "url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-03T12:43:21Z",
+        "primary": false,
+        "excerpt": "App capitalises on popularity of pre-loved clothes shopping as it takes on eBay and Facebook Marketplace‘Give every item a long life’: Vinted boss on how the site is moving beyond fashionBusiness live – latest updatesVinted, the secondhand sales app beloved by bargain hunters, is reportedly seeking a far from thrifty price tag of its own – with investors in fundraising talks that would value the company at €16bn (£13.4bn).The resale platform was founded in 2008 and has become a popular alternative to eBay and Facebook Marketplace in Europe, having expanded into books, electronics and homeware "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4f3ad1339b4d489734d8",
+    "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+    "category": "World",
+    "published_at": "2026-12-03T11:44:42Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-03T11:44:42Z",
+        "primary": false,
+        "excerpt": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "81a015fbe35b9754eb96",
+    "title": "First Thing: Jensen Huang to give public testimony after lawmakers criticise earlier evidence",
+    "category": "U.S.",
+    "published_at": "2026-12-03T11:59:59Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "First Thing: Jensen Huang to give public testimony after lawmakers criticise earlier evidence",
+        "url": "https://www.theguardian.com/us-news/2026/dec/03/first-thing-jensen-huang-nvidia-to-give-public-testimony-after-lawmakers-criticise-earlier-evidence",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-03T11:59:59Z",
+        "primary": false,
+        "excerpt": "Reinstated Nvidia CEO accused of giving evidence that was contradicted by the company’s top lawyer. Plus, the mystery of a body trapped in ice for decadesDon’t already get First Thing in your inbox? Sign up hereGood morning,Jensen Huang, the deposed and then reinstated CEO of Nvidia, will testify publicly today for the first time since he became embroiled in what US intelligence believes to be an international espionage scandal.What have lawmakers said about Huang’s closed-door testimony earlier this week? Brian Mast, a Republican congressman from Florida and chair of the House foreign affairs"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "860ddf90a78cb399b045",
+    "title": "Make Europe great again: how the rising far right wants to emulate America",
+    "category": "U.S.",
+    "published_at": "2026-12-03T11:00:49Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Make Europe great again: how the rising far right wants to emulate America",
+        "url": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-03T11:00:49Z",
+        "primary": false,
+        "excerpt": "Proposed tax and spending cuts based on a hostility to immigrants are right out of Trump’s playbook. But will Europeans accept more threadbare states?France is in flames. Spain’s far-right Vox party just got a shot at government. Germany’s extreme Alternative für Deutschland (AfD) looks set to become the largest force in the Bundestag. Europe, it seems, is poised to be swept by the far right. And the standard-bearers for a bruised Maga United States are enjoying their schadenfreude: the Europeans had it coming.In Spain and across Europe, hostility towards immigrants and the aspiration to ethni"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "58a5d46319292c0a8d1b",
+    "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
+    "category": "U.S.",
+    "published_at": "2026-12-03T10:54:15Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
+        "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-03T10:54:15Z",
+        "primary": false,
+        "excerpt": "Rene Haas affirmed ‘long-term commitment’ to chip designer hours before Jensen Huang’s reinstatementBusiness live – latest updatesArm’s chief executive has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia.Rene Haaswill become one of the highest-paid executives in the world if the pay deal is approved by shareholders, according to the Financial Times. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b82ab9b0296923b5815b",
+    "title": "Cyber security and quantum warning - how worried should we be?",
+    "category": "Technology",
+    "published_at": "2026-12-03T12:48:28Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Cyber security and quantum warning - how worried should we be?",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-03T12:48:28Z",
+        "primary": false,
+        "excerpt": "The US government warns firms should upgrade their cyber-security in response to advances in technology."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "505b84fb298136a1f7c7",
+    "title": "Where to spot Geminid meteor shower in the West",
+    "category": "Science",
+    "published_at": "2026-12-03T12:07:15Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Where to spot Geminid meteor shower in the West",
+        "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-03T12:07:15Z",
+        "primary": false,
+        "excerpt": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bd53345458a3ca59676b",
+    "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
+    "category": "Outdoors",
+    "published_at": "2026-12-03T13:01:50Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-03T13:01:50Z",
+        "primary": false,
+        "excerpt": "Months out from state election, New South Wales follows Victoria and Western Australia in banning state hardwood forest harvestingGet our breaking news email, free app or daily news podcastNative forest logging will cease in New South Wales by 2030, the Minns government said, which campaigners say would bring an end to decades of advocacy.The state government announced on Friday that the logging of state hardwood forests would be progressively phased out from 2027 as existing timber supply agreements expire. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "95b9a71f22921be60704",
+    "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+    "category": "Science",
+    "published_at": "2026-12-03T11:58:17Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+        "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-03T11:58:17Z",
+        "primary": false,
+        "excerpt": "Botswana is home to the world's largest elephant population, with more than 130,000 animals."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "66bfbe5cd5b5aacc1539",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "category": "Technology",
+    "published_at": "2026-12-03T10:52:23Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Tech companies issue urgent call for advanced security over AI threat",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-03T10:52:23Z",
+        "primary": false,
+        "excerpt": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2ba25069900fcd17d764",
+    "title": "The big Baaja permit reform is coming, speeding up all sorts of projects – for climate good or ill",
+    "category": "Outdoors",
+    "published_at": "2026-12-03T12:30:50Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "The big Baaja permit reform is coming, speeding up all sorts of projects – for climate good or ill",
+        "url": "https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-03T12:30:50Z",
+        "primary": false,
+        "excerpt": "The new bill could turbocharge the response to the climate crisis, or usher in fossil fuels, datacenters and other polluting projectsThe sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven green groups and Democrats over its high-stakes gamble – one that could turbocharge the response to the climate crisis or usher in fossil fuels, datacenters and other polluting projects.Rather than wait until Democrats gained control of Congress in January, a large chunk of the party acquiesced to a contentious compromise in the Bipartisan American "
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ac96bdadb703392590bc",
+    "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+    "category": "Science",
+    "published_at": "2026-12-03T11:53:08Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+        "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-03T11:53:08Z",
+        "primary": false,
+        "excerpt": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9139c0d5975194193373",
+    "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
+    "category": "Technology",
+    "published_at": "2026-12-03T11:00:49Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-03T11:00:49Z",
+        "primary": false,
+        "excerpt": "At this year’s assembly, artists from across the world will showcase work, many of which grapples with and makes the most of our brave new tech-first world“It’s nice to have it be AI without it having to be words,” mixed media artist Sarah Meyohas said while discussing her contribution to this year’s Art Basel Miami Beach. “We’re used to AI just being words, words, words, but that’s only the format that marketers decided would sell the most. It’s not the format most native to AI. It’s nice to have something that’s artificially intelligent, but not existing as a chatbot.”Represented by Boesky G"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "da4ddf0fe0aac7b2bcd7",
+    "title": "Thousands missing since Nepal flood disaster declared dead",
+    "category": "Outdoors",
+    "published_at": "2026-12-03T10:29:57Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Thousands missing since Nepal flood disaster declared dead",
+        "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-03T10:29:57Z",
+        "primary": false,
+        "excerpt": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000Nepal has declared dead thousands of people who went missing during the catastrophic floods in August, taking the death toll from one of the worst natural disasters to hit the Himalayan country to more than 5,000.For months officials in Nepal have worked to identify the bodies of people who were killed when a towering wave of water, ice and debris swept down a valley in Nepal, caused by the collapse of a high-altitude glacier on the Nepal-China border. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "30e18db18d1a19888ee5",
+    "title": "Meet the people working to save NI's coastline from climate change",
+    "category": "Science",
+    "published_at": "2026-12-03T11:26:27Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Meet the people working to save NI's coastline from climate change",
+        "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-03T11:26:27Z",
+        "primary": false,
+        "excerpt": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d194907bf7273b520c28",
+    "title": "Starting HPV shots earlier could protect more kids from cancer",
+    "category": "Science",
+    "published_at": "2026-12-02T18:00:00Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Starting HPV shots earlier could protect more kids from cancer",
+        "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+        "publisher": "Science News",
+        "category": "Science",
+        "published_at": "2026-12-02T18:00:00Z",
+        "primary": false,
+        "excerpt": "The HPV vaccine is highly effective at preventing certain cancers. More kids could be fully protected by starting the shots earlier, a study suggests."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9c9dc96b24df9594bf71",
+    "title": "Afghans face deportation from US despite fears for their safety",
+    "category": "World",
+    "published_at": "2026-12-03T03:32:31Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Afghans face deportation from US despite fears for their safety",
+        "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-03T03:32:31Z",
+        "primary": false,
+        "excerpt": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b3fb03ed4672aef81ba6",
+    "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+    "category": "U.S.",
+    "published_at": "2026-12-02T23:40:16Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+        "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-02T23:40:16Z",
+        "primary": false,
+        "excerpt": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style semiautomatic weapons. Over two hours of arguments, the justices appeared divided over the government's authority to restrict access to those firearms. Geoff Bennett discussed the case and arguments with News Hour Supreme Court Analyst and SCOTUSblog co-founder Amy Howe."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a06a66c9987d8ab28ea4",
+    "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
+    "category": "U.S.",
+    "published_at": "2026-12-02T23:03:11Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
+        "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-02T23:03:11Z",
+        "primary": false,
+        "excerpt": "A federal appeals court Wednesday again cleared the way for former Army Maj. Nidal Hasan to die by firing squad over a deadly 2009 attack at Fort Hood, overturning a judge's order that had blocked the U.S. military's first scheduled execution in decades."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5677b7d52b794b4e4b81",
+    "title": "How a cryptic message from the Trump administration is keeping these TPS beneficiaries in limbo",
+    "category": "U.S.",
+    "published_at": "2026-12-02T20:34:55Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "How a cryptic message from the Trump administration is keeping these TPS beneficiaries in limbo",
+        "url": "https://www.pbs.org/newshour/politics/how-a-cryptic-message-from-the-trump-administration-is-keeping-these-tps-beneficiaries-in-limbo",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-02T20:34:55Z",
+        "primary": false,
+        "excerpt": "More than 270,000 immigrants are living in limbo, after the Trump administration failed to extend or terminate their countries' Temporary Protected Status."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2747b04310a01e28b9db",
+    "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+    "category": "U.S.",
+    "published_at": "2026-12-03T10:00:00Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+        "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-03T10:00:00Z",
+        "primary": false,
+        "excerpt": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4f673169524aae6abf0c",
+    "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+    "category": "U.S.",
+    "published_at": "2026-12-03T04:32:36Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-03T04:32:36Z",
+        "primary": false,
+        "excerpt": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "041a92ac685e93562fc8",
+    "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+    "category": "U.S.",
+    "published_at": "2026-12-02T23:53:57Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-02T23:53:57Z",
+        "primary": false,
+        "excerpt": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8631cda0849373026749",
+    "title": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+    "category": "U.S.",
+    "published_at": "2026-12-03T04:03:34Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+        "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-03T04:03:34Z",
+        "primary": false,
+        "excerpt": "It's unclear whether the Supreme Court court will weigh in on the execution, which is due to take place on Saturday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "788dbe9169cf01412a88",
+    "title": "Fort Hood shooter asks supreme court to halt execution",
+    "category": "U.S.",
+    "published_at": "2026-12-03T05:30:19Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Fort Hood shooter asks supreme court to halt execution",
+        "url": "https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-03T05:30:19Z",
+        "primary": false,
+        "excerpt": "Moves comes after appeals court gave go-ahead for Nidal Hasan’s execution, with Saturday set as new dateNidal Hasan, the former US army major convicted of killing 13 people in a mass shooting in 2009, has asked the supreme court to halt his execution, hours after a federal appeals court gave permission for his death by firing squad to go ahead.Hasan, with the assistance of lawyers from the American Civil Liberties Union, filed an emergency request ‌to stay the execution, which is set to take place on Saturday inside the same military base where he carried out the rampage. It would be the first"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b1ea56c4e5e0a7678c16",
+    "title": "‘Accountability is coming’: lawmakers and parents of Nolan Wells renew push for investigation into teen’s death",
+    "category": "U.S.",
+    "published_at": "2026-12-02T23:18:42Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "‘Accountability is coming’: lawmakers and parents of Nolan Wells renew push for investigation into teen’s death",
+        "url": "https://www.theguardian.com/us-news/2026/dec/02/nolan-wells-death-mississippi",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-02T23:18:42Z",
+        "primary": false,
+        "excerpt": "After Mississippi grand jury declined to bring charges, family and Congress members double down on fight“My son was found on property that belongs to the United States, and that makes his death the business of the United States,” said Elmore Wonsley, the father of Nolan Wells, during a press conference in Washington DC on Wednesday. The teen was found dead in July on Horn Island, a barrier island off the coast of Mississippi; in September, a Mississippi grand jury declined to charge anyone in connection with his death.Wells’s parents have called for a federal investigation into the teen’s disa"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "64f3d2178c22f3d33b99",
+    "title": "Pentagon undersecretary escalates Ukraine spat with UK defense secretary",
+    "category": "U.S.",
+    "published_at": "2026-12-02T22:15:42Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Pentagon undersecretary escalates Ukraine spat with UK defense secretary",
+        "url": "https://www.theguardian.com/us-news/2026/dec/02/pentagon-uk-ukraine-russia-war-spat",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-02T22:15:42Z",
+        "primary": false,
+        "excerpt": "Elbridge Colby says he ‘completely disagrees’ with Wes Streeting that US should not tell Ukraine how to fight warElbridge Colby, the US undersecretary of defense, has said he “completely disagreed” with the British defense secretary’s comments that Kyiv’s allies should not tell it how to fight Russia, further inflaming a spat over whether Colby was right to suggest last month that Ukraine stop striking deep into Russian territory.Last month, Wes Streeting, the UK secretary of defense, said: “It’s not for us to tell Ukraine how to fight their war.” Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "aa4e471215af096c4f23",
+    "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+    "category": "World",
+    "published_at": "2026-12-03T10:18:30Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+        "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-03T10:18:30Z",
+        "primary": false,
+        "excerpt": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8917406e44d2da78a1be",
+    "title": "Record-breaking El Niño pushes global temperatures to new heights",
+    "category": "World",
+    "published_at": "2026-12-03T09:49:12Z",
+    "first_seen_at": "2026-12-03T13:25:04.889852Z",
+    "updated_at": "2026-12-03T13:25:04.889852Z",
+    "sources": [
+      {
+        "title": "Record-breaking El Niño pushes global temperatures to new heights",
+        "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-03T09:49:12Z",
+        "primary": false,
+        "excerpt": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
       }
     ],
     "tier": "brief",
