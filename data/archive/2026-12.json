@@ -1993,7 +1993,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "10f43f261bafadbb1b07",
@@ -2020,7 +2021,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "187752789f78de29ce7c",
@@ -2047,7 +2049,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e6baaec7f193416e513b",
@@ -2074,7 +2077,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2fec9ec12b33ee29b60c",
@@ -2101,7 +2105,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8c44e805a85a8f7d9ebf",
@@ -2128,7 +2133,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4dccaa4cee074be08299",
@@ -2155,7 +2161,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4f3ad1339b4d489734d8",
@@ -2182,7 +2189,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "81a015fbe35b9754eb96",
@@ -2209,7 +2217,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "860ddf90a78cb399b045",
@@ -2236,7 +2245,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "58a5d46319292c0a8d1b",
@@ -2263,7 +2273,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b82ab9b0296923b5815b",
@@ -2283,14 +2294,15 @@
         "excerpt": "The US government warns firms should upgrade their cyber-security in response to advances in technology."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "505b84fb298136a1f7c7",
@@ -2310,14 +2322,15 @@
         "excerpt": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bd53345458a3ca59676b",
@@ -2344,7 +2357,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "95b9a71f22921be60704",
@@ -2371,7 +2385,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "66bfbe5cd5b5aacc1539",
@@ -2398,7 +2413,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2ba25069900fcd17d764",
@@ -2418,14 +2434,15 @@
         "excerpt": "The new bill could turbocharge the response to the climate crisis, or usher in fossil fuels, datacenters and other polluting projectsThe sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven green groups and Democrats over its high-stakes gamble – one that could turbocharge the response to the climate crisis or usher in fossil fuels, datacenters and other polluting projects.Rather than wait until Democrats gained control of Congress in January, a large chunk of the party acquiesced to a contentious compromise in the Bipartisan American "
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ac96bdadb703392590bc",
@@ -2452,7 +2469,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9139c0d5975194193373",
@@ -2479,7 +2497,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "da4ddf0fe0aac7b2bcd7",
@@ -2506,7 +2525,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "30e18db18d1a19888ee5",
@@ -2533,7 +2553,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d194907bf7273b520c28",
@@ -2553,14 +2574,15 @@
         "excerpt": "The HPV vaccine is highly effective at preventing certain cancers. More kids could be fully protected by starting the shots earlier, a study suggests."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9c9dc96b24df9594bf71",
@@ -2587,7 +2609,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b3fb03ed4672aef81ba6",
@@ -2614,7 +2637,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a06a66c9987d8ab28ea4",
@@ -2641,7 +2665,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5677b7d52b794b4e4b81",
@@ -2668,7 +2693,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2747b04310a01e28b9db",
@@ -2695,7 +2721,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4f673169524aae6abf0c",
@@ -2722,7 +2749,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "041a92ac685e93562fc8",
@@ -2749,7 +2777,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8631cda0849373026749",
@@ -2776,7 +2805,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "788dbe9169cf01412a88",
@@ -2803,7 +2833,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b1ea56c4e5e0a7678c16",
@@ -2830,7 +2861,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "64f3d2178c22f3d33b99",
@@ -2857,7 +2889,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "aa4e471215af096c4f23",
@@ -2884,7 +2917,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8917406e44d2da78a1be",
@@ -2902,6 +2936,952 @@
         "published_at": "2026-12-03T09:49:12Z",
         "primary": false,
         "excerpt": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "9c98ca85f86013a2bb8c",
+    "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+    "category": "Elections",
+    "published_at": "2026-12-04T06:32:22Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-04T06:32:22Z",
+        "primary": false,
+        "excerpt": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7d8cc542cff9a0dbee1f",
+    "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, Gallup poll finds",
+    "category": "Elections",
+    "published_at": "2026-12-03T17:37:19Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, Gallup poll finds",
+        "url": "https://www.pbs.org/newshour/health/about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-gallup-poll-finds",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-03T17:37:19Z",
+        "primary": false,
+        "excerpt": "The survey showed that about half of U.S. adults have made financial sacrifices to pay for care in the past year, including cutting back on everyday necessities like gas and groceries, paying bills late, or dipping into savings or retirement funds."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7a5fa7ff499d751b1460",
+    "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+    "category": "Elections",
+    "published_at": "2026-12-03T14:26:00Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+        "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-03T14:26:00Z",
+        "primary": false,
+        "excerpt": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "19d4ab5853421accc1a2",
+    "title": "Second federal judge blocks Trump’s proposed triumphal arch",
+    "category": "U.S.",
+    "published_at": "2026-12-04T07:02:46Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Second federal judge blocks Trump’s proposed triumphal arch",
+        "url": "https://www.theguardian.com/us-news/2026/dec/04/second-federal-judge-blocks-trumps-proposed-arch",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-04T07:02:46Z",
+        "primary": false,
+        "excerpt": "Order places an additional hold on the Washington DC project and follows another judge’s order last month blocking its constructionA second federal judge has blocked president Donald Trump’s proposed memorial arch, putting up an additional legal barrier against one of the administration’s most contentious projects meant to reshape the nation’s capital.The preliminary injunctions by US district judge Tanya Chutkan follow a similar order last month by judge Leonie Brinkema in the neighboring Eastern District of Virginia that blocked construction of the arch indefinitely. Chutkan’s order places a"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "693e6475fb2fca360b4c",
+    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "category": "World",
+    "published_at": "2026-12-04T07:16:32Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-04T07:16:32Z",
+        "primary": false,
+        "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "428ab7648dcf5bdb3ca3",
+    "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+    "category": "U.S.",
+    "published_at": "2026-12-04T07:12:34Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-04T07:12:34Z",
+        "primary": false,
+        "excerpt": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d1be557444597c4d3114",
+    "title": "Week in wildlife: a waving seal, nesting owls and beautiful sharks",
+    "category": "Outdoors",
+    "published_at": "2026-12-04T08:00:39Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Week in wildlife: a waving seal, nesting owls and beautiful sharks",
+        "url": "https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-04T08:00:39Z",
+        "primary": false,
+        "excerpt": "This week’s best wildlife photographs from around the world Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "aaeac9d887beb3380f4e",
+    "title": "Bitcoin hits two-year low over AI encryption fears",
+    "category": "Technology",
+    "published_at": "2026-12-04T07:59:34Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Bitcoin hits two-year low over AI encryption fears",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-04T07:59:34Z",
+        "primary": false,
+        "excerpt": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "595998eb70eb640cbe0d",
+    "title": "The survivor who still can't go home 100 days after Nepal flood",
+    "category": "Science",
+    "published_at": "2026-12-04T06:01:06Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "The survivor who still can't go home 100 days after Nepal flood",
+        "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-04T06:01:06Z",
+        "primary": false,
+        "excerpt": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6b7359659511376c9432",
+    "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+    "category": "Outdoors",
+    "published_at": "2026-12-04T07:00:39Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+        "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-04T07:00:39Z",
+        "primary": false,
+        "excerpt": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this yearOne of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside unregistered weapons after a search was said to have uncovered unregistered guns and ammunition as well as two elephant tusks and a dried lion skin that investigators claimed had not been declared to t"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0cbed7bbb8e85901fd06",
+    "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+    "category": "World",
+    "published_at": "2026-12-04T07:12:22Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-04T07:12:22Z",
+        "primary": false,
+        "excerpt": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6cabbfded5faa5e72686",
+    "title": "Trump seems more than willing to hand control to the Huang gang",
+    "category": "World",
+    "published_at": "2026-12-04T07:00:37Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Trump seems more than willing to hand control to the Huang gang",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-04T07:00:37Z",
+        "primary": false,
+        "excerpt": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our futureThere were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of Nvidia after he was found to be having an affair with a potential Chinese asset.The simplest might be that Trump owns a bunch of Nvidia stock. But perhaps the most frightening is that the administration has deemed Nvidia indispensable for the development of artificial intelligence in the United States. Huang is essential because his web of personal relationships anchors the ent"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5764313494baed94be24",
+    "title": "Washington judge halts new ban on transgender girls from girls school sports",
+    "category": "U.S.",
+    "published_at": "2026-12-04T00:27:56Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Washington judge halts new ban on transgender girls from girls school sports",
+        "url": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T00:27:56Z",
+        "primary": false,
+        "excerpt": "Initiative 638 passed in November with 56% of the vote, as Washington joined Arizona, Colorado and Nebraska as the first states with voter-approved measures barring transgender girls and women from some school sports competitions."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "266d9fe964f929cfbf4b",
+    "title": "U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news",
+    "category": "U.S.",
+    "published_at": "2026-12-03T20:55:17Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news",
+        "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-03T20:55:17Z",
+        "primary": false,
+        "excerpt": "The U.S. general leading the international force formed to demilitarize the Gaza Strip said on Thursday that roughly 500 troops could deploy within the next 60 days."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "98a82bc72d8f0e4c133a",
+    "title": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
+    "category": "World",
+    "published_at": "2026-12-03T23:43:50Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
+        "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-03T23:43:50Z",
+        "primary": false,
+        "excerpt": "Critics say anti-trans Initiative 638 may be unconstitutional and does not clarify how doctors must examine athletesA county judge in Seattle has ordered a pause on the enforcement of Initiative 638, a statewide ban on transgender girls’ participation in girls’ school sports.Approved by nearly 56% of Washington voters in November, the ballot initiative was set to go into effect Thursday, requiring all girls in the state to “verify” their “biological sex” through a medical professional’s attestation in order to participate in girls’ school sports. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f43581ba71d5cd4c382f",
+    "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+    "category": "U.S.",
+    "published_at": "2026-12-03T21:55:01Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-03T21:55:01Z",
+        "primary": false,
+        "excerpt": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b88cf9fa4c103b560306",
+    "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+    "category": "World",
+    "published_at": "2026-12-03T20:06:58Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+        "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-03T20:06:58Z",
+        "primary": false,
+        "excerpt": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to Palestinians enduring a fourth winter of displacement under attack.The US president, Donald Trump, is pushing for progress on his stalled “peace plan” for Gaza. Over a year after a nominal ceasefire agreement, Israeli attacks have killed more than 1,400 Palestinians, reconstruction"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "330eb9fa0825c91c53b6",
+    "title": "Under scrutiny, Smithsonian announces new director of African American museum",
+    "category": "U.S.",
+    "published_at": "2026-12-03T17:48:17Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Under scrutiny, Smithsonian announces new director of African American museum",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-03T17:48:17Z",
+        "primary": false,
+        "excerpt": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture's third director."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9df1b1f4657f133a225b",
+    "title": "China seeks to regulate relationships between humans and robots",
+    "category": "World",
+    "published_at": "2026-12-03T18:53:03Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "China seeks to regulate relationships between humans and robots",
+        "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-03T18:53:03Z",
+        "primary": false,
+        "excerpt": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "235fb0545b94c6b8cf2d",
+    "title": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+    "category": "U.S.",
+    "published_at": "2026-12-03T10:00:00Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+        "url": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-03T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ad970fa69104232fdc53",
+    "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+    "category": "World",
+    "published_at": "2026-12-03T18:48:17Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-03T18:48:17Z",
+        "primary": false,
+        "excerpt": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "56107b23b189759f8447",
+    "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+    "category": "U.S.",
+    "published_at": "2026-12-03T23:55:55Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+        "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-03T23:55:55Z",
+        "primary": false,
+        "excerpt": "In a combative hearing on Capitol Hill, lawmakers doggedly questioned Nvidia CEO Jensen Huang, accusing him of lying about his knowledge of chip smuggling to China and his affair with an alleged spy. The first public congressional appearance for Huang left Democrats and Republicans suspicious of his testimony and underscored the stakes for American national security. Lisa Desjardins reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e94165cc6dad398b82ff",
+    "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
+    "category": "World",
+    "published_at": "2026-12-04T05:00:37Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
+        "url": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-04T05:00:37Z",
+        "primary": false,
+        "excerpt": "Free daily quiz, originally designed for a group of friends, has spawned versions in England, Scotland and USIt’s named after an Irish word for a small rural road. But the online game Boreen now stretches around the world, paved with nostalgia.Oisín McKnight created the trivia game in October for a handful of Irish friends and just over six weeks later it has hundreds of thousands of adherents and has spawned versions in England, Scotland and the US. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "03278ae5ad5771b4cbef",
+    "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+    "category": "U.S.",
+    "published_at": "2026-12-03T23:50:33Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+        "url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-03T23:50:33Z",
+        "primary": false,
+        "excerpt": "One of the senators pressing Nvidia CEO Jensen Huang on Thursday was Indiana Republican Jim Banks. The senator has long advocated tighter restrictions on the sale of advanced American technology to China, and Banks accused Huang of dismissing national security warnings. Sen. Banks joined Geoff Bennett to discuss Huang's testimony and his concerns."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bdf2f048e8579577f924",
+    "title": "How El Niño is impacting global weather",
+    "category": "World",
+    "published_at": "2026-12-03T18:02:08Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "How El Niño is impacting global weather",
+        "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-03T18:02:08Z",
+        "primary": false,
+        "excerpt": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "acc102d54a9eef569149",
+    "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
+    "category": "U.S.",
+    "published_at": "2026-12-03T23:45:49Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-03T23:45:49Z",
+        "primary": false,
+        "excerpt": "In our news wrap Thursday, the Army said the execution of Fort Hood shooter Nidal Hasan has been rescheduled to Saturday after a federal appeals court allowed it to proceed, President Trump signed 63 pardons and commutations, including for people convicted on drug charges and Clean Air Act violations, and Russian missiles and drones struck Kyiv for a third straight day."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ddb4a3cc0bc4c01316b2",
+    "title": "Russian embassy demands ‘immediate release’ of journalist in ICE custody",
+    "category": "World",
+    "published_at": "2026-12-03T20:12:48Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Russian embassy demands ‘immediate release’ of journalist in ICE custody",
+        "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-03T20:12:48Z",
+        "primary": false,
+        "excerpt": "DHS says agents arrested Mikhail Akinchenko, a journalist for Russian state broadcaster Channel One, in VirginiaThe Russian embassy in Washington has demanded the “immediate release” of a correspondent for one of its state television broadcasters, who it said was detained by US federal agents on Wednesday.In a statement, the Russian embassy said US Department of Homeland Security (DHS) agents had detained Mikhail Akinchenko, a journalist for the Russian broadcaster Channel One, adding that it was “investigating” the “circumstances of the incident and is in contact with the journalist’s relativ"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "43d5839fde28dec61c94",
+    "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+    "category": "U.S.",
+    "published_at": "2026-12-03T19:17:02Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-03T19:17:02Z",
+        "primary": false,
+        "excerpt": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1fc3a3a05f6745cc6eee",
+    "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+    "category": "World",
+    "published_at": "2026-12-03T14:52:17Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-03T14:52:17Z",
+        "primary": false,
+        "excerpt": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3b1f2f1fffb14fca7982",
+    "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+    "category": "U.S.",
+    "published_at": "2026-12-03T23:40:00Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+        "url": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-03T23:40:00Z",
+        "primary": false,
+        "excerpt": "Major technology firms issued a joint warning urging companies to move toward implementing new encryption standards to protect against powerful AI hacking capabilities. That came hours after the National Security Agency warned that AI's capabilities may be nearing the point where current cybersecurity standards will be outdated. Amna Nawaz discussed the risks with Chris Krebs."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d8fca874950ce55c106c",
+    "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
+    "category": "World",
+    "published_at": "2026-12-03T20:00:46Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
+        "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-03T20:00:46Z",
+        "primary": false,
+        "excerpt": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powersRussia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham and Emmanuel Macron supposedly plotted to aid Ukraine in order to seize Kaliningrad and drive Russia “back into the steppes”.A purported Japanese-language transcript of their phone call, which the UK has called fake and France has ridiculed as a forgery, was first posted by an anonymous blogger and then widely reported "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "343e54a63d9e3771f3ea",
+    "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
+    "category": "U.S.",
+    "published_at": "2026-12-03T17:34:54Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-03T17:34:54Z",
+        "primary": false,
+        "excerpt": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a9f8bc78c19353113943",
+    "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+    "category": "World",
+    "published_at": "2026-12-03T14:20:47Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+        "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-03T14:20:47Z",
+        "primary": false,
+        "excerpt": "Parliament also raised concern about the risk of counterfeit and substandard goods."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b29392f3e1489d633d69",
+    "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
+    "category": "U.S.",
+    "published_at": "2026-12-03T23:35:17Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
+        "url": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-03T23:35:17Z",
+        "primary": false,
+        "excerpt": "A missile fired by Iran-backed Houthi rebels in Yemen damaged an office building in the heart of Riyadh, Saudi Arabia. It's the latest attack in Yemen's civil war, which has flared up again amid the U.S. and Israeli war with Iran. Nick Schifrin looks at how the Houthis have gained the upper hand and discusses the latest with Jamila Ali Rajaa, Yemen's ambassador to the U.S."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "87ed7b34f5b282e445fa",
+    "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+    "category": "World",
+    "published_at": "2026-12-03T19:15:52Z",
+    "first_seen_at": "2026-12-04T08:36:46.569694Z",
+    "updated_at": "2026-12-04T08:36:46.569694Z",
+    "sources": [
+      {
+        "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+        "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-03T19:15:52Z",
+        "primary": false,
+        "excerpt": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capitalRussia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks that killed five people and led to 19 being taken to hospital for treatment.The roof above a central lobby of the Oasis mall in the Obolon district was hit before 9am, killing four and injuring 26, according to the city’s police, in a Russian strike that was not preceded by an air raid warning. Continue reading..."
       }
     ],
     "tier": "brief",
