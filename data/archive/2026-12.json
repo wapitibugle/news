@@ -2350,7 +2350,7 @@
         "excerpt": "Months out from state election, New South Wales follows Victoria and Western Australia in banning state hardwood forest harvestingGet our breaking news email, free app or daily news podcastNative forest logging will cease in New South Wales by 2030, the Minns government said, which campaigners say would bring an end to decades of advocacy.The state government announced on Friday that the logging of state hardwood forests would be progressively phased out from 2027 as existing timber supply agreements expire. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -2973,7 +2973,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7d8cc542cff9a0dbee1f",
@@ -3000,7 +3001,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7a5fa7ff499d751b1460",
@@ -3027,7 +3029,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "19d4ab5853421accc1a2",
@@ -3054,7 +3057,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "693e6475fb2fca360b4c",
@@ -3081,7 +3085,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "428ab7648dcf5bdb3ca3",
@@ -3108,7 +3113,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d1be557444597c4d3114",
@@ -3135,7 +3141,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "aaeac9d887beb3380f4e",
@@ -3162,7 +3169,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "595998eb70eb640cbe0d",
@@ -3189,7 +3197,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6b7359659511376c9432",
@@ -3216,7 +3225,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0cbed7bbb8e85901fd06",
@@ -3243,7 +3253,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6cabbfded5faa5e72686",
@@ -3270,7 +3281,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5764313494baed94be24",
@@ -3297,7 +3309,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "266d9fe964f929cfbf4b",
@@ -3324,7 +3337,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "98a82bc72d8f0e4c133a",
@@ -3351,7 +3365,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f43581ba71d5cd4c382f",
@@ -3378,7 +3393,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b88cf9fa4c103b560306",
@@ -3405,7 +3421,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "330eb9fa0825c91c53b6",
@@ -3432,7 +3449,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9df1b1f4657f133a225b",
@@ -3459,7 +3477,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "235fb0545b94c6b8cf2d",
@@ -3486,7 +3505,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ad970fa69104232fdc53",
@@ -3513,7 +3533,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "56107b23b189759f8447",
@@ -3540,7 +3561,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e94165cc6dad398b82ff",
@@ -3567,7 +3589,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "03278ae5ad5771b4cbef",
@@ -3594,7 +3617,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bdf2f048e8579577f924",
@@ -3621,7 +3645,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "acc102d54a9eef569149",
@@ -3648,7 +3673,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ddb4a3cc0bc4c01316b2",
@@ -3675,7 +3701,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "43d5839fde28dec61c94",
@@ -3702,7 +3729,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1fc3a3a05f6745cc6eee",
@@ -3729,7 +3757,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3b1f2f1fffb14fca7982",
@@ -3756,7 +3785,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d8fca874950ce55c106c",
@@ -3783,7 +3813,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "343e54a63d9e3771f3ea",
@@ -3810,7 +3841,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a9f8bc78c19353113943",
@@ -3837,7 +3869,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b29392f3e1489d633d69",
@@ -3864,7 +3897,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "87ed7b34f5b282e445fa",
@@ -3882,6 +3916,196 @@
         "published_at": "2026-12-03T19:15:52Z",
         "primary": false,
         "excerpt": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capitalRussia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks that killed five people and led to 19 being taken to hospital for treatment.The roof above a central lobby of the Oasis mall in the Obolon district was hit before 9am, killing four and injuring 26, according to the city’s police, in a Russian strike that was not preceded by an air raid warning. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "b5403c22ce1a209892ae",
+    "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+    "category": "Elections",
+    "published_at": "2026-12-04T17:45:22Z",
+    "first_seen_at": "2026-12-04T17:57:34.163184Z",
+    "updated_at": "2026-12-04T17:57:34.163184Z",
+    "sources": [
+      {
+        "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-04T17:45:22Z",
+        "primary": false,
+        "excerpt": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9e6851da1579edc9e802",
+    "title": "Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’",
+    "category": "Elections",
+    "published_at": "2026-12-04T14:53:59Z",
+    "first_seen_at": "2026-12-04T17:57:34.163184Z",
+    "updated_at": "2026-12-04T17:57:34.163184Z",
+    "sources": [
+      {
+        "title": "Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/04/chuck-schumer-re-election-senate-majority-leader-democratic-reader-responses",
+        "publisher": "Guardian",
+        "category": "Elections",
+        "published_at": "2026-12-04T14:53:59Z",
+        "primary": false,
+        "excerpt": "‘Infuriated’ and ‘worried’ readers condemn Democrats’ choice of 76-year-old to continue to lead Senate DemocratsChuck Schumer’s re-election as Senate majority leader has prompted anger and disillusionment among Democratic voters, many of whom see his 38-12 victory over challenger Chris Van Hollen as a rejection of the political change they had demanded in the midterms’ historic blue wave.Speaking to the Guardian, voters across the US criticised the 76-year-old’s support for Israel and what they see as his failure to confront the Trump administration. Many also point to Schumer as emblematic of"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7ae675ead34d76bd3004",
+    "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+    "category": "U.S.",
+    "published_at": "2026-12-04T17:31:26Z",
+    "first_seen_at": "2026-12-04T17:57:34.163184Z",
+    "updated_at": "2026-12-04T17:57:34.163184Z",
+    "sources": [
+      {
+        "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+        "url": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T17:31:26Z",
+        "primary": false,
+        "excerpt": "A second federal judge late Thursday blocked President Donald Trump's proposed memorial arch, putting up an additional legal barrier against one of the administration's most contentious projects meant to reshape the nation's capital."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "670d001f354e72432a5e",
+    "title": "WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+    "category": "U.S.",
+    "published_at": "2026-12-04T16:35:06Z",
+    "first_seen_at": "2026-12-04T17:57:34.163184Z",
+    "updated_at": "2026-12-04T17:57:34.163184Z",
+    "sources": [
+      {
+        "title": "WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+        "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T16:35:06Z",
+        "primary": false,
+        "excerpt": "President Donald Trump plans to visit a computer chip factory in Arizona on Friday to highlight Taiwan Semiconductor Manufacturing Company's ambitious U.S. expansion plans as he stakes his economic policy on growing the artificial intelligence sector."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f31d705536e85ee3bc94",
+    "title": "Vance faces scrutiny over role in Huang’s return as Nvidia CEO",
+    "category": "World",
+    "published_at": "2026-12-04T16:57:13Z",
+    "first_seen_at": "2026-12-04T17:57:34.163184Z",
+    "updated_at": "2026-12-04T17:57:34.163184Z",
+    "sources": [
+      {
+        "title": "Vance faces scrutiny over role in Huang’s return as Nvidia CEO",
+        "url": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-04T16:57:13Z",
+        "primary": false,
+        "excerpt": "US vice-president reached out to Huang to help quell Nvidia board’s fears about CEO being national security riskWhat’s next for Nvidia and its beleaguered CEO Jensen Huang?JD Vance is facing growing scrutiny over the role he played in the return of Jensen Huang as Nvidia CEO after key details emerged during a bruising Senate hearing.The US vice-president reached out to Huang on behalf of the administration to help quell the Nvidia board of directors’ fears about Huang being a national security risk, Huang testified, after it was revealed the tech executive had an extramarital affair with a wom"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d196ce677b103bd36ba5",
+    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+    "category": "U.S.",
+    "published_at": "2026-12-04T17:42:40Z",
+    "first_seen_at": "2026-12-04T17:57:34.163184Z",
+    "updated_at": "2026-12-04T17:57:34.163184Z",
+    "sources": [
+      {
+        "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+        "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-04T17:42:40Z",
+        "primary": false,
+        "excerpt": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0662366be3f6ae77d8ed",
+    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+    "category": "World",
+    "published_at": "2026-12-04T17:30:48Z",
+    "first_seen_at": "2026-12-04T17:57:34.163184Z",
+    "updated_at": "2026-12-04T17:57:34.163184Z",
+    "sources": [
+      {
+        "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+        "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-04T17:30:48Z",
+        "primary": false,
+        "excerpt": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
       }
     ],
     "tier": "brief",
