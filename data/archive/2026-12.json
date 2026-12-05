@@ -3134,7 +3134,7 @@
         "excerpt": "This week’s best wildlife photographs from around the world Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -3162,7 +3162,7 @@
         "excerpt": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -3190,7 +3190,7 @@
         "excerpt": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -3218,7 +3218,7 @@
         "excerpt": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this yearOne of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside unregistered weapons after a search was said to have uncovered unregistered guns and ammunition as well as two elephant tusks and a dried lion skin that investigators claimed had not been declared to t"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -4149,7 +4149,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e1339eeac2a7d204b87b",
@@ -4176,7 +4177,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5e150fa5551a7486684e",
@@ -4203,7 +4205,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7ca3fa42bcb92d94a500",
@@ -4230,7 +4233,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6d7f804fe5264923cf6c",
@@ -4257,7 +4261,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "76be0da5ea175d2f14cf",
@@ -4284,7 +4289,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cd6763e6f00b68e60540",
@@ -4311,7 +4317,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "24b50d0283055165444d",
@@ -4329,6 +4336,961 @@
         "published_at": "2026-12-05T00:19:56Z",
         "primary": false,
         "excerpt": "Nearly one in four members of Congress will not return to their current seats when the new Congress convenes in January."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "2c39b82e6678e4f455b0",
+    "title": "Trump strongly defends war with Iran even after midterms drubbing",
+    "category": "Elections",
+    "published_at": "2026-12-05T02:37:29Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Trump strongly defends war with Iran even after midterms drubbing",
+        "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+        "publisher": "Guardian",
+        "category": "Elections",
+        "published_at": "2026-12-05T02:37:29Z",
+        "primary": false,
+        "excerpt": "President doubles down on decision to go to war despite voter anger that cost Republicans and spurred blue waveDonald Trump vigorously defend the war with Iran during remarks at the Reagan National Defense Forum on Friday, even as his party’s midterm drubbing shone a light into voters’ deep frustration over the conflict.“While other presidents have ignored dangerous threats, I have confronted them,” Trump said while speaking at the Ronald Reagan presidential library in Simi Valley, California. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2398dd3a393c45a497e5",
+    "title": "Trump picks Mike Waltz as next White House press secretary",
+    "category": "World",
+    "published_at": "2026-12-05T06:57:50Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Trump picks Mike Waltz as next White House press secretary",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-05T06:57:50Z",
+        "primary": false,
+        "excerpt": "The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new roleMichael Waltz, the ⁠US ambassador ⁠to ​the ‌United Nations, ‌will be the next White House press secretary, starting ‌on 1 January, Donald Trump said in ⁠a social media post ​late on ​Friday.“I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary,” the president wrote in a Truth Social post on Friday night. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6435a48492b034d31533",
+    "title": "Highway tunnel fire in China kills 26, state media reports",
+    "category": "World",
+    "published_at": "2026-12-05T06:05:38Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Highway tunnel fire in China kills 26, state media reports",
+        "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-05T06:05:38Z",
+        "primary": false,
+        "excerpt": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "09deb47a5005b12bcc17",
+    "title": "Meet the face behind a viral AI chatbot",
+    "category": "Technology",
+    "published_at": "2026-12-05T07:48:33Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Meet the face behind a viral AI chatbot",
+        "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-05T07:48:33Z",
+        "primary": false,
+        "excerpt": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times."
+      },
+      {
+        "title": "Meet the face behind a viral AI chatbot",
+        "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-05T06:56:25Z",
+        "primary": false,
+        "excerpt": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0485cfd5fb873bc70106",
+    "title": "Volunteers plant hundreds of wildflowers for bees",
+    "category": "Science",
+    "published_at": "2026-12-05T07:13:55Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Volunteers plant hundreds of wildflowers for bees",
+        "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-05T07:13:55Z",
+        "primary": false,
+        "excerpt": "The aim is to create a wildflower meadow for pollinators like bees, alongside trees and hedges."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "24c6e44dd6f2ef1ea663",
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "category": "Technology",
+    "published_at": "2026-12-05T06:57:02Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-05T06:57:02Z",
+        "primary": false,
+        "excerpt": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "28d462df1467d07d77bf",
+    "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+    "category": "World",
+    "published_at": "2026-12-05T07:24:13Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+        "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-05T07:24:13Z",
+        "primary": false,
+        "excerpt": "Cause of crash unknown, with pilot rescued by US drone boat after flying near the waterway and ejecting near the coast of OmanA US F-16 fighter jet pilot has been rescued after ejecting from the craft near the strait of Hormuz on Friday.US Central Command (Centcom) said the pilot was rescued “following an emergency ejection near the coast of Oman” and was in “good condition”. Earlier, a US official speaking on condition of anonymity to discuss the operation, said a drone boat was involved in the rescue. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5c2e52b792519e5b4e18",
+    "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+    "category": "U.S.",
+    "published_at": "2026-12-05T05:33:26Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+        "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T05:33:26Z",
+        "primary": false,
+        "excerpt": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ca33ccc87dfa54200d87",
+    "title": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
+    "category": "U.S.",
+    "published_at": "2026-12-04T21:11:49Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
+        "url": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T21:11:49Z",
+        "primary": false,
+        "excerpt": "While they still have the majority, House Republicans are expected to take one final crack next week at passing a bill to curb stock trading by members of Congress and the Supreme Court, as well as the president and vice president."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5eee443b017a421c05d2",
+    "title": "Federal court allows Kennedy Center's main building to close for renovations",
+    "category": "U.S.",
+    "published_at": "2026-12-04T20:55:52Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Federal court allows Kennedy Center's main building to close for renovations",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-04T20:55:52Z",
+        "primary": false,
+        "excerpt": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "851b1588200fd9ff99d4",
+    "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
+    "category": "U.S.",
+    "published_at": "2026-12-04T19:57:56Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
+        "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T19:57:56Z",
+        "primary": false,
+        "excerpt": "The court handed down the decision less than 24 hours before Hasan, who also wounded more than 30 people in an attack on fellow soldiers who were preparing to deploy, was set to die Saturday in the U.S. military's first execution since 1961."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5ced9c45697edb65c216",
+    "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+    "category": "World",
+    "published_at": "2026-12-05T05:25:10Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+        "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-05T05:25:10Z",
+        "primary": false,
+        "excerpt": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "648970d3a516f460c12b",
+    "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+    "category": "U.S.",
+    "published_at": "2026-12-04T19:43:17Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-04T19:43:17Z",
+        "primary": false,
+        "excerpt": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a260802d6821c183d1f3",
+    "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+    "category": "World",
+    "published_at": "2026-12-05T02:00:24Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+        "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-05T02:00:24Z",
+        "primary": false,
+        "excerpt": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bac59a2690d7028514d5",
+    "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+    "category": "U.S.",
+    "published_at": "2026-12-04T18:52:56Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+        "url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T18:52:56Z",
+        "primary": false,
+        "excerpt": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8eb2cc8fb514550ff546",
+    "title": "Second US judge blocks Trump's plan to build giant arch",
+    "category": "World",
+    "published_at": "2026-12-05T01:32:05Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Second US judge blocks Trump's plan to build giant arch",
+        "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-05T01:32:05Z",
+        "primary": false,
+        "excerpt": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "86744deec34b3c89e1b7",
+    "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+    "category": "U.S.",
+    "published_at": "2026-12-04T18:25:38Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+        "url": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T18:25:38Z",
+        "primary": false,
+        "excerpt": "The decision comes days before the Kennedy Center Honors ceremony on Monday, Dec. 7. The ceremony has already been scheduled to take place at the Capital One Arena in Washington D.C."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cbf1dfb2cea05e89e325",
+    "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+    "category": "World",
+    "published_at": "2026-12-04T18:49:14Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+        "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-04T18:49:14Z",
+        "primary": false,
+        "excerpt": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the KremlinAndy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supposed leaked phone call it claimed showed them plotting to seize Kaliningrad.Downing Street and the Élysée Palace published a joint statement saying they vehemently deny the existence of any such call. They described it as a “new low for the Kremlin and clearly a tactic to distract from our efforts to secure a just and l"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8759ed3dda59219f3e09",
+    "title": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
+    "category": "U.S.",
+    "published_at": "2026-12-04T11:00:00Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
+        "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-04T11:00:00Z",
+        "primary": false,
+        "excerpt": "The post A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bdeb6c67854cc57dbac1",
+    "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+    "category": "World",
+    "published_at": "2026-12-04T10:00:00Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-04T10:00:00Z",
+        "primary": false,
+        "excerpt": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "be44b0da521bad30870b",
+    "title": "A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up?",
+    "category": "U.S.",
+    "published_at": "2026-12-04T10:00:00Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up?",
+        "url": "https://www.propublica.org/article/illegal-dumping-adobe-mountain-three-sisters-california-enforcement",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-04T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up? appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e490825f35ba207f21cd",
+    "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
+    "category": "World",
+    "published_at": "2026-12-04T17:11:00Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-04T17:11:00Z",
+        "primary": false,
+        "excerpt": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in LondonNan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Gallery as “outrageous and unnecessary”.The 73-year-old American photographer and activist said she was “upset” that the disclaimer was prominently displayed while her own statement about the work had been placed inside the screening room. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5103007a18d53ab39790",
+    "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+    "category": "U.S.",
+    "published_at": "2026-12-05T03:49:54Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T03:49:54Z",
+        "primary": false,
+        "excerpt": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7899b99b9d383e210d79",
+    "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+    "category": "World",
+    "published_at": "2026-12-04T15:04:53Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+        "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-04T15:04:53Z",
+        "primary": false,
+        "excerpt": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat NetanyahuThe Israeli prime ministerial hopeful Gadi Eisenkot has met the president as he races to shore up political alliances before a Sunday deadline to form a coalition government.Eisenkot, whose party Yashar was endorsed by a majority of 67 lawmakers, was tasked by the president, Isaac Herzog, with forming a governing coalition. To create a government, Eisenkot has had to make deals with Arab and Orthodox Jewish parties, an unlikely coalition united by their desire to unseat the careta"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "43a8e125fa988ac0aa8e",
+    "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+    "category": "U.S.",
+    "published_at": "2026-12-05T00:01:12Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+        "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T00:01:12Z",
+        "primary": false,
+        "excerpt": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7d574095e596728f851e",
+    "title": "Five killed in explosion at Russian nuclear centre, officials say",
+    "category": "World",
+    "published_at": "2026-12-04T18:19:52Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Five killed in explosion at Russian nuclear centre, officials say",
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-04T18:19:52Z",
+        "primary": false,
+        "excerpt": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ad1d9bf0436b25cfa373",
+    "title": "Economy 'closer to 1920s' than we should be comfortable with, economist warns",
+    "category": "U.S.",
+    "published_at": "2026-12-04T23:55:38Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Economy 'closer to 1920s' than we should be comfortable with, economist warns",
+        "url": "https://www.pbs.org/newshour/show/economy-closer-to-1920s-than-we-should-be-comfortable-with-economist-warns",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T23:55:38Z",
+        "primary": false,
+        "excerpt": "The U.S. economy unexpectedly lost 6,000 jobs in November, falling well short of expectations. Economists had predicted a gain of 90,000 jobs. The unemployment rate did tick down to 4% due in part to more Americans dropping out of the labor force. William Brangham spoke with economist Kathryn Anne Edwards to break down what this means for workers trying to navigate the job market."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d01864d5ccfbee27cb86",
+    "title": "What we know about deadly accident at Russian nuclear centre",
+    "category": "World",
+    "published_at": "2026-12-04T14:19:25Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "What we know about deadly accident at Russian nuclear centre",
+        "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-04T14:19:25Z",
+        "primary": false,
+        "excerpt": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ec21cff90fde73728f3e",
+    "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+    "category": "U.S.",
+    "published_at": "2026-12-04T19:33:51Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-04T19:33:51Z",
+        "primary": false,
+        "excerpt": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7b20f52810fd15e64d76",
+    "title": "Florida's Moriah Murray says she was physically attacked in fight involving teammates",
+    "category": "U.S.",
+    "published_at": "2026-12-05T04:16:40Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Florida's Moriah Murray says she was physically attacked in fight involving teammates",
+        "url": "https://www.theguardian.com/sport/2026/dec/04/florida-gators-womens-basketball-moriah-murray-altercation",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-05T04:16:40Z",
+        "primary": false,
+        "excerpt": "Murray says videos show only the end of incidentFlorida dismissed three players after Monday fightWeathersby and Jones say they tried to defuse fightFlorida guard Moriah Murray said she was physically attacked during an off-campus altercation among teammates that led to the dismissal of three players from the women’s basketball team.In a statement posted on social media through her attorneys on Friday, Murray said she wanted to address speculation about the incident. Florida dismissed leading scorer Kiyomi McMiller, leading rebounder Jade Weathersby and guard Jordan Jones on Wednesday. Continu"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9aea9417a44e08481708",
+    "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
+    "category": "U.S.",
+    "published_at": "2026-12-04T23:50:29Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T23:50:29Z",
+        "primary": false,
+        "excerpt": "In our news wrap Friday, former national security adviser John Bolton was sentenced to six months in federal prison for sending classified information to his relatives, the Supreme Court will not halt the firing squad execution of Fort Hood shooter Nidal Hasan and Russian authorities say a blast killed five people at its top nuclear weapons research facility."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bd840e6a8d18171792f1",
+    "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+    "category": "U.S.",
+    "published_at": "2026-12-04T16:21:45Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+        "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-04T16:21:45Z",
+        "primary": false,
+        "excerpt": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4a2756e99a6f31b83f45",
+    "title": "ICE detainees in Wisconsin and Texas on hunger strike over harsh conditions",
+    "category": "U.S.",
+    "published_at": "2026-12-05T01:45:52Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "ICE detainees in Wisconsin and Texas on hunger strike over harsh conditions",
+        "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-05T01:45:52Z",
+        "primary": false,
+        "excerpt": "Detainees at eight US locations are now protesting against unsanitary conditions, poor food and prolonged detentionImmigrants detained in two separate facilities announced a hunger strike recently, raising the number of Immigration and Customs Enforcement (ICE) detention centers that experienced such extreme protests to eight in just one week.Immigrants detained in a Wisconsin facility have been on hunger strike for several days – while women detained inside a Texas facility announced a hunger strike on Thursday. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2069a3fd9caaa78ee4a2",
+    "title": "Flu cases surge across the U.S., fueled by holiday gatherings and shopping",
+    "category": "U.S.",
+    "published_at": "2026-12-04T23:45:17Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "Flu cases surge across the U.S., fueled by holiday gatherings and shopping",
+        "url": "https://www.pbs.org/newshour/health/flu-cases-surge-across-the-u-s-fueled-by-holiday-gatherings-and-shopping",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T23:45:17Z",
+        "primary": false,
+        "excerpt": "In its latest update Friday, the Centers for Disease Control and Prevention said 30 states reported high or very high levels of flu-like illness last week — nearly double the number from the week before."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5de4180d8806f384ea69",
+    "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+    "category": "U.S.",
+    "published_at": "2026-12-04T14:25:02Z",
+    "first_seen_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "sources": [
+      {
+        "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-04T14:25:02Z",
+        "primary": false,
+        "excerpt": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park."
       }
     ],
     "tier": "brief",
