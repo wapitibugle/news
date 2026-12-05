@@ -4373,7 +4373,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2398dd3a393c45a497e5",
@@ -4400,7 +4401,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6435a48492b034d31533",
@@ -4427,7 +4429,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "09deb47a5005b12bcc17",
@@ -4463,7 +4466,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0485cfd5fb873bc70106",
@@ -4490,7 +4494,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "24c6e44dd6f2ef1ea663",
@@ -4517,7 +4522,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "28d462df1467d07d77bf",
@@ -4544,7 +4550,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5c2e52b792519e5b4e18",
@@ -4552,7 +4559,7 @@
     "category": "U.S.",
     "published_at": "2026-12-05T05:33:26Z",
     "first_seen_at": "2026-12-05T09:03:22.499322Z",
-    "updated_at": "2026-12-05T09:03:22.499322Z",
+    "updated_at": "2026-12-05T17:58:58.616909Z",
     "sources": [
       {
         "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
@@ -4562,6 +4569,15 @@
         "published_at": "2026-12-05T05:33:26Z",
         "primary": false,
         "excerpt": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary."
+      },
+      {
+        "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+        "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T15:29:06Z",
+        "primary": false,
+        "excerpt": "His move to leave the U.N. to become the most visible representative of the administration after Trump is a sign that Waltz has recovered his standing in the president's inner circle."
       }
     ],
     "tier": "brief",
@@ -4571,7 +4587,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ca33ccc87dfa54200d87",
@@ -4598,7 +4615,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5eee443b017a421c05d2",
@@ -4625,7 +4643,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "851b1588200fd9ff99d4",
@@ -4652,7 +4671,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5ced9c45697edb65c216",
@@ -4679,7 +4699,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "648970d3a516f460c12b",
@@ -4706,7 +4727,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a260802d6821c183d1f3",
@@ -4733,7 +4755,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bac59a2690d7028514d5",
@@ -4760,7 +4783,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8eb2cc8fb514550ff546",
@@ -4787,7 +4811,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "86744deec34b3c89e1b7",
@@ -4814,7 +4839,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cbf1dfb2cea05e89e325",
@@ -4841,7 +4867,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8759ed3dda59219f3e09",
@@ -4868,7 +4895,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bdeb6c67854cc57dbac1",
@@ -4895,7 +4923,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "be44b0da521bad30870b",
@@ -4922,7 +4951,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e490825f35ba207f21cd",
@@ -4949,7 +4979,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5103007a18d53ab39790",
@@ -4976,7 +5007,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7899b99b9d383e210d79",
@@ -5003,7 +5035,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "43a8e125fa988ac0aa8e",
@@ -5030,7 +5063,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7d574095e596728f851e",
@@ -5057,7 +5091,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ad1d9bf0436b25cfa373",
@@ -5084,7 +5119,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d01864d5ccfbee27cb86",
@@ -5111,7 +5147,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ec21cff90fde73728f3e",
@@ -5138,7 +5175,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7b20f52810fd15e64d76",
@@ -5165,7 +5203,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9aea9417a44e08481708",
@@ -5192,7 +5231,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bd840e6a8d18171792f1",
@@ -5219,7 +5259,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4a2756e99a6f31b83f45",
@@ -5246,7 +5287,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2069a3fd9caaa78ee4a2",
@@ -5273,7 +5315,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5de4180d8806f384ea69",
@@ -5291,6 +5334,223 @@
         "published_at": "2026-12-04T14:25:02Z",
         "primary": false,
         "excerpt": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "1c927b3ad84159aa0213",
+    "title": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
+    "category": "Elections",
+    "published_at": "2026-12-05T16:42:30Z",
+    "first_seen_at": "2026-12-05T17:58:58.616909Z",
+    "updated_at": "2026-12-05T17:58:58.616909Z",
+    "sources": [
+      {
+        "title": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots",
+        "publisher": "Guardian",
+        "category": "Elections",
+        "published_at": "2026-12-05T16:42:30Z",
+        "primary": false,
+        "excerpt": "David Fournier was trailing Republican incumbent before 2,567 ballots were discovered and countedElection officials in Ohio’s Lucas county unanimously approved revised election results on Friday after the discovery of thousands of previously uncounted ballots overturned a closely contest state house race’s initial outcome – catapulting a Democrat to a dramatic victory against a Republican.Figures released on Friday evening placed Democratic attorney David Fournier ahead of Ed Schimmel, the Republican mayor of Northwood, in the contest for the Ohio state house’s 44th district seat. Continue rea"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6dbc642360f095170276",
+    "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
+    "category": "World",
+    "published_at": "2026-12-05T16:39:24Z",
+    "first_seen_at": "2026-12-05T17:58:58.616909Z",
+    "updated_at": "2026-12-05T17:58:58.616909Z",
+    "sources": [
+      {
+        "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-05T16:39:24Z",
+        "primary": false,
+        "excerpt": "Prosecutors are asking for life sentence for man who confessed to killing healthcare CEO Brian ThompsonLuigi Mangione, the man who admitted to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk in 2024, urged a US judge to sentence him to no ⁠more than 25 years in ⁠prison in a court filing ​on Saturday.In a letter to the US district judge Margaret Garnett attached to his lawyers’ sentencing memorandum, the 28-year-old apologized to Thompson’s family and said his supporters were wrong to celebrate his actions. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bc52922065100823b1bc",
+    "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+    "category": "U.S.",
+    "published_at": "2026-12-05T16:49:09Z",
+    "first_seen_at": "2026-12-05T17:58:58.616909Z",
+    "updated_at": "2026-12-05T17:58:58.616909Z",
+    "sources": [
+      {
+        "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+        "url": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T16:49:09Z",
+        "primary": false,
+        "excerpt": "U.S. District Judge Richard Stearns, who was nominated by former President Bill Clinton, granted six refugees and two groups serving refugees a partial summary judgment as well as class certification."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9a8136735f1db1e2d250",
+    "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+    "category": "World",
+    "published_at": "2026-12-05T16:23:16Z",
+    "first_seen_at": "2026-12-05T17:58:58.616909Z",
+    "updated_at": "2026-12-05T17:58:58.616909Z",
+    "sources": [
+      {
+        "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+        "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-05T16:23:16Z",
+        "primary": false,
+        "excerpt": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charterThe Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said.It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "db818bfad322944c8ae4",
+    "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+    "category": "World",
+    "published_at": "2026-12-05T15:56:01Z",
+    "first_seen_at": "2026-12-05T17:58:58.616909Z",
+    "updated_at": "2026-12-05T17:58:58.616909Z",
+    "sources": [
+      {
+        "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+        "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-05T15:56:01Z",
+        "primary": false,
+        "excerpt": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photoRussian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injuring five including two young children.Video footage of the attack showed a group posing for pictures with Ukrainian flags in front of the 20-metre tall tree as the drone struck and then exploded, in the latest Russian strike on a civilian target. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "96b784db2673580e1cd7",
+    "title": "Trump renames California national forest after John Wayne days after airport removal",
+    "category": "U.S.",
+    "published_at": "2026-12-05T17:13:08Z",
+    "first_seen_at": "2026-12-05T17:58:58.616909Z",
+    "updated_at": "2026-12-05T17:58:58.616909Z",
+    "sources": [
+      {
+        "title": "Trump renames California national forest after John Wayne days after airport removal",
+        "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T17:13:08Z",
+        "primary": false,
+        "excerpt": "California's Orange County voted Tuesday to drop the movie star's name from its airport after discussing his past racist remarks. Trump had called the decision \"terrible\" and said he was looking into possible federal action."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a013e5d3af741fd81bf7",
+    "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
+    "category": "U.S.",
+    "published_at": "2026-12-05T17:03:49Z",
+    "first_seen_at": "2026-12-05T17:58:58.616909Z",
+    "updated_at": "2026-12-05T17:58:58.616909Z",
+    "sources": [
+      {
+        "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
+        "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T17:03:49Z",
+        "primary": false,
+        "excerpt": "The annual Doha Forum in Qatar's capital brought together a region that has seen key economic and other infrastructure targeted in the war that still has no end in sight."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "781cd47d948357c939fb",
+    "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
+    "category": "U.S.",
+    "published_at": "2026-12-05T16:07:12Z",
+    "first_seen_at": "2026-12-05T17:58:58.616909Z",
+    "updated_at": "2026-12-05T17:58:58.616909Z",
+    "sources": [
+      {
+        "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
+        "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T16:07:12Z",
+        "primary": false,
+        "excerpt": "Liang Jie Cai, 42, was heading back from work when three people approached him in a subway car, according to officials and graphic video shared across social media. Liang was punched and kicked in the attack, which spilled out onto the platform."
       }
     ],
     "tier": "brief",
