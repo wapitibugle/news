@@ -3953,7 +3953,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9e6851da1579edc9e802",
@@ -3980,7 +3981,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7ae675ead34d76bd3004",
@@ -4007,7 +4009,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "670d001f354e72432a5e",
@@ -4034,7 +4037,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f31d705536e85ee3bc94",
@@ -4061,7 +4065,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d196ce677b103bd36ba5",
@@ -4088,7 +4093,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0662366be3f6ae77d8ed",
@@ -4106,6 +4112,223 @@
         "published_at": "2026-12-04T17:30:48Z",
         "primary": false,
         "excerpt": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "d2e30908291172483bc8",
+    "title": "Small plane drops leaflets over Havana calling for free elections in Cuba",
+    "category": "Elections",
+    "published_at": "2026-12-04T21:40:52Z",
+    "first_seen_at": "2026-12-05T00:57:28.211666Z",
+    "updated_at": "2026-12-05T00:57:28.211666Z",
+    "sources": [
+      {
+        "title": "Small plane drops leaflets over Havana calling for free elections in Cuba",
+        "url": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-04T21:40:52Z",
+        "primary": false,
+        "excerpt": "A small plane dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e1339eeac2a7d204b87b",
+    "title": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
+    "category": "U.S.",
+    "published_at": "2026-12-04T22:16:55Z",
+    "first_seen_at": "2026-12-05T00:57:28.211666Z",
+    "updated_at": "2026-12-05T00:57:28.211666Z",
+    "sources": [
+      {
+        "title": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-04T22:16:55Z",
+        "primary": false,
+        "excerpt": "As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply with their oversight requests."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5e150fa5551a7486684e",
+    "title": "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs",
+    "category": "U.S.",
+    "published_at": "2026-12-04T23:51:40Z",
+    "first_seen_at": "2026-12-05T00:57:28.211666Z",
+    "updated_at": "2026-12-05T00:57:28.211666Z",
+    "sources": [
+      {
+        "title": "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs",
+        "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-04T23:51:40Z",
+        "primary": false,
+        "excerpt": "Nvidia said Friday it missed a deadline for filing a quarterly report after identifying weaknesses in its internal controls over financial reporting."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7ca3fa42bcb92d94a500",
+    "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
+    "category": "U.S.",
+    "published_at": "2026-12-04T23:19:36Z",
+    "first_seen_at": "2026-12-05T00:57:28.211666Z",
+    "updated_at": "2026-12-05T00:57:28.211666Z",
+    "sources": [
+      {
+        "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
+        "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-04T23:19:36Z",
+        "primary": false,
+        "excerpt": "Shooting is latest in series of incidents involving federal immigration officials since Trump returned to officeA federal immigration officer shot someone on Friday afternoon in Texas, the San Antonio police department and the city’s mayor announced.Friday’s shooting is only the latest by an Immigration and Customs Enforcement (ICE) official amid the aggressive anti-immigrant crackdown that Donald Trump has pursued during his second presidency. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6d7f804fe5264923cf6c",
+    "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+    "category": "U.S.",
+    "published_at": "2026-12-04T22:25:00Z",
+    "first_seen_at": "2026-12-05T00:57:28.211666Z",
+    "updated_at": "2026-12-05T00:57:28.211666Z",
+    "sources": [
+      {
+        "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+        "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-04T22:25:00Z",
+        "primary": false,
+        "excerpt": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "76be0da5ea175d2f14cf",
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "category": "U.S.",
+    "published_at": "2026-12-05T00:16:41Z",
+    "first_seen_at": "2026-12-05T00:57:28.211666Z",
+    "updated_at": "2026-12-05T00:57:28.211666Z",
+    "sources": [
+      {
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-05T00:16:41Z",
+        "primary": false,
+        "excerpt": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\"."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cd6763e6f00b68e60540",
+    "title": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
+    "category": "U.S.",
+    "published_at": "2026-12-04T23:28:59Z",
+    "first_seen_at": "2026-12-05T00:57:28.211666Z",
+    "updated_at": "2026-12-05T00:57:28.211666Z",
+    "sources": [
+      {
+        "title": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-04T23:28:59Z",
+        "primary": false,
+        "excerpt": "Ten years ago, a man walked into a neighborhood pizza shop in Washington, D.C., and started firing a gun. \"Pizzagate\" — as it's now known — has left a lasting mark on American politics."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "24b50d0283055165444d",
+    "title": "110 House members and 19 senators will not return to their seats in Congress next term",
+    "category": "U.S.",
+    "published_at": "2026-12-05T00:19:56Z",
+    "first_seen_at": "2026-12-05T00:57:28.211666Z",
+    "updated_at": "2026-12-05T00:57:28.211666Z",
+    "sources": [
+      {
+        "title": "110 House members and 19 senators will not return to their seats in Congress next term",
+        "url": "https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T00:19:56Z",
+        "primary": false,
+        "excerpt": "Nearly one in four members of Congress will not return to their current seats when the new Congress convenes in January."
       }
     ],
     "tier": "brief",
