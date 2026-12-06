@@ -4459,7 +4459,7 @@
         "excerpt": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -4487,7 +4487,7 @@
         "excerpt": "The aim is to create a wildflower meadow for pollinators like bees, alongside trees and hedges."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -4515,7 +4515,7 @@
         "excerpt": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -5595,7 +5595,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e1bb2685ccbf84803c2f",
@@ -5622,7 +5623,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b32b233dd2e106e1fd31",
@@ -5649,7 +5651,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "644d065a005bd5eee645",
@@ -5676,7 +5679,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "35475fc1f79df17858d1",
@@ -5703,7 +5707,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7d91e79b361c6d75dafa",
@@ -5723,14 +5728,15 @@
         "excerpt": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2562995781ef9cb23a73",
@@ -5751,6 +5757,952 @@
       }
     ],
     "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "dc1eeeabc622d3ffcfda",
+    "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+    "category": "World",
+    "published_at": "2026-12-06T06:00:46Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+        "url": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-06T06:00:46Z",
+        "primary": false,
+        "excerpt": "Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities The UK’s flagship plans to deter Israeli settlement expansion in the West Bank will not have the intended impact and need to be redrafted, pro-Palestinian sanctions experts have told the foreign secretary.Ed Miliband announced the groundbreaking sanctions on unlawful settlements in September when he said the UK government accepted a 2024 international court of justice ruling that the Israel occupation of Palestine was unlawful. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "25c2332dabb38fe21a04",
+    "title": "‘I know he’s watching’: David Benavidez calls out Opetaia after routing Cieślak to unify belts",
+    "category": "U.S.",
+    "published_at": "2026-12-06T05:46:22Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "‘I know he’s watching’: David Benavidez calls out Opetaia after routing Cieślak to unify belts",
+        "url": "https://www.theguardian.com/sport/2026/dec/06/david-benavidez-michal-cieslak-cruiserweight-jai-opetaia",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T05:46:22Z",
+        "primary": false,
+        "excerpt": "Benavidez drops Cieślak twice in third-round TKOPhoenix native unifies three cruiserweight titlesBenavidez targets May fight with unbeaten OpetaiaDavid Benavidez stopped Michał Cieślak in the third round on Saturday night in Glendale, Arizona, to add the WBC cruiserweight title to his WBA and WBO belts, then called out Australia’s unbeaten Jai Opetaia for a fight in May.Benavidez (33-0, 27 KOs), a 29-year-old Phoenix native, was a lopsided favorite against an opponent coming off a 17-month layoff at the Desert Diamond Arena. Cieślak (28-3, 22 KOs) came out strong in the opening round, but the "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "22b7fc955d10b0c99204",
+    "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+    "category": "World",
+    "published_at": "2026-12-06T05:15:15Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+        "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-06T05:15:15Z",
+        "primary": false,
+        "excerpt": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligenceVladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said.The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Ratcliffe said, but Putin might be forced to the negotiating ⁠table as more Russians see Ukraine’s longer-range strikes hitting targets in Moscow and St Petersburg. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9ee4d4c4870a4a503471",
+    "title": "Rare butterfly's future 'can't be taken for granted'",
+    "category": "Science",
+    "published_at": "2026-12-06T06:30:24Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Rare butterfly's future 'can't be taken for granted'",
+        "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-06T06:30:24Z",
+        "primary": false,
+        "excerpt": "Experts warn the survival of Britain's swallowtail butterfly is under threat."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3649ba812c44ce682816",
+    "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
+    "category": "Outdoors",
+    "published_at": "2026-12-06T07:16:02Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-06T07:16:02Z",
+        "primary": false,
+        "excerpt": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on SundayGet our breaking news email, free app or daily news podcastA local surfer has been identified as the young man killed in a shark attack in front of onlookers at an isolated New South Wales beach.Partial human remains and a broken board were earlier found in the search for Phillip Davies, a 22-year-old surfer who went missing from Handkerchief Beach on Sunday morning. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "72b440e631e5aacbdce2",
+    "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+    "category": "Science",
+    "published_at": "2026-12-06T06:29:25Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+        "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-06T06:29:25Z",
+        "primary": false,
+        "excerpt": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5f8dbf4080f2301679d2",
+    "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+    "category": "Science",
+    "published_at": "2026-12-06T05:05:00Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-06T05:05:00Z",
+        "primary": true,
+        "excerpt": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "76a9b31a5db0cb1dd29f",
+    "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
+    "category": "Health",
+    "published_at": "2026-12-05T10:00:00Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+        "publisher": "NPR",
+        "category": "Health",
+        "published_at": "2026-12-05T10:00:00Z",
+        "primary": false,
+        "excerpt": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6bfaba9d9211a2d05c0e",
+    "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+    "category": "U.S.",
+    "published_at": "2026-12-05T20:46:34Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+        "url": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T20:46:34Z",
+        "primary": false,
+        "excerpt": "Juan Proano, the CEO of the League of United Latin American Citizens, or LULAC, said 48-year-old Jose Marcos Izaguirre was on his way to paint a gym with a family crew when ICE agents stopped them. Proano said he spoke with Leslie Ramirez, Izaguirre's sister-in-law, on Saturday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "45d571b84e0bdb31817c",
+    "title": "Historian Alexander Aviña examines Trump administration policies in Latin America",
+    "category": "U.S.",
+    "published_at": "2026-12-05T12:39:50Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Historian Alexander Aviña examines Trump administration policies in Latin America",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6062156/historian-alexander-avina-examines-trump-administration-policies-in-latin-america",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T12:39:50Z",
+        "primary": false,
+        "excerpt": "NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history at Arizona State University, about the Trump Administrations policies in the region."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "64be8d41e29efbfd8caa",
+    "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+    "category": "World",
+    "published_at": "2026-12-05T10:04:08Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-05T10:04:08Z",
+        "primary": false,
+        "excerpt": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "893800af953fe1a924d6",
+    "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+    "category": "U.S.",
+    "published_at": "2026-12-05T10:00:00Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+        "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T10:00:00Z",
+        "primary": false,
+        "excerpt": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "18510d0884ec7b4debb3",
+    "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
+    "category": "Business",
+    "published_at": "2026-12-05T12:39:55Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+        "publisher": "NPR",
+        "category": "Business",
+        "published_at": "2026-12-05T12:39:55Z",
+        "primary": false,
+        "excerpt": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "872b9412e49550e1a44e",
+    "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+    "category": "World",
+    "published_at": "2026-12-05T13:49:14Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-05T13:49:14Z",
+        "primary": false,
+        "excerpt": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agencyWhy has MI6 chief issued warnings about Russian AI cyber-attacks?The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare.Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "421fde8402fc96ffaf4e",
+    "title": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
+    "category": "U.S.",
+    "published_at": "2026-12-05T10:00:00Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
+        "url": "https://www.propublica.org/article/private-school-enrollment-contracts-expulsions",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-05T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "643197cae79d1878c00b",
+    "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+    "category": "World",
+    "published_at": "2026-12-05T13:01:34Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+        "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-05T13:01:34Z",
+        "primary": false,
+        "excerpt": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reportsTwenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.“A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cf2aa725074943027b68",
+    "title": "Does this weed killer cause cancer? Answering questions on glyphosate after new scientific reports",
+    "category": "U.S.",
+    "published_at": "2026-12-05T19:12:06Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Does this weed killer cause cancer? Answering questions on glyphosate after new scientific reports",
+        "url": "https://www.pbs.org/newshour/health/does-this-weed-killer-cause-cancer-answering-questions-on-glyphosate-after-new-scientific-reports",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T19:12:06Z",
+        "primary": false,
+        "excerpt": "Over at least the past two decades, at least one group of researchers concluded glyphosate likely causes cancer in humans, while others maintain it is safe and not carcinogenic when used as instructed."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "de3db976df01a77ed348",
+    "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+    "category": "World",
+    "published_at": "2026-12-05T12:52:49Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-05T12:52:49Z",
+        "primary": false,
+        "excerpt": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, ministers have been told.Nick Ireland, the leader of Dorset council, said he was concerned that a retaliatory attempt by Moscow to scuttle the ship or a battering from winter storms could cause an oil spill off the Jurassic Coast, England’s only Unesco natural world heritage site. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d7fe13caa80a97251eb6",
+    "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
+    "category": "U.S.",
+    "published_at": "2026-12-05T18:22:37Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
+        "url": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T18:22:37Z",
+        "primary": false,
+        "excerpt": "Mangione, whom some people have lionized as a standard-bearer for frustrations with the U.S. healthcare system, declared: \"I am certainly not a hero.\" \"Any admiration people have directed toward me is both unwarranted and misplaced,\" he added."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d2ece94f5073a52365ee",
+    "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+    "category": "World",
+    "published_at": "2026-12-05T11:00:24Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+        "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-05T11:00:24Z",
+        "primary": false,
+        "excerpt": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffsNew Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand.Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ff119ed68585820f4f5a",
+    "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+    "category": "U.S.",
+    "published_at": "2026-12-06T02:39:16Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+        "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-06T02:39:16Z",
+        "primary": false,
+        "excerpt": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9d6d22be0d910a0be37e",
+    "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+    "category": "U.S.",
+    "published_at": "2026-12-05T15:52:19Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+        "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T15:52:19Z",
+        "primary": false,
+        "excerpt": "His execution — the first conducted by the military since 1961 and the only one by a firing squad since 1945 — was witnessed by around 55 people including relatives of the victims and some of the 30 or so people wounded in the attack."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c5d06b25d29695bdc85b",
+    "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+    "category": "U.S.",
+    "published_at": "2026-12-06T00:28:49Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T00:28:49Z",
+        "primary": false,
+        "excerpt": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f6e9945b05e448b810f8",
+    "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+    "category": "U.S.",
+    "published_at": "2026-12-05T15:42:04Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+        "url": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-05T15:42:04Z",
+        "primary": false,
+        "excerpt": "The committees said Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during his testimony, according to a summary of the more than 250-page transcript."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "dcf848d015fc462f9138",
+    "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+    "category": "U.S.",
+    "published_at": "2026-12-05T19:27:13Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T19:27:13Z",
+        "primary": false,
+        "excerpt": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cd91bec73d67cd99ab4c",
+    "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+    "category": "U.S.",
+    "published_at": "2026-12-05T14:22:41Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T14:22:41Z",
+        "primary": false,
+        "excerpt": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fa1afb1a544464ece8a4",
+    "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+    "category": "U.S.",
+    "published_at": "2026-12-05T12:39:58Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T12:39:58Z",
+        "primary": false,
+        "excerpt": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "76c1dea0b413cd89e248",
+    "title": "New York City activists rally against plan to raze and rebuild public housing",
+    "category": "U.S.",
+    "published_at": "2026-12-06T00:43:28Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "New York City activists rally against plan to raze and rebuild public housing",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T00:43:28Z",
+        "primary": false,
+        "excerpt": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housingDozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, on Saturday, decrying the city’s plan to raze and rebuild a Manhattan public housing development.Private developers are set to construct mixed-income units on a parcel where the Fulton and Elliott-Chelsea houses currently stand in Chelsea. Tenants have been promised apartments in the new building. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "790ab29db726da638e99",
+    "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill",
+    "category": "U.S.",
+    "published_at": "2026-12-05T12:39:45Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T12:39:45Z",
+        "primary": false,
+        "excerpt": "We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well as the sticking points in Congress on passing an urgently needed government funding bill."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4541f04c01026571a406",
+    "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+    "category": "U.S.",
+    "published_at": "2026-12-05T19:32:56Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-05T19:32:56Z",
+        "primary": false,
+        "excerpt": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safePete Hegseth finally got what he wanted.After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "85c49194aa7e07f76dde",
+    "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+    "category": "U.S.",
+    "published_at": "2026-12-05T12:00:00Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T12:00:00Z",
+        "primary": false,
+        "excerpt": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2060fa1cfd5b7cd24246",
+    "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+    "category": "U.S.",
+    "published_at": "2026-12-05T19:15:21Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-05T19:15:21Z",
+        "primary": false,
+        "excerpt": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secureAnthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet.The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9e43cbe2ab8298c6a85b",
+    "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+    "category": "U.S.",
+    "published_at": "2026-12-05T10:43:08Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+        "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T10:43:08Z",
+        "primary": false,
+        "excerpt": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ff66029e1546366b67f3",
+    "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
+    "category": "U.S.",
+    "published_at": "2026-12-05T19:09:49Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-05T19:09:49Z",
+        "primary": false,
+        "excerpt": "Authorities say man also shattered windows of government building before boat incident on state’s upper peninsula A 27-year-old Chicago man shattered the windows of a government building in Michigan on Friday night, before sneaking on to a US Coast Guard boat and activating its sprinkler system, state authorities say.It’s unclear how the man gained access to the Biscayne Bay, a 140ft vessel moored in St Ignace, a lakeside city at the south-eastern tip of Michigan’s upper peninsula. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b898a14ebc1bfb1e0cac",
+    "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+    "category": "U.S.",
+    "published_at": "2026-12-05T10:02:00Z",
+    "first_seen_at": "2026-12-06T07:31:16.762122Z",
+    "updated_at": "2026-12-06T07:31:16.762122Z",
+    "sources": [
+      {
+        "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T10:02:00Z",
+        "primary": false,
+        "excerpt": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones."
+      }
+    ],
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
