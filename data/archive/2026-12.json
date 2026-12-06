@@ -5791,7 +5791,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "25c2332dabb38fe21a04",
@@ -5818,7 +5819,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "22b7fc955d10b0c99204",
@@ -5845,7 +5847,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9ee4d4c4870a4a503471",
@@ -5872,7 +5875,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3649ba812c44ce682816",
@@ -5899,7 +5903,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "72b440e631e5aacbdce2",
@@ -5926,7 +5931,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5f8dbf4080f2301679d2",
@@ -5953,7 +5959,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "76a9b31a5db0cb1dd29f",
@@ -5973,14 +5980,15 @@
         "excerpt": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6bfaba9d9211a2d05c0e",
@@ -6007,7 +6015,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "45d571b84e0bdb31817c",
@@ -6034,7 +6043,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "64be8d41e29efbfd8caa",
@@ -6061,7 +6071,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "893800af953fe1a924d6",
@@ -6088,7 +6099,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "18510d0884ec7b4debb3",
@@ -6115,7 +6127,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "872b9412e49550e1a44e",
@@ -6142,7 +6155,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "421fde8402fc96ffaf4e",
@@ -6169,7 +6183,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "643197cae79d1878c00b",
@@ -6196,7 +6211,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cf2aa725074943027b68",
@@ -6223,7 +6239,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "de3db976df01a77ed348",
@@ -6250,7 +6267,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d7fe13caa80a97251eb6",
@@ -6277,7 +6295,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d2ece94f5073a52365ee",
@@ -6304,7 +6323,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ff119ed68585820f4f5a",
@@ -6331,7 +6351,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9d6d22be0d910a0be37e",
@@ -6358,7 +6379,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c5d06b25d29695bdc85b",
@@ -6385,7 +6407,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f6e9945b05e448b810f8",
@@ -6412,7 +6435,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "dcf848d015fc462f9138",
@@ -6439,7 +6463,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cd91bec73d67cd99ab4c",
@@ -6466,7 +6491,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fa1afb1a544464ece8a4",
@@ -6493,7 +6519,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "76c1dea0b413cd89e248",
@@ -6520,7 +6547,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "790ab29db726da638e99",
@@ -6547,7 +6575,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4541f04c01026571a406",
@@ -6574,7 +6603,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "85c49194aa7e07f76dde",
@@ -6601,7 +6631,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2060fa1cfd5b7cd24246",
@@ -6628,7 +6659,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9e43cbe2ab8298c6a85b",
@@ -6655,7 +6687,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ff66029e1546366b67f3",
@@ -6682,7 +6715,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b898a14ebc1bfb1e0cac",
@@ -6700,6 +6734,412 @@
         "published_at": "2026-12-05T10:02:00Z",
         "primary": false,
         "excerpt": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "31e1e2b0c600f2defc1c",
+    "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+    "category": "Elections",
+    "published_at": "2026-12-06T16:08:49Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+        "publisher": "BBC",
+        "category": "Elections",
+        "published_at": "2026-12-06T16:08:49Z",
+        "primary": false,
+        "excerpt": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e109362d61bac8ce5199",
+    "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+    "category": "World",
+    "published_at": "2026-12-06T15:40:50Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+        "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-06T15:40:50Z",
+        "primary": false,
+        "excerpt": "There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossibleGulf mediators have urged US Democrats not to oppose the Iran war in a way that allows Tehran to believe internal political divisions in Washington are lifting the pressure to reach a diplomatic settlement.The US Democrats have threatened to defund the war in the incoming Congress, including by refusing to provide finances to maintain the naval blockade of Iran’s oil exports in the strait of Hormuz. The blockade is making it impossible for Tehran to export its oil, putting intense pressu"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5c7579fca1f988614b1d",
+    "title": "Fort Hood families and survivors meet Nidal Hasan's execution with anguish and relief",
+    "category": "U.S.",
+    "published_at": "2026-12-06T16:54:49Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "Fort Hood families and survivors meet Nidal Hasan's execution with anguish and relief",
+        "url": "https://www.pbs.org/newshour/nation/fort-hood-families-and-survivors-meet-nidal-hasans-execution-with-anguish-and-relief",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T16:54:49Z",
+        "primary": false,
+        "excerpt": "More than 50 family members of victims and survivors returned to Fort Hood to witness the U.S. military's first execution since 1961."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "103c635a82ed95530981",
+    "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "category": "U.S.",
+    "published_at": "2026-12-06T16:45:33Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-06T16:45:33Z",
+        "primary": false,
+        "excerpt": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "16dbee9a20f3d5b4418a",
+    "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+    "category": "U.S.",
+    "published_at": "2026-12-06T15:45:29Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+        "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T15:45:29Z",
+        "primary": false,
+        "excerpt": "Nafiz Sobaih was the third leader of Hamas' military wing killed by Israel since the militant group's longtime leader, Yahya Sinwar, was struck in October 2024."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d9efd4623c51d55fa880",
+    "title": "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
+    "category": "U.S.",
+    "published_at": "2026-12-06T15:16:11Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
+        "url": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T15:16:11Z",
+        "primary": false,
+        "excerpt": "\"I'm not going to be a lifer,\" Schumer told reporters at a news conference in New York. He said \"this journey of a lifetime will draw to a close\" and he is ready to yield power to the next generation now after the party's massive wins in the November midterm elections."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "99fab8fbbe5fcee450c8",
+    "title": "Israeli strike kills Hamas military chief in Gaza",
+    "category": "U.S.",
+    "published_at": "2026-12-06T14:55:35Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "Israeli strike kills Hamas military chief in Gaza",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T14:55:35Z",
+        "primary": false,
+        "excerpt": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d29a54a9d0abda9ea32c",
+    "title": "The picturesque California city under siege from the sea: ‘That could come and drown me’",
+    "category": "U.S.",
+    "published_at": "2026-12-06T16:00:01Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "The picturesque California city under siege from the sea: ‘That could come and drown me’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T16:00:01Z",
+        "primary": false,
+        "excerpt": "Amid a historic El Niño year coupled with king tides, Pacifica races to recover before the next climate-driven stormOn an otherwise postcard-perfect December morning in Pacifica, California, sunshine poked through the haze and sparkled off the soaked streets, revealing miles of destruction.The small city that hugs the Pacific coast, just south of San Francisco, has spent weeks under siege from the sea. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1ab9b223b681ebbbdb2e",
+    "title": "New York police search for man who punched one-year-old at Brooklyn mall",
+    "category": "U.S.",
+    "published_at": "2026-12-06T15:11:06Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "New York police search for man who punched one-year-old at Brooklyn mall",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/new-york-child-punched-mall-manhunt",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T15:11:06Z",
+        "primary": false,
+        "excerpt": "Girl taken to hospital with lip and head injuries after incident at Brooklyn’s Kings Plaza Shopping CenterPolice in New York City are searching for a man who apparently punched a one-year-old toddler at a shopping mall.The incident happened at a shopping mall in Brooklyn on Saturday. The child was taken to hospital with a hurt lip and head, local ABC News reported. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "96d332f34f9e24f32cb8",
+    "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+    "category": "U.S.",
+    "published_at": "2026-12-06T15:00:57Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T15:00:57Z",
+        "primary": false,
+        "excerpt": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s returnSalmon once swam wild and free this California river – then precipitously declined. Can an innovative restoration project bring them back?‘They’re swimming against the impossible’ Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "73d43b7230efa9c33779",
+    "title": "‘Barbaric and politicized’: outcry after firing-squad execution of Nidal Hasan",
+    "category": "U.S.",
+    "published_at": "2026-12-06T14:32:16Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "‘Barbaric and politicized’: outcry after firing-squad execution of Nidal Hasan",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T14:32:16Z",
+        "primary": false,
+        "excerpt": "Firing-squad killing of Fort Hood gunman, denounced by legal experts, was aggressively pushed by Pete HegsethThe execution of Nidal Hasan, the gunman convicted of murdering 13 people and injuring 32 others in the Fort Hood shooting, has drawn anger and condemnation over his manner of death by firing squad on Saturday.Hasan was executed at the military base where he committed the killings, after an aggressive push by US defense secretary Pete Hegseth to carry out his death sentence. According to the army, Hasan was declared dead at 1.17pm local time on Saturday after a “lawful execution by firi"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5b4ad35c45830230381c",
+    "title": "The 47 best gift ideas for tweens and teens in 2026 – picked by actual tweens and teens",
+    "category": "Technology",
+    "published_at": "2026-12-06T15:15:58Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "The 47 best gift ideas for tweens and teens in 2026 – picked by actual tweens and teens",
+        "url": "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-06T15:15:58Z",
+        "primary": false,
+        "excerpt": "Uggs are still in, and you can’t go wrong with Olivia Rodrigo Legos, Lululemon, Roblox or a Lola blanketThe best gifts under $50 and best gifts under $10Get inspired by our full array of guides, including a gift guide for the person who has everything and a guide to cozy gifts.Holiday shopping for a tween or teen forces us to confront a harsh reality: we aren’t cool any more.Our 2026 ultimate holiday gift guideGift ideas our readers loveGifts under $50Gifts under $10Best low-tech giftsGifts you can personalizeGifts for a regular dinner party hostGifts for stylish home decoratingGifts for a har"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d454356abdc11238f75c",
+    "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+    "category": "World",
+    "published_at": "2026-12-06T16:42:22Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-06T16:42:22Z",
+        "primary": false,
+        "excerpt": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern USNearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US, leaving widespread destruction and thousands without power.A violent night of severe storms and tornadoes across the Great Plains and south intensified overnight as a large tornado ripped through Siloam Springs, Arkansas, devastating much of the town and injuring several residents. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "dbec65b0ee56bdf08e2e",
+    "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
+    "category": "World",
+    "published_at": "2026-12-06T15:34:04Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-06T15:34:04Z",
+        "primary": false,
+        "excerpt": "New York senator confirms he will not seek re-election amid calls for change in Democratic party after midterms successNew York senator Chuck Schumer, after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making way for generational change after his decades-long run as a dominant force in the party.“It’s time to pass the torch,” Schumer told the New York Times. Schumer’s office also confirmed his retirement plans to the Associated Press. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2b5459056ef1bef18f84",
+    "title": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
+    "category": "World",
+    "published_at": "2026-12-06T14:46:02Z",
+    "first_seen_at": "2026-12-06T17:08:37.350219Z",
+    "updated_at": "2026-12-06T17:08:37.350219Z",
+    "sources": [
+      {
+        "title": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
+        "url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-06T14:46:02Z",
+        "primary": false,
+        "excerpt": "Young was known for longform works such as the ever-evolving The Well-Tuned Piano and his permanent installation Dream HouseLa Monte Young, the composer and conceptual artist who was a founding figure in 20th century American minimalism, has died aged 91.The news was announced by Jung Hee Choi, executive director of the Mela arts organisation that Young co-founded in 1985. Choi said Young died peacefully of natural causes at his home in New York, and gave “profound gratitude for his life, his work, and his incomparable legacy”. Continue reading..."
       }
     ],
     "tier": "brief",
