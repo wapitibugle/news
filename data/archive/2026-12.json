@@ -5371,7 +5371,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6dbc642360f095170276",
@@ -5398,7 +5399,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bc52922065100823b1bc",
@@ -5425,7 +5427,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9a8136735f1db1e2d250",
@@ -5452,7 +5455,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "db818bfad322944c8ae4",
@@ -5479,7 +5483,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "96b784db2673580e1cd7",
@@ -5506,7 +5511,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a013e5d3af741fd81bf7",
@@ -5533,7 +5539,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "781cd47d948357c939fb",
@@ -5554,6 +5561,196 @@
       }
     ],
     "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "b3c6359b82cef119a9a8",
+    "title": "What you need to know about new White House press secretary Mike Waltz",
+    "category": "U.S.",
+    "published_at": "2026-12-05T22:01:00Z",
+    "first_seen_at": "2026-12-06T00:03:41.775435Z",
+    "updated_at": "2026-12-06T00:03:41.775435Z",
+    "sources": [
+      {
+        "title": "What you need to know about new White House press secretary Mike Waltz",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T22:01:00Z",
+        "primary": false,
+        "excerpt": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e1bb2685ccbf84803c2f",
+    "title": "Young Nigerians going off campus and getting online as social media industry booms",
+    "category": "U.S.",
+    "published_at": "2026-12-05T22:48:43Z",
+    "first_seen_at": "2026-12-06T00:03:41.775435Z",
+    "updated_at": "2026-12-06T00:03:41.775435Z",
+    "sources": [
+      {
+        "title": "Young Nigerians going off campus and getting online as social media industry booms",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T22:48:43Z",
+        "primary": false,
+        "excerpt": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b32b233dd2e106e1fd31",
+    "title": "Fort Hood shooter executed by Army firing squad",
+    "category": "U.S.",
+    "published_at": "2026-12-05T22:30:54Z",
+    "first_seen_at": "2026-12-06T00:03:41.775435Z",
+    "updated_at": "2026-12-06T00:03:41.775435Z",
+    "sources": [
+      {
+        "title": "Fort Hood shooter executed by Army firing squad",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-05T22:30:54Z",
+        "primary": false,
+        "excerpt": "The U.S. Military has executed the Fort Hood shooter Nidal Hassan by firing squad. He killed 13 people and injured more than 30 others in a mass shooting in Fort Hood Texas in 2009."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "644d065a005bd5eee645",
+    "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+    "category": "U.S.",
+    "published_at": "2026-12-05T22:36:01Z",
+    "first_seen_at": "2026-12-06T00:03:41.775435Z",
+    "updated_at": "2026-12-06T00:03:41.775435Z",
+    "sources": [
+      {
+        "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-05T22:36:01Z",
+        "primary": false,
+        "excerpt": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attackNew York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work.“His life was not cheap. Our lives are not cheap,” Susan Zhuang, a New York City council member, who organized the rally and march, said in a statement. Noting that she, like Liang, is a Chinese immigrant, Zhuang said the city failed him, and calle"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "35475fc1f79df17858d1",
+    "title": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+    "category": "U.S.",
+    "published_at": "2026-12-05T22:28:32Z",
+    "first_seen_at": "2026-12-06T00:03:41.775435Z",
+    "updated_at": "2026-12-06T00:03:41.775435Z",
+    "sources": [
+      {
+        "title": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+        "url": "https://www.theguardian.com/football/2026/dec/05/uswnt-mexico-concacaf-w-championship-third-place-evelyn-shores",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-05T22:28:32Z",
+        "primary": false,
+        "excerpt": "Shores breaks 1-1 deadlock in the 73rd minuteAshley Sanchez adds third in 3-1 win over MexicoUS finish with 10 after Claire Hutton injuryEvelyn Shores scored the go-ahead goal in the 73rd minute as the United States beat Mexico 3-1 to finish third at the Concacaf W Championship on Saturday.Rose Lavelle and Ashley Sanchez also scored for the US, who have won the tournament nine times. The Americans fell into the third-place match after a surprise 1-0 defeat by Jamaica in the semi-finals. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7d91e79b361c6d75dafa",
+    "title": "Meet the goats soft-launching Scottish-grown cashmere",
+    "category": "Science",
+    "published_at": "2026-12-05T22:37:56Z",
+    "first_seen_at": "2026-12-06T00:03:41.775435Z",
+    "updated_at": "2026-12-06T00:03:41.775435Z",
+    "sources": [
+      {
+        "title": "Meet the goats soft-launching Scottish-grown cashmere",
+        "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-05T22:37:56Z",
+        "primary": false,
+        "excerpt": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2562995781ef9cb23a73",
+    "title": "HUANG HEARINGS, AI, AND CHINA",
+    "category": "Technology",
+    "published_at": "2026-12-05T22:41:20Z",
+    "first_seen_at": "2026-12-06T00:03:41.775435Z",
+    "updated_at": "2026-12-06T00:03:41.775435Z",
+    "sources": [
+      {
+        "title": "HUANG HEARINGS, AI, AND CHINA",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6062185/huang-hearings-ai-and-china",
+        "publisher": "NPR",
+        "category": "Technology",
+        "published_at": "2026-12-05T22:41:20Z",
+        "primary": false,
+        "excerpt": ""
+      }
+    ],
+    "tier": "second",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
