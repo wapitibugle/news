@@ -5868,7 +5868,7 @@
         "excerpt": "Experts warn the survival of Britain's swallowtail butterfly is under threat."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -5896,7 +5896,7 @@
         "excerpt": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on SundayGet our breaking news email, free app or daily news podcastA local surfer has been identified as the young man killed in a shark attack in front of onlookers at an isolated New South Wales beach.Partial human remains and a broken board were earlier found in the search for Phillip Davies, a 22-year-old surfer who went missing from Handkerchief Beach on Sunday morning. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -5924,7 +5924,7 @@
         "excerpt": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -5952,7 +5952,7 @@
         "excerpt": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -7072,7 +7072,7 @@
         "excerpt": "Uggs are still in, and you can’t go wrong with Olivia Rodrigo Legos, Lululemon, Roblox or a Lola blanketThe best gifts under $50 and best gifts under $10Get inspired by our full array of guides, including a gift guide for the person who has everything and a guide to cozy gifts.Holiday shopping for a tween or teen forces us to confront a harsh reality: we aren’t cool any more.Our 2026 ultimate holiday gift guideGift ideas our readers loveGifts under $50Gifts under $10Best low-tech giftsGifts you can personalizeGifts for a regular dinner party hostGifts for stylish home decoratingGifts for a har"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -7165,5 +7165,959 @@
     "context": "",
     "scientific_assessment": "",
     "editorial_excluded": false
+  },
+  {
+    "id": "49a1df47ed0fc67dcf19",
+    "title": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
+    "category": "Elections",
+    "published_at": "2026-12-06T21:24:54Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
+        "url": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-06T21:24:54Z",
+        "primary": false,
+        "excerpt": "Sensing an opening, politicians who had previously demurred or tiptoed around pursuing their ambitions are now reconsidering their options. Others are making moves to boost their visibility."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6894a7ac342b32fb7b2f",
+    "title": "Zelensky warns UK that Russia 'hates you'",
+    "category": "World",
+    "published_at": "2026-12-07T07:41:57Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Zelensky warns UK that Russia 'hates you'",
+        "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-07T07:41:57Z",
+        "primary": false,
+        "excerpt": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ed1bccc037ae73b30694",
+    "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+    "category": "U.S.",
+    "published_at": "2026-12-07T07:28:30Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+        "url": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-07T07:28:30Z",
+        "primary": false,
+        "excerpt": "Begay was among some 400 Navajo men recruited by the U.S. Marine Corps during World War II to learn a complex military code based on the then-unwritten Navajo language."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2ce8588b8b680f3cdaf0",
+    "title": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
+    "category": "Outdoors",
+    "published_at": "2026-12-07T06:00:18Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
+        "url": "https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-07T06:00:18Z",
+        "primary": false,
+        "excerpt": "Every year Oslo fells a giant spruce for Trafalgar Square. But as bark beetles spread through Europe’s warming forests, how long can the tradition survive?A few steps into Oslomarka forest, fresh snow crunching underfoot, nature offers its own gaudy Christmas decoration: bright red guelder rose berries tangled in the needles of a young Norway spruce, sparkling in the low winter sun.Elk tracks vanish between the conifers. Goldcrests call from the treetops, their high-pitched “tse-tse-tse” barely audible, and somewhere out of sight capercaillies roost. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b9c93da173d6f85f88ed",
+    "title": "Otters make 'remarkable' return to rivers after 50 years",
+    "category": "Science",
+    "published_at": "2026-12-07T06:30:24Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Otters make 'remarkable' return to rivers after 50 years",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-07T06:30:24Z",
+        "primary": false,
+        "excerpt": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e138a94a14f5a9224b71",
+    "title": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
+    "category": "Outdoors",
+    "published_at": "2026-12-07T06:00:17Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
+        "url": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-07T06:00:17Z",
+        "primary": false,
+        "excerpt": "From Quality Street to Celebrations, Toblerone to Terry’s Chocolate Orange, cocoa price hikes have hit festive confectionery hardThe Christmas tradition of diving into a box of Quality Street or Celebrations costs as much as double what it did only a few years ago, research shows, as tub sizes have shrunk dramatically and manufacturers face soaring costs to keep the festive treats on shelves.In the last five years, the price per 100g for box of Celebrations or Roses has more than doubled, while Quality Street has risen by 73% and Terry’s Chocolate Orange by 139%, according to the Energy and Cl"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "63a0f7c0c4512ac3894a",
+    "title": "Curlews have record year despite extreme weather",
+    "category": "Science",
+    "published_at": "2026-12-07T06:16:18Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Curlews have record year despite extreme weather",
+        "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-07T06:16:18Z",
+        "primary": false,
+        "excerpt": "Numbers of curlew have declined due to decades of habitat loss and changes in farming practices."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "18665d175cb815c50387",
+    "title": "Starwatch: Prolific Geminids meteor shower to appear around celestial twins",
+    "category": "Science",
+    "published_at": "2026-12-07T06:00:16Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Starwatch: Prolific Geminids meteor shower to appear around celestial twins",
+        "url": "https://www.theguardian.com/science/2026/dec/07/starwatch-geminids-meteor-shower-sunday-monday-celestial-twins",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-07T06:00:16Z",
+        "primary": false,
+        "excerpt": "Wrap up warm and spend an hour looking towards Gemini to see shooting stars on Sunday and MondayIt is meteor season and one of the most reliable showers of the year turns up this week: the Geminids.Start your vigil on the evening of Sunday 13 December, once the waxing crescent moon has set. The number of meteors should ramp up as midnight turns into the early hours. The shower’s maximum intensity is predicted to arrive the next day, on Monday afternoon. That will be during daylight in the UK, but it means the nights on either side are both worth trying. So, if Sunday night is cloudy, look agai"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "81c05fb20fc3d0690363",
+    "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+    "category": "U.S.",
+    "published_at": "2026-12-06T17:08:54Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+        "url": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T17:08:54Z",
+        "primary": false,
+        "excerpt": "Waltz, speaking at the Reagan National Defense Forum, said his time in Congress and the United Nations has prepared him for a job that will make him one of the most visible representatives of a president who is facing promises of intense scrutiny from a new Congress controlled by Democrats."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8040fd88fe75530c9985",
+    "title": "Cignetti rails against ‘corrupted and rigged’ CFP after champions Indiana given trip to BYU",
+    "category": "U.S.",
+    "published_at": "2026-12-06T21:56:47Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Cignetti rails against ‘corrupted and rigged’ CFP after champions Indiana given trip to BYU",
+        "url": "https://www.theguardian.com/sport/2026/dec/06/college-football-playoff-georgia-utah-notre-dame-and-wake-forest-earn-byes-as-alabama-and-usc-miss-out",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T21:56:47Z",
+        "primary": false,
+        "excerpt": "Bulldogs and Utes have been top teams for five weeksUSC and Alabama could not force way into bracketGeorgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake Forest filling out the ranks of the top four programs awarded first-round byes in the bracket released on Sunday.But the most striking moment of the day was when Curt Cignetti, who heads the reigning national champions and back-to-back Big Ten champions Indiana, railed at having to go on the road to face BYU in the first round. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b5907388cbb073e398c1",
+    "title": "Immigration authorities retaliate against hunger-striking detainees, families say",
+    "category": "U.S.",
+    "published_at": "2026-12-06T12:00:55Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Immigration authorities retaliate against hunger-striking detainees, families say",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T12:00:55Z",
+        "primary": false,
+        "excerpt": "Striking detainees at Louisiana ICE facility face threats, violence and transfers, five women told the GuardianFamily members of immigrants who recently participated in a mass hunger strike inside a Louisiana detention center say that immigration officials and correctional guards retaliated against their loved ones for protesting against conditions of their confinement.Five women who spoke with the Guardian described the response by immigration authorities and private contractors to a hunger strike launched inside the River correctional center, a privately run Immigration and Customs Enforceme"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7096cb6f216eba0676b8",
+    "title": "Israel's Gadi Eisenkot announces formation of government",
+    "category": "World",
+    "published_at": "2026-12-06T22:49:07Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Israel's Gadi Eisenkot announces formation of government",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-06T22:49:07Z",
+        "primary": false,
+        "excerpt": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "95c198bc629c12cfb8cc",
+    "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+    "category": "World",
+    "published_at": "2026-12-06T22:51:59Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+        "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-06T22:51:59Z",
+        "primary": false,
+        "excerpt": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5bc3a151b29bd2b657b1",
+    "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+    "category": "World",
+    "published_at": "2026-12-06T16:45:42Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+        "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-06T16:45:42Z",
+        "primary": false,
+        "excerpt": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b3a741aa9de3b407b119",
+    "title": "Gambian President Adama Barrow secures third term",
+    "category": "U.S.",
+    "published_at": "2026-12-06T23:14:59Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Gambian President Adama Barrow secures third term",
+        "url": "https://www.pbs.org/newshour/world/gambian-president-adama-barrow-secures-third-term",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T23:14:59Z",
+        "primary": false,
+        "excerpt": "Barrow had been criticized for seeking a third presidential term after he had pledged earlier to introduce a two-term limit."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8f95b2154870f8e5a31f",
+    "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+    "category": "World",
+    "published_at": "2026-12-06T20:20:17Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+        "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-06T20:20:17Z",
+        "primary": false,
+        "excerpt": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in WashingtonThe Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has both captivated and frustrated successive US administrations and increasingly turned American public opinion against Israel.Netanyahu’s exit, if it comes, will give Eisenkot an opportunity to distance Israel from the ex-prime minister’s toxic legacy, but the damage done to US support for Israel, once a bedrock of US foreign policy, will leave him w"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "db344cb0456842e299c2",
+    "title": "Senator Schumer announces plans to retire",
+    "category": "U.S.",
+    "published_at": "2026-12-06T22:49:06Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Senator Schumer announces plans to retire",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T22:49:06Z",
+        "primary": false,
+        "excerpt": "Democrats' incoming Senate leader Chuck Schumer says he'll step down in 2028 after a half-century in public life."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8f4bb71c389d808afcdd",
+    "title": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
+    "category": "U.S.",
+    "published_at": "2026-12-06T21:49:24Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
+        "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T21:49:24Z",
+        "primary": false,
+        "excerpt": "U.S. Central Command said on social media that the downing on Friday followed multiple \"aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz\" by Iran's paramilitary Revolutionary Guard."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "154c46ba4faabb3f2485",
+    "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+    "category": "U.S.",
+    "published_at": "2026-12-06T20:46:57Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T20:46:57Z",
+        "primary": false,
+        "excerpt": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "970cf900f09a5101462e",
+    "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+    "category": "U.S.",
+    "published_at": "2026-12-06T20:45:04Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+        "url": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T20:45:04Z",
+        "primary": false,
+        "excerpt": "A radar-confirmed tornado destroyed or damaged more than 200 buildings early Sunday in Siloam Springs, a city of fewer than 25,000 people near the Arkansas line with Oklahoma. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ce8d58a2a326215c3180",
+    "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+    "category": "U.S.",
+    "published_at": "2026-12-06T13:12:31Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T13:12:31Z",
+        "primary": false,
+        "excerpt": "It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c28884672450e7f1156f",
+    "title": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
+    "category": "U.S.",
+    "published_at": "2026-12-06T20:07:09Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
+        "url": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T20:07:09Z",
+        "primary": false,
+        "excerpt": "The Knesset, or parliament, will vote in the coming days on approval of the government, followed by swearing-in and an official handoff of power. The vote must take place within seven days of Eisenkot's notification."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7c17ab75ae25a55539f8",
+    "title": "California could be the first state to require standards for powerful AI models",
+    "category": "U.S.",
+    "published_at": "2026-12-06T12:38:44Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "California could be the first state to require standards for powerful AI models",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T12:38:44Z",
+        "primary": false,
+        "excerpt": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5df6c503e724ae01e9cb",
+    "title": "Southern California beaches close after storm-related sewage spills into ocean",
+    "category": "U.S.",
+    "published_at": "2026-12-06T20:00:04Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Southern California beaches close after storm-related sewage spills into ocean",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T20:00:04Z",
+        "primary": false,
+        "excerpt": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfersSeveral beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers in southern California.The Los Angeles county department of public health and the county of Ventura issued statements on Thursday and Friday warning beach visitors to avoid the coastal strip extending from the Ventura county line down to Las Tunas State Beach. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "35aa34aba0ad1c667655",
+    "title": "The quest to understand a tick-borne allergy to red meat",
+    "category": "U.S.",
+    "published_at": "2026-12-06T18:55:40Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "The quest to understand a tick-borne allergy to red meat",
+        "url": "https://www.pbs.org/newshour/health/the-quest-to-understand-a-tick-borne-allergy-to-red-meat",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T18:55:40Z",
+        "primary": false,
+        "excerpt": "When alpha-gal syndrome first emerged, it was a baffling medical mystery. Today, diagnoses are rising, yet much about this potentially life-threatening condition remains unexplained."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b7a15969f80ffdfbc28c",
+    "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+    "category": "U.S.",
+    "published_at": "2026-12-06T12:25:35Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+        "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T12:25:35Z",
+        "primary": false,
+        "excerpt": "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ac4748c3d5f80a7fa341",
+    "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
+    "category": "U.S.",
+    "published_at": "2026-12-06T19:50:59Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
+        "url": "https://www.theguardian.com/us-news/video/2026/dec/06/aerial-footage-arkansas-tornado-storms-south",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T19:50:59Z",
+        "primary": false,
+        "excerpt": "Aerial footage shows the destruction wreaked upon the small city of Siloam Springs in Arkansas after a tornado ripped through it, devastating much of the town and injuring several residents. Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US. A tornado cloud was also captured on video passing through Burkburnett in Texas on Saturday as the dangerous storm system continued to push across the country.Nearly 5 million under tornado watch in US amid severe weather in south Continue reading."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4a28877246ad0032ab34",
+    "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+    "category": "U.S.",
+    "published_at": "2026-12-06T18:34:55Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+        "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T18:34:55Z",
+        "primary": false,
+        "excerpt": "The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco."
+      },
+      {
+        "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+        "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T17:13:38Z",
+        "primary": false,
+        "excerpt": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2ae4315d6be145456017",
+    "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+    "category": "U.S.",
+    "published_at": "2026-12-06T12:00:00Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T12:00:00Z",
+        "primary": false,
+        "excerpt": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6cd6df1d32384a9f1428",
+    "title": "Chuck Schumer aims to use the next two years to usher in ‘Rooseveltian’ era",
+    "category": "U.S.",
+    "published_at": "2026-12-06T18:36:15Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Chuck Schumer aims to use the next two years to usher in ‘Rooseveltian’ era",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T18:36:15Z",
+        "primary": false,
+        "excerpt": "Incoming Senate majority leader will seek to transform America into the ‘shining city on the hill’ before retiringChuck Schumer pledged to spend the next two years working to elect Democratic supermajorities in Congress and a Democratic president to replace Donald Trump even as the incoming majority Senate leader announced his own retirement in 2028.Schumer, 76, announced he would leave his job just days after he won a bid to return as the party’s leader in the Senate, staving off a progressive-backed challenger. The New York senator has been a huge force in American politics for decades, who "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "056f6576d3a6b5148bfe",
+    "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran",
+    "category": "U.S.",
+    "published_at": "2026-12-06T17:52:24Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran",
+        "url": "https://www.pbs.org/newshour/world/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-06T17:52:24Z",
+        "primary": false,
+        "excerpt": "In a rare, wide-ranging interview, the American spy chief said he personally delivered a warning of military action from Trump to Cuba's leaders, noted that U.S. intelligence knows exactly what Iran is doing with its nuclear program and revealed that he doesn't trust the word of the leaders of the nation's top adversaries."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2f5a2402ffddaa327356",
+    "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+    "category": "U.S.",
+    "published_at": "2026-12-06T10:00:00Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T10:00:00Z",
+        "primary": false,
+        "excerpt": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e0c4eb8fc68e48dd7936",
+    "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+    "category": "U.S.",
+    "published_at": "2026-12-06T14:39:33Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+        "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-06T14:39:33Z",
+        "primary": false,
+        "excerpt": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FXThe ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years. But those chimes will become less significant as the US stock market embraces round-the-clock trading.From Sunday night, trading in US equities is being expanded to 23 hours a day, five days a week. Rather than trading starting and stopping each day, the US markets will operate from 9pm ET on Sunday (2am GMT Monday) until 8pm ET on Friday.Overnight: 9pm to 4amETPre"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0f7b48e6e4eba623f23e",
+    "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+    "category": "U.S.",
+    "published_at": "2026-12-06T10:00:00Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T10:00:00Z",
+        "primary": false,
+        "excerpt": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0c1adf6c6995e181553d",
+    "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+    "category": "U.S.",
+    "published_at": "2026-12-06T09:20:25Z",
+    "first_seen_at": "2026-12-07T08:09:30.374744Z",
+    "updated_at": "2026-12-07T08:09:30.374744Z",
+    "sources": [
+      {
+        "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+        "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-06T09:20:25Z",
+        "primary": false,
+        "excerpt": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
   }
 ]
