@@ -8667,7 +8667,7 @@
         "excerpt": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -8695,7 +8695,7 @@
         "excerpt": "Plans to water down cuts in one of UK’s top sources of domestic carbon emissions should prompt roar of protestNow that a decision on the Rosebank oilfield has been booted into next year, can we talk about a bigger net zero story that is being lost amid the noise? It has nothing to do with North Sea licences but could, conceivably, lead to the government being sued for climate inaction. If the Labour rebels are angry about Rosebank, you’d think they’d be obsessing over this issue. But, weirdly, it’s getting a fraction of the attention.It was the Climate Change Committee (CCC), no less – the gov"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -10001,5 +10001,950 @@
     "context": "",
     "scientific_assessment": "",
     "editorial_excluded": false
+  },
+  {
+    "id": "bff545f21e3b38f0b1dc",
+    "title": "Shamed for slow election results, California sped up vote counting this year. Here's how",
+    "category": "Elections",
+    "published_at": "2026-12-09T00:18:36Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Shamed for slow election results, California sped up vote counting this year. Here's how",
+        "url": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-09T00:18:36Z",
+        "primary": false,
+        "excerpt": "California election officials point to one thing that allowed nearly all counties to significantly speed up how fast they counted ballots after the November election: state funding."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9f395910f26194e3e949",
+    "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+    "category": "Elections",
+    "published_at": "2026-12-08T22:56:49Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-08T22:56:49Z",
+        "primary": false,
+        "excerpt": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3db7f4889e92a6c7c410",
+    "title": "ChatGPT told Tumbler Ridge mass shooter 'I'm not turning you in', alleges lawsuit",
+    "category": "U.S.",
+    "published_at": "2026-12-09T18:20:39Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "ChatGPT told Tumbler Ridge mass shooter 'I'm not turning you in', alleges lawsuit",
+        "url": "https://www.bbc.co.uk/news/articles/c623j25ed7zpo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-09T18:20:39Z",
+        "primary": false,
+        "excerpt": "The chatbot coached Van Rootselaar on how to carry out the attack while promising no \"snitch-fest\", says the lawsuit."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "df052e402d2222a1a72e",
+    "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
+    "category": "World",
+    "published_at": "2026-12-09T18:14:40Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
+        "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-09T18:14:40Z",
+        "primary": false,
+        "excerpt": "Here are some of the most prominent figures in the far-right party who’ll be running the German stateAlternative für Deutschland’s Ulrich Siegmund, the first far-right politician to lead a German state since 1945, has appointed an all-male, eight-member cabinet in Saxony-Anhalt. Here are six of the most prominent cabinet members. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e87df887776aafab8167",
+    "title": "Supreme court justices raise concerns over Trump’s policy of deporting immigrants to third countries",
+    "category": "U.S.",
+    "published_at": "2026-12-09T18:04:03Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Supreme court justices raise concerns over Trump’s policy of deporting immigrants to third countries",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-09T18:04:03Z",
+        "primary": false,
+        "excerpt": "More than 29,000 immigrants have been sent to at least 31 countries that are not their home, according to advocatesBoth conservative and liberal supreme court justices raised concerns about the Trump administration’s current process for deporting immigrants to a “third country” during oral arguments Wednesday – but seemed unsure whether lower courts were permitted to intervene.Since returning to office in January 2025, the Trump administration has deported tens of thousands of migrants, refugees and asylum seekers to a “third country”, or a country other than their own, without providing them "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9b2a81fb2c52e5bb5fcb",
+    "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+    "category": "World",
+    "published_at": "2026-12-09T19:25:51Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+        "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-09T19:25:51Z",
+        "primary": false,
+        "excerpt": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "64793fb0e6b956543c84",
+    "title": "As measles spreads, U.S. pediatricians advise vaccinating more babies early",
+    "category": "U.S.",
+    "published_at": "2026-12-09T20:21:14Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "As measles spreads, U.S. pediatricians advise vaccinating more babies early",
+        "url": "https://www.pbs.org/newshour/health/as-measles-spreads-u-s-pediatricians-advise-vaccinating-more-babies-early",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-09T20:21:14Z",
+        "primary": false,
+        "excerpt": "As measles surges in the U.S., a leading group of pediatricians has recommended vaccinating more infants against the virus early."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a84082596d69082ababc",
+    "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
+    "category": "World",
+    "published_at": "2026-12-09T19:26:48Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-09T19:26:48Z",
+        "primary": false,
+        "excerpt": "Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with IsraelFour progressive lawmakers on Tuesday night called for Congress to use its leverage over weapons and aid to dramatically alter the United States’ relationship with Israel during a screening of the documentary NAZA at the US Capitol.The event was was attended by the Vermont senators Bernie Sanders and Peter Welch and Democratic representatives Pramila Jayapal of Washington and Becca Balint of Vermont. All four served as honorary co-hosts of the event, along with Jim McGovern"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "eb1a9c880095a6b37ade",
+    "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+    "category": "U.S.",
+    "published_at": "2026-12-09T19:05:41Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-09T19:05:41Z",
+        "primary": false,
+        "excerpt": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "119ffac2073260ee8f0e",
+    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "category": "World",
+    "published_at": "2026-12-09T18:53:01Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+        "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-09T18:53:01Z",
+        "primary": false,
+        "excerpt": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "48f14b9e6bceae88af4b",
+    "title": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
+    "category": "U.S.",
+    "published_at": "2026-12-09T20:13:39Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
+        "url": "https://www.pbs.org/newshour/politics/watch-live-house-passes-short-term-government-funding-bill-in-bid-to-avoid-shutdown",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-09T20:13:39Z",
+        "primary": false,
+        "excerpt": "The bill had bipartisan support and passed by a vote of 344-74."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "51cdbe18dcb1127f8c9f",
+    "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+    "category": "U.S.",
+    "published_at": "2026-12-09T18:20:36Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-09T18:20:36Z",
+        "primary": false,
+        "excerpt": "Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3b7bf53fc353a35dd042",
+    "title": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development",
+    "category": "U.S.",
+    "published_at": "2026-12-09T20:04:07Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development",
+        "url": "https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-09T20:04:07Z",
+        "primary": false,
+        "excerpt": "Anthropic said Tuesday it is restricting the use of its Claude models to prevent them from breaking cryptography. The announcement came on the same day Microsoft's president urged \"legal limits\" on the technology's most dangerous capabilities."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3b1525532b52772bce05",
+    "title": "Diana's dress auction 'exceeded expectation on every level'",
+    "category": "U.S.",
+    "published_at": "2026-12-09T19:51:07Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Diana's dress auction 'exceeded expectation on every level'",
+        "url": "https://www.bbc.co.uk/news/videos/c699elz23379o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-09T19:51:07Z",
+        "primary": false,
+        "excerpt": "Sotheby’s auctioneer tells the BBC the intensity \"exceeded my expectations on every level\" and doesn't see the records set today beaten any time soon."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8fcec820b647d4fd2dc7",
+    "title": "Florida man killed in car crash by 18-year-old driver fleeing from ICE agents",
+    "category": "U.S.",
+    "published_at": "2026-12-09T19:31:19Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Florida man killed in car crash by 18-year-old driver fleeing from ICE agents",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/jacksonville-florida-ice-deadly-car-crash",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-09T19:31:19Z",
+        "primary": false,
+        "excerpt": "The 49-year-old victim was struck in his vehicle by an SUV at an intersection close to the I-95 in JacksonvilleA man was killed in Florida on Tuesday by an 18-year-old driver fleeing from Immigration and Customs Enforcement (ICE) agents, officials said.The 49-year-old victim was struck in his vehicle by an SUV at an intersection close to the I-95 in Jacksonville where ICE was conducting “enforcement activity”, the Florida highway patrol (FHP) said at a Wednesday afternoon press conference. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e09d95241899fecda183",
+    "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+    "category": "U.S.",
+    "published_at": "2026-12-09T19:29:10Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-09T19:29:10Z",
+        "primary": false,
+        "excerpt": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9284879edd9a9fc4a2b7",
+    "title": "US House approves stopgap funding measure to avert government shutdown",
+    "category": "U.S.",
+    "published_at": "2026-12-09T19:02:49Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "US House approves stopgap funding measure to avert government shutdown",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-09T19:02:49Z",
+        "primary": false,
+        "excerpt": "Measure passes in House of Representatives by a bipartisan 344-74 vote but its fate in Senate remains unclearThe US House of Representatives on Wednesday approved a stopgap funding measure that will prevent the government from shutting down in two days, though its fate in the Senate remains unclear.The measure’s passage by a bipartisan 344-74 vote comes as the Republican-controlled Congress scrambles to pass a lengthy list of priorities before the year ends and the Democrats take control of both chambers in early January. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f1937fb974800f72656c",
+    "title": "Iconic 'revenge dress' worn by Princess Diana auctioned $7.2 million",
+    "category": "U.S.",
+    "published_at": "2026-12-09T19:02:46Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Iconic 'revenge dress' worn by Princess Diana auctioned $7.2 million",
+        "url": "https://www.pbs.org/newshour/world/iconic-revenge-dress-worn-by-princess-diana-auctioned-7-2-million",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-09T19:02:46Z",
+        "primary": false,
+        "excerpt": "Diana wore the dress on June 29, 1994, the broadcast date of an interview in which the then-Prince Charles acknowledged he had cheated on her."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6a407f6b3e655a111e65",
+    "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+    "category": "U.S.",
+    "published_at": "2026-12-09T19:12:42Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+        "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-09T19:12:42Z",
+        "primary": false,
+        "excerpt": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\"."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f5d737fda6c4b9d55422",
+    "title": "Ohio mother allegedly shoots dead two girls in altercation with her daughter",
+    "category": "U.S.",
+    "published_at": "2026-12-09T19:01:13Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Ohio mother allegedly shoots dead two girls in altercation with her daughter",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/ohio-mother-shoots-dead-two-girls",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-09T19:01:13Z",
+        "primary": false,
+        "excerpt": "Woman arraigned after admitting firing gun at girls aged 12 and 14 involved in fistfight outside school in ColumbusAn Ohio mother who allegedly shot dead two girls, aged 12 and 14, as they engaged in an after-school fistfight with her daughter, was arraigned on Wednesday on two counts of murder.The incident took place on Tuesday afternoon outside an elementary school in Columbus that the students did not attend, James Fuqua, a sergeant for the city’s police department, told reporters.This article was amended on 9 December 2026 to clarify that not all Columbus district schools were closed on We"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7dae6a008bfdf372ead5",
+    "title": "Congress could delay making states pay for SNAP benefits based on errors in the food aid program",
+    "category": "U.S.",
+    "published_at": "2026-12-09T18:16:50Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Congress could delay making states pay for SNAP benefits based on errors in the food aid program",
+        "url": "https://www.pbs.org/newshour/politics/congress-could-delay-making-states-pay-for-snap-benefits-based-on-errors-in-the-food-aid-program",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-09T18:16:50Z",
+        "primary": false,
+        "excerpt": "But prospects for the measure are uncertain with so little time left on the legislative calendar this year."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c771932a7dd4c4222b99",
+    "title": "‘What Americans want’: Sanders and Wyden to introduce Medicare for All bill",
+    "category": "U.S.",
+    "published_at": "2026-12-09T18:55:50Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "‘What Americans want’: Sanders and Wyden to introduce Medicare for All bill",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/medicare-for-all-bill-bernie-sanders-ron-wyden",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-09T18:55:50Z",
+        "primary": false,
+        "excerpt": "Senators pledge to work toward a single-payer health system, and investigate insurance and drug companiesInsurance companies should expect to be investigated and the American people should expect more from their healthcare – that was the message from the Democratic senator Ron Wyden and Independent senator Bernie Sanders on Wednesday.Together, the senators pledged to work jointly toward Medicare for All, a single-payer style health insurance system, and investigate insurance and drug companies, who make huge profits in the US healthcare. Most other peer developed democracies have universal hea"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f004ae227aa4d49427aa",
+    "title": "Another loyalist heads for the door in Trump’s latest round of musical chairs",
+    "category": "U.S.",
+    "published_at": "2026-12-09T18:34:33Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Another loyalist heads for the door in Trump’s latest round of musical chairs",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/another-loyalist-heads-for-the-door",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-09T18:34:33Z",
+        "primary": false,
+        "excerpt": "The departure of Steven Cheung is the latest shake-up in Donald Trump’s inner circleThis was originally published in This Week in Trumpland. Sign up to receive it in your inbox every Wednesday.Sad news for Donald Trump this week, as his White House communications director, Steven Cheung, announced he would be leaving his role.Cheung, a curious figure who euphemistically could be described as “combative”, joined Trump’s 2016 campaign after working for the UFC, and brought with him a sense of pugilism that appeared to be straight from the fight cage. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c80f212862a1ca94210c",
+    "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
+    "category": "U.S.",
+    "published_at": "2026-12-09T18:04:35Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-09T18:04:35Z",
+        "primary": false,
+        "excerpt": "Dozens of protesters call on Governor Kathy Hochul to sign broader legislation to block construction of AI datacentersAt least 11 people calling on Kathy Hochul, New York’s governor, to sign broader legislation to block the construction of artificial intelligence datacenters were arrested on Wednesday for blocking the entrance to an annual AI summit in New York City.“This is just the first jump-start of the car so we can get it fully going,” said 21-year-old protester William Loreti. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2e727026d62db4d49694",
+    "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+    "category": "Science",
+    "published_at": "2026-12-09T19:47:42Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+        "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-09T19:47:42Z",
+        "primary": true,
+        "excerpt": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "80f0a3c7175e67cddc86",
+    "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+    "category": "Technology",
+    "published_at": "2026-12-09T19:19:54Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-09T19:19:54Z",
+        "primary": false,
+        "excerpt": "Other personal information including names and dates of birth was compromised in the incident."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "58329e45c5dff6cf9837",
+    "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles – video",
+    "category": "Outdoors",
+    "published_at": "2026-12-09T18:56:35Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles – video",
+        "url": "https://www.theguardian.com/environment/video/2026/dec/09/apocalypse-creature-brazilian-octopuses-found-living-in-plastic-bottles-video",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-09T18:56:35Z",
+        "primary": false,
+        "excerpt": "In polluted waters off Brazil's coast, a tiny species of octopus has been found making its home in discarded bottles and cans, alarming scientists and highlighting the threats facing the rare aquatic creatures. The species, with the scientific name Paroctopus cthulu, was formally documented and named in 2021. It is known only in Brazil. Its natural homes of empty sea snail shells are disappearing, according to researchers. Beach-goers collect them as souvenirs, and ocean acidification caused by the climate crisis is weakening those left in the water. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "12e28250a739ce2f9b87",
+    "title": "AI found a weakness in internet security. Here’s what that could mean",
+    "category": "Science",
+    "published_at": "2026-12-09T18:13:48Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "AI found a weakness in internet security. Here’s what that could mean",
+        "url": "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
+        "publisher": "Science News",
+        "category": "Science",
+        "published_at": "2026-12-09T18:13:48Z",
+        "primary": false,
+        "excerpt": "AI companies found a weakness in encryption. Few details are public, but suspicion is aimed at elliptic curve cryptography."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "77b6e09c86d0bbf77e3e",
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "category": "Technology",
+    "published_at": "2026-12-09T19:05:08Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-09T19:05:08Z",
+        "primary": false,
+        "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2284368f8298f059b043",
+    "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+    "category": "Science",
+    "published_at": "2026-12-09T19:46:11Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+        "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-09T19:46:11Z",
+        "primary": true,
+        "excerpt": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "08b0d25372ef5790292a",
+    "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+    "category": "Science",
+    "published_at": "2026-12-09T19:26:45Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+        "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-09T19:26:45Z",
+        "primary": true,
+        "excerpt": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "efde95b85116903f0cb4",
+    "title": "A Colorful View from the International Space Station",
+    "category": "Science",
+    "published_at": "2026-12-09T18:50:48Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "A Colorful View from the International Space Station",
+        "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-09T18:50:48Z",
+        "primary": true,
+        "excerpt": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "adbb1f22f9a3e9bcd429",
+    "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+    "category": "World",
+    "published_at": "2026-12-09T19:38:16Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+        "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-09T19:38:16Z",
+        "primary": false,
+        "excerpt": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next yearThe US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months.In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bf4922262590fe4fa3ee",
+    "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+    "category": "Science",
+    "published_at": "2026-12-09T18:14:54Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+        "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-09T18:14:54Z",
+        "primary": true,
+        "excerpt": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, […]"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d71347bca21aa8107b0d",
+    "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+    "category": "World",
+    "published_at": "2026-12-09T19:04:07Z",
+    "first_seen_at": "2026-12-09T20:57:38.809652Z",
+    "updated_at": "2026-12-09T20:57:38.809652Z",
+    "sources": [
+      {
+        "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+        "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-09T19:04:07Z",
+        "primary": false,
+        "excerpt": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and IndiaCanada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot away from the country’s longstanding dependence on the US after a series of threats and aggressions from its southern ally.In the major foreign policy update, released on Wednesday, Canada said its “North Star” plan puts renewed focus on developing “greater strategic autonomy” and “national resilience” for the country."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
   }
 ]
