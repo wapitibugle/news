@@ -9598,7 +9598,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5c396108a87dfb6de9c8",
@@ -9625,7 +9626,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "55a94e00ab9faafef4e9",
@@ -9652,7 +9654,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ee3367a56ff6bb18400f",
@@ -9679,7 +9682,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7091f351b6361ec53a3a",
@@ -9706,7 +9710,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a4b0cf3eb2752f97216c",
@@ -9714,7 +9719,7 @@
     "category": "World",
     "published_at": "2026-12-08T20:02:49Z",
     "first_seen_at": "2026-12-08T20:26:21.201088Z",
-    "updated_at": "2026-12-08T20:26:21.201088Z",
+    "updated_at": "2026-12-09T05:44:26.014995Z",
     "sources": [
       {
         "title": "Steven Cheung stepping down as Trump’s White House communications director",
@@ -9724,6 +9729,15 @@
         "published_at": "2026-12-08T20:02:49Z",
         "primary": false,
         "excerpt": "Cheung, who was also communications director for Trump’s 2024 campaign, says he’ll focus on ‘private sector and outside projects’Steven Cheung, the White House communications director and one of Donald Trump’s key allies, said today that he is leaving the administration.Cheung, who has been in Trump’s orbit since his 2016 presidential run, was also the communications director for his 2024 campaign. He also served as a White House staffer during Trump’s term in office. Continue reading..."
+      },
+      {
+        "title": "Steven Cheung to step down as Trump's White House communications director",
+        "url": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-08T22:03:43Z",
+        "primary": false,
+        "excerpt": "Cheung's tenure has been marked by a combative relationship with the press, an approach that has earned him praise from Trump supporters."
       }
     ],
     "tier": "brief",
@@ -9733,7 +9747,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "dd9cfb5911699e25eaa3",
@@ -9760,7 +9775,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "478dfb580d4a927b1261",
@@ -9787,7 +9803,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "64e3526cfea03a209473",
@@ -9814,7 +9831,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cad5499eab217cc0ab26",
@@ -9841,7 +9859,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "33e5cba27747f0a34fed",
@@ -9868,7 +9887,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "be8921cc27edb9eab116",
@@ -9895,7 +9915,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e16c7b33c9fa4a6aa827",
@@ -9922,7 +9943,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "64c649c08a57a8f4cd2d",
@@ -9949,7 +9971,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f5bd89f375d06e8ed6e1",
@@ -9976,6 +9999,7 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   }
 ]
