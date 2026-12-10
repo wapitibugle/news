@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-09T20:57:38.809652Z",
+  "collected_at": "2026-12-10T09:36:37.839660Z",
   "feeds": [
     {
       "feed": "BBC World",
@@ -43,7 +43,8 @@
     },
     {
       "feed": "NASA",
-      "ok": true
+      "ok": false,
+      "error": "HTTPError"
     },
     {
       "feed": "NPR World",
@@ -103,5 +104,5 @@
     "accounted_usd": 0.0,
     "monthly_limit_usd": 20
   },
-  "stories": 2715
+  "stories": 2750
 }
