@@ -11028,7 +11028,7 @@
         "excerpt": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -11056,7 +11056,7 @@
         "excerpt": "Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestockTiny plastic fragments, “forever chemicals” and traces of the metals used in phones and batteries are being increasingly detected in food, according to a UN report.The pollutants are entering the food chain through contaminated soil and water, where they are absorbed by crops, consumed by livestock, and accumulated in fish and shellfish that end up on the dinner table, according to the report by the Food and Agriculture Organization (FAO). Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -11112,7 +11112,7 @@
         "excerpt": "Exclusive: Naturalist, who this year turned 100, will tell story of ‘our last great wilderness: the ocean’David Attenborough has this year celebrated his 100th birthday and captivated audiences with a new series on wonders beneath the waves. Far from slowing down, the naturalist is now working on his first children’s book “about the world in which we live”, to be published next year.He will tell the story of “our last great wilderness: our ocean”. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -11996,7 +11996,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "127a2b09a572bb7fe923",
@@ -12023,7 +12024,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "53f371c39a81fd777e39",
@@ -12050,7 +12052,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fee4702b0110c624718f",
@@ -12077,7 +12080,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1abe35aad622d94ccd9d",
@@ -12104,7 +12108,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "938a5c5d1321d57cf0cf",
@@ -12131,7 +12136,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7de975bf56cd3cbfa16b",
@@ -12151,14 +12157,15 @@
         "excerpt": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coastThe Trump administration suspended funding from a powerful California coastal regulatory agency on Wednesday, deepening a conflict over what is permissible along the Golden state’s 1,100-mile coastline.For months, the federal government has clashed with the California coastal commission, accusing the agency of exhibiting hostility toward offshore oil drilling and Elon Musk’s aerospace and rocket company SpaceX. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fa70a2d9a50358f1d357",
@@ -12185,7 +12192,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f94c33d6ee4fb3a0871d",
@@ -12212,7 +12220,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "65f790469caa2ee8cff9",
@@ -12239,7 +12248,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "dba235ba481ec7d14562",
@@ -12266,7 +12276,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cfddbc99072d8bcf2a24",
@@ -12293,7 +12304,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "76dc1616337f69b78718",
@@ -12320,7 +12332,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "411a6f3bd658d10f9b45",
@@ -12347,7 +12360,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "99cfcb2cdcbcbb59f7e6",
@@ -12365,6 +12379,952 @@
         "published_at": "2026-12-10T12:19:15Z",
         "primary": false,
         "excerpt": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "1a9c4b272abd2bea553f",
+    "title": "Live Results: Louisiana runoff election for U.S. House seats",
+    "category": "Elections",
+    "published_at": "2026-12-11T20:12:06Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Live Results: Louisiana runoff election for U.S. House seats",
+        "url": "https://www.pbs.org/newshour/politics/live-results-louisiana-runoff-election-for-u-s-house-seats",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-11T20:12:06Z",
+        "primary": false,
+        "excerpt": "While midterm elections have come and gone across most of the country, Louisiana Republicans hope to flip an additional seat in the U.S. House of Representatives this weekend after they redrew the state's congressional districts to favor their party."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "00a47084dd1b2cf13de7",
+    "title": "Public Square: How a story about an election became a series about community",
+    "category": "Elections",
+    "published_at": "2026-12-11T17:55:20Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Public Square: How a story about an election became a series about community",
+        "url": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-11T17:55:20Z",
+        "primary": false,
+        "excerpt": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "862573a21354fba42105",
+    "title": "Mark Kelly can’t be punished for telling service members to ignore illegal orders, court rules",
+    "category": "U.S.",
+    "published_at": "2026-12-11T18:06:01Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Mark Kelly can’t be punished for telling service members to ignore illegal orders, court rules",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/mark-kelly-pete-hegseth-punishment",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-11T18:06:01Z",
+        "primary": false,
+        "excerpt": "Pete Hegseth tried to strip veteran senator’s pension and rank after he told soldiers to ignore unconstitutional ordersThe US defense secretary, Pete Hegseth, cannot punish Mark Kelly, a Democratic senator, for advising members of the military, in a widely circulated video, to ignore orders that violate the constitution, a federal appeals court ruled on Friday.In a 2-1 ruling, judges on the District of Columbia court of appeals upheld a lower court ruling that Kelly’s remarks were protected by the first amendment, so Hegseth could not strip Kelly of his military rank. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "89fb25f60d170bb8d7bf",
+    "title": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's D.C. projects",
+    "category": "U.S.",
+    "published_at": "2026-12-11T19:56:47Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's D.C. projects",
+        "url": "https://www.pbs.org/newshour/politics/senate-democrats-are-investigating-the-use-of-tiktok-settlement-money-to-fund-trumps-dc-projects",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T19:56:47Z",
+        "primary": false,
+        "excerpt": "Sens. Patty Murray of Washington, Jack Reed of Rhode Island, Jeff Merkley of Oregon and Chris Van Hollen of Maryland sent letters to Cabinet secretaries and the tech giant Friday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3145cbeeda81eaf8de21",
+    "title": "Federal Reserve's Cook says White House hearing is an 'ambush' she won't attend. Read the full letter",
+    "category": "U.S.",
+    "published_at": "2026-12-11T19:00:41Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Federal Reserve's Cook says White House hearing is an 'ambush' she won't attend. Read the full letter",
+        "url": "https://www.pbs.org/newshour/politics/federal-reserves-lisa-cook-says-white-house-hearing-is-an-ambush-that-she-wont-attend",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T19:00:41Z",
+        "primary": false,
+        "excerpt": "The White House announced a \"committee of inquiry\" in October that would consider whether Lisa Cook should be removed because of allegations of mortgage fraud first raised in August 2025. Cook has denied the allegations. No charges have been filed."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e77a9d8194d79e96fe7b",
+    "title": "Appeals court rules Pentagon can't punish Mark Kelly for urging troops to refuse illegal orders",
+    "category": "U.S.",
+    "published_at": "2026-12-11T18:08:57Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Appeals court rules Pentagon can't punish Mark Kelly for urging troops to refuse illegal orders",
+        "url": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T18:08:57Z",
+        "primary": false,
+        "excerpt": "Defense Secretary Pete Hegseth lacks the authority to punish Democratic Sen. Mark Kelly, a retired Navy captain, for participating in a video that called on troops to resist illegal orders, a divided federal appeals court ruled Friday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7283cfd37b6b928b27ff",
+    "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+    "category": "World",
+    "published_at": "2026-12-11T18:47:24Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-11T18:47:24Z",
+        "primary": false,
+        "excerpt": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "523af0d1e4a8fc340f3c",
+    "title": "Police respond to shooting at the Milwaukee Islamic Da’wa Center",
+    "category": "U.S.",
+    "published_at": "2026-12-11T20:31:14Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Police respond to shooting at the Milwaukee Islamic Da’wa Center",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-11T20:31:14Z",
+        "primary": false,
+        "excerpt": "Spokesperson for the mayor of the Wisconsin city says ‘there appear to be multiple victims’Police are responding to a shooting at the Milwaukee Islamic Da’wa Center, with the local mayor saying there could be “multiple victims”.Officers responded to shooting at the Islamic center. “There appear to be multiple victims of a shooting,” said Jeff Fleming, spokesperson for Cavalier Johnson, mayor of the Wisconsin city. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1db77c3fa3da46a5080c",
+    "title": "Senate moves closer to averting US government shutdown",
+    "category": "U.S.",
+    "published_at": "2026-12-11T19:48:16Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Senate moves closer to averting US government shutdown",
+        "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-11T19:48:16Z",
+        "primary": false,
+        "excerpt": "The Senate advances spending legislation already passed by the House, paving the way for a final vote later on Friday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "763a04d1cb1a789052e6",
+    "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
+    "category": "U.S.",
+    "published_at": "2026-12-11T19:02:25Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-11T19:02:25Z",
+        "primary": false,
+        "excerpt": "Move over free bobbleheads and t-shirts! Teams across men's sports are tapping into fiction — mostly romance and fantasy — in the hopes of earning new fans and revenue."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f216f574113d65d88b0c",
+    "title": "Pelicans trade Trey Murphy III and Jordan Poole to Nets for Michael Porter Jr and Terance Mann",
+    "category": "U.S.",
+    "published_at": "2026-12-11T18:54:51Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Pelicans trade Trey Murphy III and Jordan Poole to Nets for Michael Porter Jr and Terance Mann",
+        "url": "https://www.theguardian.com/sport/2026/dec/11/pelicans-trade-trey-murphy-iii-and-jordan-poole-to-nets-for-michael-porter-jr-and-terance-mann",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-11T18:54:51Z",
+        "primary": false,
+        "excerpt": "Pelicans get two first-round draft picks as part of dealMurphy III spent entire NBA career with New OrleansPorter Jr averaging 20.3 points for Brooklyn this seasonTrey Murphy III and Jordan Poole were traded to the Brooklyn Nets by the New Orleans Pelicans on Friday in exchange for Michael Porter Jr., Terance Mann and a package of first- and second-round draft picks.The Pelicans will receive two first-round draft picks – one top-16 protected from New York in 2027, the other the least favorable of the first-rounders owned by Houston, Dallas and Phoenix in 2029 – and two second-rounders – one in"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "677b362639aa8c50ca4e",
+    "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+    "category": "U.S.",
+    "published_at": "2026-12-11T18:26:52Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+        "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-11T18:26:52Z",
+        "primary": false,
+        "excerpt": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5a29569967670827e092",
+    "title": "Florida’s record-setting dengue outbreak may be winding down after over 700 cases",
+    "category": "U.S.",
+    "published_at": "2026-12-11T18:42:17Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Florida’s record-setting dengue outbreak may be winding down after over 700 cases",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-11T18:42:17Z",
+        "primary": false,
+        "excerpt": "Public health officer calls it ‘the largest dengue outbreak in the continental United States in modern history’Florida’s record-setting dengue outbreak appears to be winding down, but disease investigators see worrying signs that it may be transforming from an occasional imported threat to a native virus.More than 700 locally acquired cases of the mosquito-borne disease have been tallied in Florida so far this year, the most in a calendar year for any state since at least the 1940s. One person, an elderly woman in Tampa, died. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0e811d2ee4c02320fb77",
+    "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+    "category": "U.S.",
+    "published_at": "2026-12-11T19:18:14Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+        "url": "https://www.pbs.org/newshour/nation/cyberattacks-are-hitting-state-agencies-many-have-lost-grant-funding-for-web-security",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T19:18:14Z",
+        "primary": false,
+        "excerpt": "Artificial intelligence is supercharging cyberattacks to the point that even large, private corporations can struggle to keep their systems secure. State and local governments, meantime, are just as appealing as targets but often struggle with bureaucracy, funding shortfalls, and older, complex systems."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "94552f7e560d39378122",
+    "title": "Hoo-dunnit? Mystery of people-blitzing owl deepens after prime suspect’s death",
+    "category": "U.S.",
+    "published_at": "2026-12-11T18:27:25Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Hoo-dunnit? Mystery of people-blitzing owl deepens after prime suspect’s death",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/owl-attacks-humans-massachusetts",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-11T18:27:25Z",
+        "primary": false,
+        "excerpt": "Massachusetts officials caught allegedly aggressive raptor, which died in captivity – but aerial onslaught continuedWildlife officials captured an owl this week suspected of carrying out a string of attacks on members of the public in a Boston suburb.But the mystery of the airborne attacker only deepened when authorities discovered they may have caught the wrong bird. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f2f7fdf70a7bdee8f610",
+    "title": "Hemp industry calls ban that's taking effect devastating as hope dims for a last-minute deal",
+    "category": "U.S.",
+    "published_at": "2026-12-11T18:46:26Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Hemp industry calls ban that's taking effect devastating as hope dims for a last-minute deal",
+        "url": "https://www.pbs.org/newshour/economy/hemp-industry-calls-ban-thats-taking-effect-devastating-as-hope-dims-for-a-last-minute-deal",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T18:46:26Z",
+        "primary": false,
+        "excerpt": "Congress voted last year to close a loophole in the 2018 Farm Bill that had allowed products with impairing levels of THC — the main intoxicating compound in marijuana — to be sold around the country, outside of state-legal cannabis markets."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6e8372986f92f2281f7c",
+    "title": "Historical Wind Tunnel Gallery",
+    "category": "Science",
+    "published_at": "2026-12-11T19:22:28Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Historical Wind Tunnel Gallery",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-11T19:22:28Z",
+        "primary": true,
+        "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "07a1784748324ae59984",
+    "title": "The Lost Senior Year: Students Describe the Wreckage of Trump’s Mass Deportation Campaign",
+    "category": "U.S.",
+    "published_at": "2026-12-11T11:00:00Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "The Lost Senior Year: Students Describe the Wreckage of Trump’s Mass Deportation Campaign",
+        "url": "https://projects.propublica.org/lost-senior-year-immigration-trump/",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-11T11:00:00Z",
+        "primary": false,
+        "excerpt": "The post The Lost Senior Year: Students Describe the Wreckage of Trump’s Mass Deportation Campaign appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3724550f092652941204",
+    "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+    "category": "U.S.",
+    "published_at": "2026-12-11T00:57:03Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+        "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-11T00:57:03Z",
+        "primary": false,
+        "excerpt": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3cf7db8c7d4c7413641f",
+    "title": "Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties",
+    "category": "U.S.",
+    "published_at": "2026-12-11T15:18:04Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties",
+        "url": "https://www.pbs.org/newshour/world/eisenkot-vows-to-change-the-course-of-israel-as-world-leaders-congratulate-the-new-prime-minister",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T15:18:04Z",
+        "primary": false,
+        "excerpt": "President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to meet him at the White House, as both leaders quickly signaled interest in improving a historically close relationship that had deteriorated under Benjamin Netanyahu."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "93295e4c39714ebca058",
+    "title": "Can the lessons of 1929 help us avert another economic crisis?",
+    "category": "Business",
+    "published_at": "2026-12-11T10:00:00Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Can the lessons of 1929 help us avert another economic crisis?",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+        "publisher": "NPR",
+        "category": "Business",
+        "published_at": "2026-12-11T10:00:00Z",
+        "primary": false,
+        "excerpt": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e32ba435d17c571f7e72",
+    "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+    "category": "World",
+    "published_at": "2026-12-11T00:12:22Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-11T00:12:22Z",
+        "primary": false,
+        "excerpt": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7568e0f0176c73de073d",
+    "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+    "category": "World",
+    "published_at": "2026-12-10T22:12:55Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+        "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-10T22:12:55Z",
+        "primary": false,
+        "excerpt": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "df5ddf18476beefb06e8",
+    "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+    "category": "World",
+    "published_at": "2026-12-11T15:48:47Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+        "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-11T15:48:47Z",
+        "primary": false,
+        "excerpt": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by MoscowRussia has killed 20 people in a strike on a public bus in south-eastern Ukraine described by Volodymyr Zelenskyy as insane and savage, as four people including one of Ukraine’s most senior and decorated military officers were killed by a booby-trap car bomb in Kyiv.“Sadly, many people have been killed,” the Ukrainian president said after the bus attack in Zaporizhzhia. “An absolutely insane, savage Russian strike … The strike was deliberate, and the Russians could not have been unaware "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "87b0c77355384e7512b1",
+    "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+    "category": "World",
+    "published_at": "2026-12-10T21:37:53Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+        "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-10T21:37:53Z",
+        "primary": false,
+        "excerpt": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0dddbd081a3b6be7533b",
+    "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+    "category": "World",
+    "published_at": "2026-12-11T06:44:48Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+        "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-11T06:44:48Z",
+        "primary": false,
+        "excerpt": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieveGood morning. The Netanyahu era is over – for now, at least.Last night, after weeks of negotiations, members of the Knesset voted in a new Israeli government. The “change bloc”, led by newly elected prime minister, Gadi Eisenkot, has taken charge. Benjamin Netanyahu, who across three terms has spent almost 20 years in power – making him the longest-serving leader in Israel’s history – has been forced into opposition.Ukraine | Vladimir "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "26e53cc7e1091b4b1055",
+    "title": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
+    "category": "U.S.",
+    "published_at": "2026-12-11T11:05:00Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
+        "url": "https://www.propublica.org/article/they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-11T11:05:00Z",
+        "primary": false,
+        "excerpt": "The post They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave? appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c1f702048a9ea3635c8d",
+    "title": "Indonesia elects new vice president as authorities probe alleged plot",
+    "category": "U.S.",
+    "published_at": "2026-12-11T13:55:39Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Indonesia elects new vice president as authorities probe alleged plot",
+        "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-11T13:55:39Z",
+        "primary": false,
+        "excerpt": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f6012a0bd05bcfa5d8b3",
+    "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+    "category": "U.S.",
+    "published_at": "2026-12-11T12:14:30Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+        "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-11T12:14:30Z",
+        "primary": false,
+        "excerpt": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ceb163fed52b8c445933",
+    "title": "Will this law lower your electricity bill?",
+    "category": "U.S.",
+    "published_at": "2026-12-11T12:00:00Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Will this law lower your electricity bill?",
+        "url": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-11T12:00:00Z",
+        "primary": false,
+        "excerpt": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "49b3b1a3b1d6242e7c4e",
+    "title": "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images",
+    "category": "U.S.",
+    "published_at": "2026-12-10T23:23:08Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images",
+        "url": "https://www.bbc.co.uk/news/articles/c6lymen0034zo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-10T23:23:08Z",
+        "primary": false,
+        "excerpt": "Markle, the estranged father of Meghan, Duchess of Sussex, was arrested last month on two counts of possessing child sexual abuse material."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "20289ffbbacefee8b129",
+    "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+    "category": "U.S.",
+    "published_at": "2026-12-11T17:52:29Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+        "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T17:52:29Z",
+        "primary": false,
+        "excerpt": "President Donald Trump said Russian President Vladimir Putin agreed Friday to a pair of holiday ceasefires in Ukraine and completed arrangements for an exchange of thousands of Russian and Ukrainian prisoners next week."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4fa36438fb57cbac2f50",
+    "title": "Netflix wins exclusive US broadcast rights for 2030 and 2034 World Cups",
+    "category": "U.S.",
+    "published_at": "2026-12-11T17:49:08Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Netflix wins exclusive US broadcast rights for 2030 and 2034 World Cups",
+        "url": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-11T17:49:08Z",
+        "primary": false,
+        "excerpt": "Streaming platform believed to have paid record $4bnFox Sports labels loss of rights a blow for US soccerNetflix has won exclusive rights to broadcast the next two men’s World Cups in the United States in a major blow to Fifa’s long-term US rights partner, Fox Sports.The Guardian revealed last month that Netflix was expected to win the rights after submitting the biggest bid in the opening round of the auction, with the New York Post reporting on Friday that a combined bid of almost $4bn for the 2030 and 2034 tournaments has been enough to secure the rights. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "809070a824a351597eef",
+    "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
+    "category": "U.S.",
+    "published_at": "2026-12-11T10:01:00Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-11T10:01:00Z",
+        "primary": false,
+        "excerpt": "Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid \"forever chemicals\" and more."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "555bfebb9711fb6ba41e",
+    "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "category": "U.S.",
+    "published_at": "2026-12-10T21:05:53Z",
+    "first_seen_at": "2026-12-11T20:52:39.939347Z",
+    "updated_at": "2026-12-11T20:52:39.939347Z",
+    "sources": [
+      {
+        "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+        "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-10T21:05:53Z",
+        "primary": false,
+        "excerpt": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
       }
     ],
     "tier": "brief",
