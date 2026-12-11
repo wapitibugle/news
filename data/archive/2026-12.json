@@ -11007,7 +11007,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f7e95182355ce24fcec3",
@@ -11034,7 +11035,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1e6957227196f272ccde",
@@ -11061,7 +11063,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "10cd4a59a60de6c8ed11",
@@ -11088,7 +11091,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8983aaa390cd8a20de4d",
@@ -11115,7 +11119,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "12f683fc60a4d316083d",
@@ -11135,14 +11140,15 @@
         "excerpt": "A study of 10 AI-based skin-scanning apps reveal they cannot reliably tell whether a suspicious-looking mole is cancerous or benign."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f5caad34a1ac2e866e6d",
@@ -11171,14 +11177,15 @@
         "excerpt": "A study in Science Advances suggests that those with chronic back pain may gravitate towards a \"punishment-learning\" brain state, and that treatments that encourage the brain to be more flexible may help."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "691d85175ea0155ea164",
@@ -11205,7 +11212,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a1c1a9fbe36ee15c1d42",
@@ -11232,7 +11240,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e41cdf812c59555e36e5",
@@ -11259,7 +11268,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fbecd68a5b1b61f6f74e",
@@ -11286,7 +11296,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e4eb5086e47129e883a7",
@@ -11313,7 +11324,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "895a5b05ebe2e9024d87",
@@ -11340,7 +11352,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3e84a742335f533770c0",
@@ -11367,7 +11380,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c13bc77250b346185747",
@@ -11394,7 +11408,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "092379b0a0169844f9c1",
@@ -11421,7 +11436,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a00e32a182e06d00d21d",
@@ -11448,7 +11464,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f34a15aec9ae1b13d291",
@@ -11475,7 +11492,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6f1f858577e51c9ccc0c",
@@ -11502,7 +11520,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "28b6571184edf5818520",
@@ -11529,7 +11548,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "799f9725d9e14258400a",
@@ -11556,7 +11576,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7462f04a9ff79f2cf3a0",
@@ -11583,7 +11604,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1a921304f31d9e5752ff",
@@ -11610,7 +11632,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8f59bba781f3eeb52df7",
@@ -11637,7 +11660,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2701cc704434107d163a",
@@ -11664,7 +11688,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1c232e441f576915c383",
@@ -11691,7 +11716,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "14b62f09ce29a424a30b",
@@ -11718,7 +11744,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "97f5963afb22cd916be7",
@@ -11745,7 +11772,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9deb642e9ee859c3c1bd",
@@ -11772,7 +11800,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bfa491190720852548c3",
@@ -11799,7 +11828,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7040099694c904c370f2",
@@ -11826,7 +11856,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e48131750c3ba03e0665",
@@ -11853,7 +11884,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7c096f6c614d9f2fa4bf",
@@ -11880,7 +11912,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f41d0744355e1249361e",
@@ -11907,7 +11940,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "06a6bb4eec8362947a4b",
@@ -11925,6 +11959,412 @@
         "published_at": "2026-12-09T16:55:04Z",
         "primary": false,
         "excerpt": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "4320873f2dcaacacd454",
+    "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "category": "U.S.",
+    "published_at": "2026-12-11T02:42:20Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-11T02:42:20Z",
+        "primary": false,
+        "excerpt": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "127a2b09a572bb7fe923",
+    "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
+    "category": "U.S.",
+    "published_at": "2026-12-11T00:47:37Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
+        "url": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T00:47:37Z",
+        "primary": false,
+        "excerpt": "Rep. Jamie Raskin of Maryland, who is poised to lead the House Judiciary Committee in the next Congress, said the breach in September by a hacking group that calls itself ShinyHunters has \"potentially catastrophic\" consequences."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "53f371c39a81fd777e39",
+    "title": "What to know about the new US ban on popular hemp products",
+    "category": "U.S.",
+    "published_at": "2026-12-11T00:50:27Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "What to know about the new US ban on popular hemp products",
+        "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-11T00:50:27Z",
+        "primary": false,
+        "excerpt": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fee4702b0110c624718f",
+    "title": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
+    "category": "U.S.",
+    "published_at": "2026-12-11T00:38:48Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
+        "url": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T00:38:48Z",
+        "primary": false,
+        "excerpt": "President Donald Trump's plan to tap $300 million from a TikTok legal settlement with the Justice Department to pay for his construction projects in Washington has outraged critics who say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog has ballooned."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1abe35aad622d94ccd9d",
+    "title": "Florida governor Ron DeSantis crosses grim milestone of 50 executions in office",
+    "category": "U.S.",
+    "published_at": "2026-12-11T00:39:34Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Florida governor Ron DeSantis crosses grim milestone of 50 executions in office",
+        "url": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-11T00:39:34Z",
+        "primary": false,
+        "excerpt": "Term-limited governor’s last execution was Willie Crain, 80, who was killed for the 1998 murder of a seven-year-old girlRon DeSantis, Florida’s pugnacious Republican governor, crossed a grim milestone on Thursday when he presided over his 50th execution while in office.Willie Crain, 80, was put to death at 6.12pm local time on Thursday at Florida state prison in Raiford for the 1998 murder of a seven-year-old girl. It was DeSantis’s final execution, before the term-limited governor steps down next month. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "938a5c5d1321d57cf0cf",
+    "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+    "category": "Technology",
+    "published_at": "2026-12-11T03:02:59Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+        "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-11T03:02:59Z",
+        "primary": false,
+        "excerpt": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7de975bf56cd3cbfa16b",
+    "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+    "category": "Outdoors",
+    "published_at": "2026-12-10T13:30:28Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+        "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-10T13:30:28Z",
+        "primary": false,
+        "excerpt": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coastThe Trump administration suspended funding from a powerful California coastal regulatory agency on Wednesday, deepening a conflict over what is permissible along the Golden state’s 1,100-mile coastline.For months, the federal government has clashed with the California coastal commission, accusing the agency of exhibiting hostility toward offshore oil drilling and Elon Musk’s aerospace and rocket company SpaceX. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fa70a2d9a50358f1d357",
+    "title": "Trump administration strips ABA's authority to accredit law schools",
+    "category": "U.S.",
+    "published_at": "2026-12-10T16:24:06Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Trump administration strips ABA's authority to accredit law schools",
+        "url": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-10T16:24:06Z",
+        "primary": false,
+        "excerpt": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f94c33d6ee4fb3a0871d",
+    "title": "Congressman criticizes Trump administration's oversight of Huang and Nvidia",
+    "category": "U.S.",
+    "published_at": "2026-12-10T23:35:59Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Congressman criticizes Trump administration's oversight of Huang and Nvidia",
+        "url": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-10T23:35:59Z",
+        "primary": false,
+        "excerpt": "Nvidia's Jensen Huang was back on Capitol Hill as lawmakers questioned him behind closed doors, hoping he would be more forthcoming than he was in two previous appearances. Republicans and Democrats alike are concerned that Huang's reported affair may have given China access to advanced American chips or sensitive information. Geoff Bennett discussed more with Democratic Rep. Raja Krishnamoorthi."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "65f790469caa2ee8cff9",
+    "title": "Trump administration ends Temporary Protected Status for Lebanon",
+    "category": "U.S.",
+    "published_at": "2026-12-10T19:04:12Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Trump administration ends Temporary Protected Status for Lebanon",
+        "url": "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-10T19:04:12Z",
+        "primary": false,
+        "excerpt": "The decision announced Thursday by the Department of Homeland Security comes as the White House moves to make more immigrants in the U.S. eligible for deportation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "dba235ba481ec7d14562",
+    "title": "Luigi Mangione must face state murder trial, New York court rules",
+    "category": "U.S.",
+    "published_at": "2026-12-10T17:31:39Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Luigi Mangione must face state murder trial, New York court rules",
+        "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-10T17:31:39Z",
+        "primary": false,
+        "excerpt": "Mangione has admitted in federal court to killing a health insurance executive, but his lawyers argue he should not face a second trial for the same murder."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cfddbc99072d8bcf2a24",
+    "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
+    "category": "U.S.",
+    "published_at": "2026-12-10T18:20:13Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
+        "url": "https://www.pbs.org/newshour/education/trump-administration-proposes-rule-barring-some-immigrant-kids-from-head-start-preschools",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-10T18:20:13Z",
+        "primary": false,
+        "excerpt": "Under the proposed rule released Thursday, only children who are U.S. citizens, along with certain groups of immigrants, could enroll in Head Start."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "76dc1616337f69b78718",
+    "title": "Trump asks White House lawyers to review presidential pardon industry",
+    "category": "U.S.",
+    "published_at": "2026-12-10T17:19:31Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Trump asks White House lawyers to review presidential pardon industry",
+        "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-10T17:19:31Z",
+        "primary": false,
+        "excerpt": "A string of high-profile, lucrative clemency cases have faced scrutiny for having monetary ties to Trump’s alliesDonald Trump has asked lawyers for the White House to gather information about the lucrative industry surrounding presidential pardons after a string of high-profile clemency cases faced scrutiny for having monetary ties to the president’s allies.The industry, where convicted or incarcerated individuals can pay large sums of money to “brokers” in the hopes of obtaining clemency from the president, has seen a flurry of activity since Trump returned to office in January 2025. Continue"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "411a6f3bd658d10f9b45",
+    "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+    "category": "World",
+    "published_at": "2026-12-10T13:18:59Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+        "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-10T13:18:59Z",
+        "primary": false,
+        "excerpt": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "99cfcb2cdcbcbb59f7e6",
+    "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+    "category": "World",
+    "published_at": "2026-12-10T12:19:15Z",
+    "first_seen_at": "2026-12-11T03:26:35.144381Z",
+    "updated_at": "2026-12-11T03:26:35.144381Z",
+    "sources": [
+      {
+        "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+        "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-10T12:19:15Z",
+        "primary": false,
+        "excerpt": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot."
       }
     ],
     "tier": "brief",
