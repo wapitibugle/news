@@ -12129,7 +12129,7 @@
         "excerpt": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -12416,7 +12416,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "00a47084dd1b2cf13de7",
@@ -12443,7 +12444,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "862573a21354fba42105",
@@ -12470,7 +12472,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "89fb25f60d170bb8d7bf",
@@ -12497,7 +12500,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3145cbeeda81eaf8de21",
@@ -12524,7 +12528,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e77a9d8194d79e96fe7b",
@@ -12551,7 +12556,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7283cfd37b6b928b27ff",
@@ -12578,7 +12584,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "523af0d1e4a8fc340f3c",
@@ -12605,7 +12612,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1db77c3fa3da46a5080c",
@@ -12632,7 +12640,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "763a04d1cb1a789052e6",
@@ -12659,7 +12668,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f216f574113d65d88b0c",
@@ -12686,7 +12696,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "677b362639aa8c50ca4e",
@@ -12713,7 +12724,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5a29569967670827e092",
@@ -12740,7 +12752,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0e811d2ee4c02320fb77",
@@ -12767,7 +12780,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "94552f7e560d39378122",
@@ -12794,7 +12808,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f2f7fdf70a7bdee8f610",
@@ -12821,7 +12836,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6e8372986f92f2281f7c",
@@ -12848,7 +12864,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "07a1784748324ae59984",
@@ -12875,7 +12892,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3724550f092652941204",
@@ -12902,7 +12920,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3cf7db8c7d4c7413641f",
@@ -12929,7 +12948,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "93295e4c39714ebca058",
@@ -12956,7 +12976,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e32ba435d17c571f7e72",
@@ -12983,7 +13004,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7568e0f0176c73de073d",
@@ -13010,7 +13032,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "df5ddf18476beefb06e8",
@@ -13037,7 +13060,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "87b0c77355384e7512b1",
@@ -13064,7 +13088,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0dddbd081a3b6be7533b",
@@ -13091,7 +13116,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "26e53cc7e1091b4b1055",
@@ -13118,7 +13144,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c1f702048a9ea3635c8d",
@@ -13145,7 +13172,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f6012a0bd05bcfa5d8b3",
@@ -13172,7 +13200,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ceb163fed52b8c445933",
@@ -13199,7 +13228,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "49b3b1a3b1d6242e7c4e",
@@ -13226,7 +13256,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "20289ffbbacefee8b129",
@@ -13253,7 +13284,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4fa36438fb57cbac2f50",
@@ -13280,7 +13312,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "809070a824a351597eef",
@@ -13307,7 +13340,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "555bfebb9711fb6ba41e",
@@ -13325,6 +13359,952 @@
         "published_at": "2026-12-10T21:05:53Z",
         "primary": false,
         "excerpt": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "2cfb005002494b387110",
+    "title": "Why Zelenskyy says he's 'worried' about France's presidential election",
+    "category": "Elections",
+    "published_at": "2026-12-11T23:21:12Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Why Zelenskyy says he's 'worried' about France's presidential election",
+        "url": "https://www.pbs.org/newshour/world/why-zelenskyy-says-hes-worried-about-frances-presidential-election",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-11T23:21:12Z",
+        "primary": false,
+        "excerpt": "Whereas President Emmanuel Macron has steadfastly backed Ukraine against the full-scale Russian invasion about to enter a sixth year, leading candidates to replace him are signaling sharp shifts in French policy if they win."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "acae3d4d23d1a835aac8",
+    "title": "She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her Younger Sisters.",
+    "category": "U.S.",
+    "published_at": "2026-12-12T10:00:00Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her Younger Sisters.",
+        "url": "https://www.propublica.org/article/immigration-third-country-deportation-family-story",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-12T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her Younger Sisters. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3cd18584b64a1a2c99d6",
+    "title": "Jack Iscaro: ‘That was a dark period. I was made fun of for three years’",
+    "category": "U.S.",
+    "published_at": "2026-12-12T10:00:31Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Jack Iscaro: ‘That was a dark period. I was made fun of for three years’",
+        "url": "https://www.theguardian.com/sport/2026/dec/12/jack-iscaro-that-was-a-dark-period-i-was-made-fun-of-for-three-years",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-12T10:00:31Z",
+        "primary": false,
+        "excerpt": "Jack Iscaro on bouncing back from World Cup humiliation with US Eagles and the pleasures and pain of life in ParisIt’s a long way from Olney, Maryland in the Washington DC suburbs to the 16th Arrondissement of Paris. It’s also a long way from Major League Rugby (MLR) to the French Top 14, from the scrappy survivalist US pro rugby league to the world’s toughest club competition. It’s the journey Jack Iscaro has made.“I get shit from my friends, justifiably,” the 29-year-old US Eagles and former Old Glory DC loosehead prop says, smiling, from his Paris apartment. “The ones that are like trying t"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9fc9160fae33ade0078a",
+    "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+    "category": "U.S.",
+    "published_at": "2026-12-12T10:00:00Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+        "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-12T10:00:00Z",
+        "primary": false,
+        "excerpt": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adaptors."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "00e95910ba5d5faa60d3",
+    "title": "She Listened to Misinformation About Vitamin K Shots. Then Her Son’s Brain Started Bleeding.",
+    "category": "U.S.",
+    "published_at": "2026-12-12T11:00:00Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "She Listened to Misinformation About Vitamin K Shots. Then Her Son’s Brain Started Bleeding.",
+        "url": "https://www.propublica.org/article/vitamin-k-shots-maha-misinformation-influencers",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-12T11:00:00Z",
+        "primary": false,
+        "excerpt": "The post She Listened to Misinformation About Vitamin K Shots. Then Her Son’s Brain Started Bleeding. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a72beea6482e1a861bc2",
+    "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+    "category": "U.S.",
+    "published_at": "2026-12-12T10:00:00Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+        "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-12T10:00:00Z",
+        "primary": false,
+        "excerpt": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2e2fea1f80d6c5d2012d",
+    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "category": "U.S.",
+    "published_at": "2026-12-12T09:18:01Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+        "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-12T09:18:01Z",
+        "primary": false,
+        "excerpt": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "739b3b88016624bef2ae",
+    "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
+    "category": "Health",
+    "published_at": "2026-12-12T10:00:00Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
+        "url": "https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-12T10:00:00Z",
+        "primary": false,
+        "excerpt": "KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their appearances."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b753416f990c7e4a9422",
+    "title": "Is the world still on the menu for Trump at the G20 after his loss of grip at home?",
+    "category": "World",
+    "published_at": "2026-12-12T10:00:31Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Is the world still on the menu for Trump at the G20 after his loss of grip at home?",
+        "url": "https://www.theguardian.com/us-news/2026/dec/12/donald-trump-foreign-policy-era-coming-to-an-end",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-12T10:00:31Z",
+        "primary": false,
+        "excerpt": "At Mar-a-Lago, leaders will face a president who can still do plenty of deals – as well as mischief – on his way out of officeDonald Trump may be losing his grip on the US, but he’ll hold court next week amid the glittering chandeliers and gilded columns of his Mar-a-Lago ballroom with another constituency that is stuck with him for two more years: the world’s leaders.With Trump’s domestic agenda upset by the Democratic rout of Republicans in the November elections, the G20 will reflect on his enduring control of US foreign policy. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "90fc887ac36c44f52128",
+    "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+    "category": "Outdoors",
+    "published_at": "2026-12-12T09:00:31Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+        "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-12T09:00:31Z",
+        "primary": false,
+        "excerpt": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video.Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "09dc2d0df603fc89c867",
+    "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
+    "category": "Outdoors",
+    "published_at": "2026-12-12T08:45:39Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
+        "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-12T08:45:39Z",
+        "primary": false,
+        "excerpt": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalistsDonate to the charity appeal hereThe Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal.Fancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee? Editing the Guardian and the future of the media with Katharine Viner? The legacy of Donald Trump with Jonathan Freedland? Movies with Catherine Shoard, or football with Jonathan Liew? Conti"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "67d167d899ad41a01114",
+    "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+    "category": "U.S.",
+    "published_at": "2026-12-11T22:10:18Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+        "url": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T22:10:18Z",
+        "primary": false,
+        "excerpt": "The Supreme Court said Friday it will consider how far the Trump administration can go to keep the president's choices for top federal prosecutor jobs in charge without Senate confirmation, a push that's led to showdowns with courts."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e1c181f4562578e698bb",
+    "title": "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90",
+    "category": "U.S.",
+    "published_at": "2026-12-12T01:43:43Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-12T01:43:43Z",
+        "primary": false,
+        "excerpt": "The educator died in California after battling cancer and Alzheimer’s disease, according to a statement from his familyRobert Singleton, an educator and civil rights activist who spearheaded Freedom Rides as a University of California, Los Angeles student and later helped create the school’s Center for African American Studies, has died. He was 90.Singleton died Sunday in Inglewood, California, and had been dealing with cancer and Alzheimer’s disease, according to a statement from his family. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0335e189147982058744",
+    "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+    "category": "U.S.",
+    "published_at": "2026-12-12T01:03:36Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-12T01:03:36Z",
+        "primary": false,
+        "excerpt": "She stands accused for jumping a turnstile to board the train without paying, menacing and attempted assaultThe 15-year-old girl at the center of a confrontation that led to the fatal beating of a Chinese chef in New York City will remain in custody, a family court judge ruled Friday, leaving open the possibility that she could still go home before her trial.One of three juveniles allegedly involved in the violent attack at a subway station in Brooklyn last month that ended in the death of 42-year-old Jacky Jie Cai Liang, the girl stands accused of jumping a turnstile to board the train withou"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "280ffef6b65a85f65845",
+    "title": "Millions of Americans locked out of their retirement accounts",
+    "category": "Business",
+    "published_at": "2026-12-11T21:56:06Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Millions of Americans locked out of their retirement accounts",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
+        "publisher": "NPR",
+        "category": "Business",
+        "published_at": "2026-12-11T21:56:06Z",
+        "primary": false,
+        "excerpt": "Millions of Americans have been locked out of their retirement accounts for nine days. The company Principal is being criticized for the lack of transparency."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9f2d3ae432d496c412b0",
+    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "category": "World",
+    "published_at": "2026-12-12T06:02:14Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-12T06:02:14Z",
+        "primary": false,
+        "excerpt": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d8a3a0920638b32c48e5",
+    "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+    "category": "World",
+    "published_at": "2026-12-11T21:41:24Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+        "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-11T21:41:24Z",
+        "primary": false,
+        "excerpt": "Former national basketball team player and married couple among those killed in series of strikes across stripIsraeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources.The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s former military chief, who has pledged to implement Donald Trump’s plan for Gaza. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bba42cd43b33ea3ca7f4",
+    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "category": "U.S.",
+    "published_at": "2026-12-12T01:25:30Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-12T01:25:30Z",
+        "primary": false,
+        "excerpt": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "17f03c469de1d639e582",
+    "title": "Guggenheim Abu Dhabi opens its doors after a nearly two-decade wait",
+    "category": "U.S.",
+    "published_at": "2026-12-12T00:37:29Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Guggenheim Abu Dhabi opens its doors after a nearly two-decade wait",
+        "url": "https://www.pbs.org/newshour/arts/guggenheim-abu-dhabi-opens-its-doors-after-a-nearly-two-decade-wait",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-12T00:37:29Z",
+        "primary": false,
+        "excerpt": "The Guggenheim Abu Dhabi finally opened its doors to the public on Friday, 20 years after the project was first announced."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3105768ec1fccf102db0",
+    "title": "What does Israel's new leader mean for the US and Trump?",
+    "category": "U.S.",
+    "published_at": "2026-12-11T21:52:18Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "What does Israel's new leader mean for the US and Trump?",
+        "url": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-11T21:52:18Z",
+        "primary": false,
+        "excerpt": "With Benjamin Netanyahu out of power, US President Donald Trump faces building a relationship with Israel's new leader. The BBC's Tom Bateman examines what comes next."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2c7e0f0f0333c4457823",
+    "title": "El Niño remains dangerous, but meteorologists are divided on whether it's strongest on record",
+    "category": "U.S.",
+    "published_at": "2026-12-12T00:32:43Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "El Niño remains dangerous, but meteorologists are divided on whether it's strongest on record",
+        "url": "https://www.pbs.org/newshour/science/el-nino-remains-dangerous-but-meteorologists-are-divided-on-whether-its-strongest-on-record",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-12T00:32:43Z",
+        "primary": false,
+        "excerpt": "The super strong El Niño that's already wreaking havoc all over the world — including pummeling California with heavy rains — got a bit weirder in November."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e1d97da86bc587fbb0df",
+    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "category": "U.S.",
+    "published_at": "2026-12-11T21:49:15Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-11T21:49:15Z",
+        "primary": false,
+        "excerpt": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7fa4f6c17bd9e8556102",
+    "title": "From picking a tree to wrapping gifts sustainably, experts share tips for greener holidays",
+    "category": "U.S.",
+    "published_at": "2026-12-12T00:16:47Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "From picking a tree to wrapping gifts sustainably, experts share tips for greener holidays",
+        "url": "https://www.pbs.org/newshour/nation/from-picking-a-tree-to-wrapping-gifts-sustainably-experts-share-tips-for-greener-holidays",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-12T00:16:47Z",
+        "primary": false,
+        "excerpt": "Are real or artificial trees better? What should you do with your tree when the season ends? And what kind of wrapping paper is best for the environment? Experts offer advice on how to make the holidays a little greener."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "367f6b7d4af1c1e553ef",
+    "title": "What we know about the Milwaukee Islamic center shooting",
+    "category": "U.S.",
+    "published_at": "2026-12-11T22:58:23Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "What we know about the Milwaukee Islamic center shooting",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-11T22:58:23Z",
+        "primary": false,
+        "excerpt": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9328e2a321ead1dc667c",
+    "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+    "category": "U.S.",
+    "published_at": "2026-12-11T14:55:06Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+        "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-11T14:55:06Z",
+        "primary": false,
+        "excerpt": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0cf92045de16d0297279",
+    "title": "Democrats ran on affordability. How much can they do to actually bring costs down?",
+    "category": "U.S.",
+    "published_at": "2026-12-12T00:00:20Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Democrats ran on affordability. How much can they do to actually bring costs down?",
+        "url": "https://www.pbs.org/newshour/politics/democrats-ran-on-affordability-how-much-can-they-do-to-actually-bring-costs-down",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-12T00:00:20Z",
+        "primary": false,
+        "excerpt": "Democrats are returning to power in Congress after a campaign in which they pledged to address affordability. But they may run into the same problem as Joe Biden and Donald Trump — there are limits to what the federal government can do to lower prices and lots of ways for leaders to make the problem worse."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9fdfad7a6dc867530591",
+    "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+    "category": "U.S.",
+    "published_at": "2026-12-11T22:58:14Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-11T22:58:14Z",
+        "primary": false,
+        "excerpt": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "944d5ecac5afb513dd5a",
+    "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+    "category": "U.S.",
+    "published_at": "2026-12-11T23:57:25Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+        "url": "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T23:57:25Z",
+        "primary": false,
+        "excerpt": "Authorities in Milwaukee are investigating a deadly shooting at a mosque. Police say one person is dead and a second was injured after an armed man tried to enter the building in a targeted attack. The gunman was shot by a bystander. The suspect had multiple guns and ballistic armor that featured a swastika, according to investigators. Lisa Desjardins reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "486ac34184116e0c4dfd",
+    "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+    "category": "U.S.",
+    "published_at": "2026-12-11T20:51:10Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-11T20:51:10Z",
+        "primary": false,
+        "excerpt": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f84cbbc189661c7a1009",
+    "title": "News Wrap: Senate moves forward on bill to avoid government shutdown",
+    "category": "U.S.",
+    "published_at": "2026-12-11T23:55:14Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "News Wrap: Senate moves forward on bill to avoid government shutdown",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-senate-moves-forward-on-bill-to-avoid-government-shutdown",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T23:55:14Z",
+        "primary": false,
+        "excerpt": "In our news wrap Friday, the Senate moved forward on a spending bill to avoid a government shutdown, a federal appeals court upheld an order that found the Pentagon cannot punish Arizona Sen. Mark Kelly for taking part in a video urging troops to refuse unlawful orders and Punch the monkey, the orphaned baby macaque who became a viral sensation, has died."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b33a72c0d398bfb29fe6",
+    "title": "US Senate advances short-term funding bill to avert government shutdown",
+    "category": "U.S.",
+    "published_at": "2026-12-11T17:42:50Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "US Senate advances short-term funding bill to avert government shutdown",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-11T17:42:50Z",
+        "primary": false,
+        "excerpt": "Newly elected Democratic majorities in Senate and House will need to negotiate with Trump over long-term fundingThe US Senate on Friday advanced a short-term funding bill that will prevent a government shutdown from beginning at midnight if it passes.The measure, which will keep the government open through 19 March, advanced by an 85-14 vote, teeing it up for potential passage later in the day. The House of Representatives had approved the bill on Wednesday, and Donald Trump is expected to sign it once it clears the Senate. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "423655bed3cfd6ac0bac",
+    "title": "'Safety needs to catch up': Microsoft president urges action on AI risks",
+    "category": "U.S.",
+    "published_at": "2026-12-11T23:50:54Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "'Safety needs to catch up': Microsoft president urges action on AI risks",
+        "url": "https://www.pbs.org/newshour/show/safety-needs-to-catch-up-microsoft-president-urges-action-on-ai-risks",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T23:50:54Z",
+        "primary": false,
+        "excerpt": "Microsoft President Brad Smith issued a warning that artificial intelligence is \"slipping beyond our control.\" Smith called on Congress to take sweeping action to regulate AI before it poses a greater threat to public safety. His warning comes amid cyberattacks and fears that AI could crack encryption systems. Geoff Bennett spoke with Smith about the risks and what he believes Congress must do."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7c13c7a0203674f72152",
+    "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+    "category": "U.S.",
+    "published_at": "2026-12-11T17:42:11Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+        "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-11T17:42:11Z",
+        "primary": false,
+        "excerpt": "Last-minute legal action failed to block closing of loophole in 2018 Farm Act that permitted sale of THC productsA federal ban took effect on Friday that outlaws the sale of hemp-derived products such as gummies and beverages infused with higher levels of tetrahydrocannabinol (THC), an intoxicating compound in cannabis plants.Opposition to the new restrictions comes from manufacturers and retailers in the burgeoning THC drinks and edibles industries who failed in a last-minute legal action on Thursday to keep the products on their shelves. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "351612b61abe261c0c2d",
+    "title": "What's at stake for the world's major economies at the G20 summit",
+    "category": "U.S.",
+    "published_at": "2026-12-11T23:45:50Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "What's at stake for the world's major economies at the G20 summit",
+        "url": "https://www.pbs.org/newshour/show/whats-at-stake-for-the-worlds-major-economies-at-the-g20-summit",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-11T23:45:50Z",
+        "primary": false,
+        "excerpt": "Correction: In this segment we misstated Microsoft President Brad Smith's title. We regret the error. President Trump is preparing to welcome world leaders to the G20 summit, a gathering that comes at a moment of deep divisions over trade, global security and America's role in the world. The two-day summit begins Monday at the president's own golf resort near Miami. Liz Landers has a preview."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6f70cb45d7a8f705a157",
+    "title": "Republican US senator facing criticism after displaying 500lb bomb as Christmas ‘tree’ in congressional office",
+    "category": "U.S.",
+    "published_at": "2026-12-11T15:18:21Z",
+    "first_seen_at": "2026-12-12T11:05:45.232857Z",
+    "updated_at": "2026-12-12T11:05:45.232857Z",
+    "sources": [
+      {
+        "title": "Republican US senator facing criticism after displaying 500lb bomb as Christmas ‘tree’ in congressional office",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-11T15:18:21Z",
+        "primary": false,
+        "excerpt": "Palestinian Christian horrified to see display in US Capitol office while visiting Democrat Chris Van Hollen’s staffJames Lankford, a Republican US senator for Oklahoma, is facing criticism for decorating a 500lb-bomb with Christmas lights and ornaments in his office.Rula Khoury, a Palestinian Christian from Taybeh, the last fully Christian town in the Israeli-occupied West Bank, was on her way to visit the US senator Chris Van Hollen, a Maryland Democrat, in the US Capitol when she noticed the decorations. Continue reading..."
       }
     ],
     "tier": "brief",
