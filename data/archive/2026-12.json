@@ -13585,7 +13585,7 @@
         "excerpt": "KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their appearances."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -13641,7 +13641,7 @@
         "excerpt": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video.Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -13669,7 +13669,7 @@
         "excerpt": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalistsDonate to the charity appeal hereThe Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal.Fancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee? Editing the Guardian and the future of the media with Katharine Viner? The legacy of Donald Trump with Jonathan Freedland? Movies with Catherine Shoard, or football with Jonathan Liew? Conti"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -14376,7 +14376,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9bb4a1b175f0fe91e055",
@@ -14403,7 +14404,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7913a1849cb3bde634ac",
@@ -14430,7 +14432,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a88a7996192b885dc668",
@@ -14457,7 +14460,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f54855ddb53dff333c6c",
@@ -14484,7 +14488,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2866802854b9b732bb80",
@@ -14511,7 +14516,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "70e5c65f5ddaa0aefc0b",
@@ -14538,7 +14544,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "aa1ba63345fa0e4f7bfc",
@@ -14565,7 +14572,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "989a669eddc75f200f9d",
@@ -14592,7 +14600,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7d517a6e408060aa0c32",
@@ -14619,7 +14628,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "987900269d091ccc8850",
@@ -14646,7 +14656,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c9a78785354eaca05361",
@@ -14673,7 +14684,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e0290eed5f19314d957e",
@@ -14700,7 +14712,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "de71f09b68640270bb40",
@@ -14727,7 +14740,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "92a81d9bebca2c57be64",
@@ -14745,6 +14759,961 @@
         "published_at": "2026-12-12T22:35:43Z",
         "primary": false,
         "excerpt": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "071d8558556195eddcb7",
+    "title": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
+    "category": "Elections",
+    "published_at": "2026-12-13T16:07:58Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
+        "url": "https://www.pbs.org/newshour/politics/republicans-win-2-louisiana-runoffs-the-last-u-s-house-contests-of-the-midterms",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-13T16:07:58Z",
+        "primary": false,
+        "excerpt": "The runoffs result in a net Republican gain of one seat in the state, enabled by a major Supreme Court decision that hollowed out a key part of the Voting Rights Act that was meant to promote minority representation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f5bd341622035275c649",
+    "title": "How midterm losses are emboldening Republicans to push back against Trump",
+    "category": "Elections",
+    "published_at": "2026-12-13T12:15:52Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "How midterm losses are emboldening Republicans to push back against Trump",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-13T12:15:52Z",
+        "primary": false,
+        "excerpt": "China is a source of many of the challenges facing the Trump administration at the moment."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7ab195d33a43f1f81e7c",
+    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "category": "Elections",
+    "published_at": "2026-12-13T11:33:40Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+        "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+        "publisher": "BBC",
+        "category": "Elections",
+        "published_at": "2026-12-13T11:33:40Z",
+        "primary": false,
+        "excerpt": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "553337d423171d819ab8",
+    "title": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
+    "category": "U.S.",
+    "published_at": "2026-12-13T16:17:16Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
+        "url": "https://www.pbs.org/newshour/politics/judge-blocks-trumps-golf-course-redo-in-latest-setback-for-the-presidents-d-c-revamp",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-13T16:17:16Z",
+        "primary": false,
+        "excerpt": "\"The purpose of a preliminary injunction is merely to preserve the relative positions of the parties until a trial on the merits can be held,\" U.S. District Judge Ana Reyes said in the order late Saturday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "459c980ca87cc6789afc",
+    "title": "Asian communities grapple with what ‘justice for Jacky’ actually looks like",
+    "category": "U.S.",
+    "published_at": "2026-12-13T17:04:11Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Asian communities grapple with what ‘justice for Jacky’ actually looks like",
+        "url": "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-13T17:04:11Z",
+        "primary": false,
+        "excerpt": "Some are calling for more police, while others are urging community investment to tackle the root of anti-Asian hateIn many ways, the past two weekends of protests have been reminiscent of weekends during the Covid-19 pandemic. Thousands of demonstrators, many Asian American, have taken to the streets to protest against anti-Asian hate. Debates about public safety, policing and race have taken center stage. But while the calls are similar, the names on protest signs have changed. This time they are demanding “justice for Jacky”.Jacky Jie Cai Liang, a Chinese American immigrant restaurant worke"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "585644eda7d25fa4ffb3",
+    "title": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
+    "category": "U.S.",
+    "published_at": "2026-12-13T16:35:23Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
+        "url": "https://www.theguardian.com/us-news/2026/dec/13/lee-majors-star-the-six-million-dollar-man-dies",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-13T16:35:23Z",
+        "primary": false,
+        "excerpt": "Actor rose to prominence in the 1960s, and went on to become one of the most recognizable faces on US TVLee Majors, the television star best known for his starring roles in The Six Million Dollar Man and The Fall Guy, has died at the age of 87.The actor died on Saturday, his wife, Faith , confirmed in a statement issued on Sunday morning to multiple news outlets. “Lee and I shared nearly 32 years, and I will always be grateful for our time together and all that we shared. I will cherish those years forever,” she said. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "96a7adc381e432ddfcc2",
+    "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+    "category": "U.S.",
+    "published_at": "2026-12-13T16:15:09Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-13T16:15:09Z",
+        "primary": false,
+        "excerpt": "In The Six Million Dollar Man, Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2c79488b2d7743a3c409",
+    "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
+    "category": "U.S.",
+    "published_at": "2026-12-13T17:11:37Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
+        "url": "https://www.pbs.org/newshour/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-13T17:11:37Z",
+        "primary": false,
+        "excerpt": "An investigation has been underway into what caused the explosions. Authorities said they did not rule out sabotage."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "07ea3625300751ee23eb",
+    "title": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
+    "category": "U.S.",
+    "published_at": "2026-12-13T16:32:15Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
+        "url": "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-13T16:32:15Z",
+        "primary": false,
+        "excerpt": "New York City mayor says prominent Republican figures have created a ‘permission structure’ for violence towards MuslimsZohran Mamdani has accused Republican leaders of fomenting the “normalization of bigotry” towards Muslims in America that has in turn created a “permission structure” for violence.The Democratic mayor of New York City made the claim that Republicans were stoking violence with their public remarks two days after a 19-year-old armed with multiple weapons bearing a swastika entered a Milwaukee mosque at Friday prayers and opened fire. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e50b9165fbf4271d516c",
+    "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+    "category": "U.S.",
+    "published_at": "2026-12-13T16:54:08Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+        "url": "https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-13T16:54:08Z",
+        "primary": false,
+        "excerpt": "The banking industry has been gathering political allies, marshaling lobbyists and starting public outreach campaigns to stop Washington from taking a bite out of one of its biggest profit centers."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c82afa0ae6df1fb6cd0e",
+    "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+    "category": "U.S.",
+    "published_at": "2026-12-13T15:54:09Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+        "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-13T15:54:09Z",
+        "primary": false,
+        "excerpt": "FCC approved SpaceX Starmind network with no environmental review because space is not US territoryAdvocates say the decision by the Trump administration’s Federal Communications Commission (FCC) to approve the permit request for SpaceX’s Starmind network of a million orbital datacenters is “stunning” because, they allege, the agency is required by federal law to order an environmental review under National Environmental Policy Act (Nepa).The FCC in its approval dismissed that claim, in part stating that space is not US territory. It granted a 15-year permit. Jeff Bezos’s Blue Origin and other"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "26a25e7e48c9c63cdfb3",
+    "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "category": "U.S.",
+    "published_at": "2026-12-13T16:32:07Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+        "url": "https://www.pbs.org/newshour/world/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-13T16:32:07Z",
+        "primary": false,
+        "excerpt": "Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish justice until recently. He lived in Waterloo, Belgium, where he described himself as a political exile after Catalonia's 2017 declaration of independence failed."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fecdcd26942590b2802f",
+    "title": "Demonstrators rally across the US to honor Chinese American chef killed in subway attack – video",
+    "category": "U.S.",
+    "published_at": "2026-12-13T14:54:09Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Demonstrators rally across the US to honor Chinese American chef killed in subway attack – video",
+        "url": "https://www.theguardian.com/us-news/video/2026/dec/13/demonstrators-rally-across-the-us-to-honor-chinese-american-chef-killed-in-subway-attack-video",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-13T14:54:09Z",
+        "primary": false,
+        "excerpt": "Rallies, marches and vigils were held across the US in memory of Jacky Jie Cai Liang, a Chinese American immigrant restaurant worker who was attacked on the New York City subway by three youths, and died from his injuries on 4 December. Demonstrators called for justice for Liang and safety for all individuals. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c10962271c1e4b9532f0",
+    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "category": "Science",
+    "published_at": "2026-12-13T16:59:26Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+        "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-13T16:59:26Z",
+        "primary": true,
+        "excerpt": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c2ffa42effd0bbe44146",
+    "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+    "category": "Technology",
+    "published_at": "2026-12-13T15:00:07Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+        "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-13T15:00:07Z",
+        "primary": false,
+        "excerpt": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuckThis July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned 8-hr hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear.T"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "98708cae6211fbfedc45",
+    "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+    "category": "World",
+    "published_at": "2026-12-13T04:13:21Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+        "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-13T04:13:21Z",
+        "primary": false,
+        "excerpt": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c30f8add9dd94d25d92b",
+    "title": "Judge blocks Trump’s DC golf course redo in latest blow to president’s Washington revamp",
+    "category": "U.S.",
+    "published_at": "2026-12-13T14:18:32Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Judge blocks Trump’s DC golf course redo in latest blow to president’s Washington revamp",
+        "url": "https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-13T14:18:32Z",
+        "primary": false,
+        "excerpt": "Injunction will prevent the East Potomac Golf Course from being closed awaiting a pending trial on the argumentsDonald Trump’s plans to close an historic Washington public golf course so that it can be converted into a championship-quality professional venue have been thwarted again by a federal judge who has slapped a preliminary injunction on the project.US district judge Ana Reyes issued the order late on Saturday in the latest blow to the president’s plans to recast the capital in his image. The injunction will prevent the East Potomac Golf Course from being closed awaiting a pending trial"
+      },
+      {
+        "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-13T12:04:23Z",
+        "primary": false,
+        "excerpt": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "523c8f62a47c6e1ba5c1",
+    "title": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
+    "category": "Business",
+    "published_at": "2026-12-13T12:15:47Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia",
+        "publisher": "NPR",
+        "category": "Business",
+        "published_at": "2026-12-13T12:15:47Z",
+        "primary": false,
+        "excerpt": "NPR's Ayesha Rascoe talks to former Commerce Secretary Gina Raimondo, who served in the Biden administration, about the Nvidia scandal and AI chip smuggling."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f23fbb97d5e4b0a37328",
+    "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+    "category": "World",
+    "published_at": "2026-12-13T03:36:30Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-13T03:36:30Z",
+        "primary": false,
+        "excerpt": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3ce8792677fcf4659a14",
+    "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+    "category": "U.S.",
+    "published_at": "2026-12-13T12:45:12Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-13T12:45:12Z",
+        "primary": false,
+        "excerpt": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5f64d785dec8f778f905",
+    "title": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
+    "category": "U.S.",
+    "published_at": "2026-12-12T20:05:43Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
+        "url": "https://www.bbc.co.uk/news/articles/cjy5xd7173v7o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-12T20:05:43Z",
+        "primary": false,
+        "excerpt": "Authorities say the shooter, who killed one victim and injured another, was motivated by hostility against Muslims."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1531e77aacd6de6ea998",
+    "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+    "category": "U.S.",
+    "published_at": "2026-12-13T12:15:36Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-13T12:15:36Z",
+        "primary": false,
+        "excerpt": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "de16b3d75518077a5149",
+    "title": "Protest against Israel's new government leads to arrests",
+    "category": "U.S.",
+    "published_at": "2026-12-13T11:52:27Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Protest against Israel's new government leads to arrests",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-13T11:52:27Z",
+        "primary": false,
+        "excerpt": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1ac2cde21c0d95d14b21",
+    "title": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
+    "category": "U.S.",
+    "published_at": "2026-12-12T22:58:03Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
+        "url": "https://www.pbs.org/newshour/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-12T22:58:03Z",
+        "primary": false,
+        "excerpt": "Federal law requires most states to implement expanded work requirements in their Medicaid programs starting Jan. 1. But the U.S. Centers for Medicare & Medicaid Services recently gave states the option to delay enforcement until July 1."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b940114faca5d40d1b05",
+    "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+    "category": "U.S.",
+    "published_at": "2026-12-13T10:00:00Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-13T10:00:00Z",
+        "primary": false,
+        "excerpt": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "766b39ee8f8564b3472f",
+    "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
+    "category": "U.S.",
+    "published_at": "2026-12-12T21:02:19Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
+        "url": "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-12T21:02:19Z",
+        "primary": false,
+        "excerpt": "Police say it was a \"targeted attack\" on the Muslim community, carried out by a 19-year-old man armed with multiple weapons and wearing ballistic armor with a swastika on it."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3113f905d97fc48eab68",
+    "title": "New York City, steam and shadows – in pictures",
+    "category": "U.S.",
+    "published_at": "2026-12-13T14:00:09Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "New York City, steam and shadows – in pictures",
+        "url": "https://www.theguardian.com/us-news/gallery/2026/dec/13/nyc-steam-photo-gallery",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-13T14:00:09Z",
+        "primary": false,
+        "excerpt": "For a decade, photographer Bobby Anwar has traveled to New York, drawn to photographing the steam surrounding New Yorkers and their streets. In collaboration with Leica, he sought to show viewers how steam abstractly changes the way we view New York City through its lights and people, turning the ordinary into an image. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2e24adc6e9446f295fa2",
+    "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+    "category": "U.S.",
+    "published_at": "2026-12-13T10:00:00Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+        "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-13T10:00:00Z",
+        "primary": false,
+        "excerpt": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1dd4885f67a5976673ab",
+    "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
+    "category": "U.S.",
+    "published_at": "2026-12-12T20:34:45Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
+        "url": "https://www.pbs.org/newshour/world/baby-in-gaza-is-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-mother",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-12T20:34:45Z",
+        "primary": false,
+        "excerpt": "The strike killed the baby's parents, Tawfiq Abu Mousa, 38, and his wife, Rawia Abu Mousa, 35, when their tent was hit in the Muwasi area of Khan Younis."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "03510042be06bb8e8280",
+    "title": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response",
+    "category": "U.S.",
+    "published_at": "2026-12-13T13:00:07Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response",
+        "url": "https://www.theguardian.com/us-news/2026/dec/13/rfk-jr-measles-response",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-13T13:00:07Z",
+        "primary": false,
+        "excerpt": "At least 17 people have recently died from measles-related illness in the US, but CDC, under RFK Jr, has been slow to respondA health alert sent at 10pm on a Friday night, nearly two years after the outbreak began, containing an overtly political message, is the latest demonstration of how Robert F Kennedy Jr is mishandling the measles outbreak, experts say.Kennedy, secretary of the US Department of Health and Human Services (HHS) and a longtime anti-vaccine activist, has spread misinformation, delayed vaccination, lagged in communication and blamed previous administrations for the ballooning "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "52dc507c7edd694fe4e7",
+    "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+    "category": "U.S.",
+    "published_at": "2026-12-13T10:00:00Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-13T10:00:00Z",
+        "primary": false,
+        "excerpt": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "727ecefde585488d6d7d",
+    "title": "Cities are stepping up as a long-term solution to the Colorado River crisis remains murky",
+    "category": "U.S.",
+    "published_at": "2026-12-12T20:19:02Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Cities are stepping up as a long-term solution to the Colorado River crisis remains murky",
+        "url": "https://www.pbs.org/newshour/nation/cities-are-stepping-up-as-a-long-term-solution-to-the-colorado-river-crisis-remains-murky",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-12T20:19:02Z",
+        "primary": false,
+        "excerpt": "This week, the water agency that serves parts of Los Angeles, Orange County and San Diego voted to take on more than 90% of river reductions expected of California over the next two years."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "53f171c031cd78bd4963",
+    "title": "Is the US economy struggling or booming? Depends on your subway stop",
+    "category": "U.S.",
+    "published_at": "2026-12-13T12:00:05Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "Is the US economy struggling or booming? Depends on your subway stop",
+        "url": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-13T12:00:05Z",
+        "primary": false,
+        "excerpt": "In cities such as New York and Philadelphia, you can map the extremes of the ‘K-shaped’ economy street by streetWant to see a booming economy? Visit New York City or Philadelphia. Want to see an economy in trouble? Visit the very same cities.In New York, vacancies on Madison Avenue are at a 20-year low and luxury stores on Fifth Avenue are thriving. Restaurants and stores in Chelsea and the West Village are packed with shoppers and buyers. People line up around the block to pay $12 for a cup of coffee and $15 for a doughnut. Broadway is booming. Real estate prices in Manhattan and in the Hampt"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "29d9f846b1b2865b9851",
+    "title": "New law bans Japanese princess from becoming empress, prompting protests",
+    "category": "U.S.",
+    "published_at": "2026-12-13T09:07:25Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "New law bans Japanese princess from becoming empress, prompting protests",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-13T09:07:25Z",
+        "primary": false,
+        "excerpt": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "188d2931a294cdf06cab",
+    "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai's death has renewed fears over safety",
+    "category": "U.S.",
+    "published_at": "2026-12-12T20:00:15Z",
+    "first_seen_at": "2026-12-13T17:41:19.680023Z",
+    "updated_at": "2026-12-13T17:41:19.680023Z",
+    "sources": [
+      {
+        "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai's death has renewed fears over safety",
+        "url": "https://www.pbs.org/newshour/nation/nyc-is-on-pace-for-its-fewest-murders-since-1944-liang-jiecais-killing-has-muted-the-celebration",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-12T20:00:15Z",
+        "primary": false,
+        "excerpt": "Liang's death after nine days at the hospital has drawn widespread outrage, and vigils and marches were planned in cities across the U.S. on Saturday in his memory."
       }
     ],
     "tier": "brief",
