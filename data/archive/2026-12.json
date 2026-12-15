@@ -15794,7 +15794,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c41e6d4ebe089e2f3bd1",
@@ -15821,7 +15822,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3b8a4affad3f6ce0e636",
@@ -15848,7 +15850,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6b954fedf1e3b116ffde",
@@ -15875,7 +15878,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4e73fd5640d6763fbae1",
@@ -15902,7 +15906,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "71c29b77c60a5d661885",
@@ -15929,7 +15934,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e696603a50cad513775c",
@@ -15956,7 +15962,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c029fe8d449c61a6a526",
@@ -15983,7 +15990,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4ccba151aa3759f5fdbf",
@@ -16003,14 +16011,15 @@
         "excerpt": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plansGet our daily political email, free app or daily news podcastThe Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with our very survival on the planet”.As the prime minister, Anthony Albanese, met the bosses of OpenAI and Anthropic in Miami, Shoebridge said Australia should join with allies to limit “recursive self-improvem"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ea89e8ebf920d898df94",
@@ -16037,7 +16046,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bd14460f72bcbfcec429",
@@ -16064,7 +16074,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "89a1139ab3e11fd7a693",
@@ -16091,7 +16102,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "85c8a9a2b531b2d76dab",
@@ -16118,7 +16130,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "54b4333cadadf8c2b4c2",
@@ -16145,7 +16158,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "69fc9e3b56e9b4cfc815",
@@ -16172,7 +16186,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bdf687a466dc66866683",
@@ -16199,7 +16214,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "69e9c38d1498c49b9b05",
@@ -16226,7 +16242,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "be19653e9ae031e65bee",
@@ -16253,7 +16270,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "100ec41cf645dc5f5b03",
@@ -16280,7 +16298,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e14af7d6e67389404de0",
@@ -16307,7 +16326,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "73df8c5214c3e7347b44",
@@ -16334,7 +16354,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c81aff35915f22e076b9",
@@ -16361,7 +16382,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e1372b80dc9571df2316",
@@ -16388,7 +16410,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "84240f2911de0eb56b57",
@@ -16415,7 +16438,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5a8513045a2e0dede0a1",
@@ -16442,7 +16466,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ceccc371adeb9c2a307e",
@@ -16469,7 +16494,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ef891ed377d59967fb81",
@@ -16496,7 +16522,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4d4877ebf0cd9311d0df",
@@ -16523,7 +16550,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ee81968dd58782748cc6",
@@ -16550,7 +16578,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1d83f2be7dbe1dfb1d26",
@@ -16577,7 +16606,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ef9ffdd1a3ea4be45130",
@@ -16604,7 +16634,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f7416cdf94ab4e2299b8",
@@ -16631,7 +16662,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "237c5b3dfcc639f95cce",
@@ -16658,7 +16690,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a4e634578b36c355439f",
@@ -16685,7 +16718,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1ff31c115afeb9e67db8",
@@ -16703,6 +16737,412 @@
         "published_at": "2026-12-13T18:41:30Z",
         "primary": false,
         "excerpt": "Riverside county stunt, aimed at nabbing two world records, lasted for eight hours thanks to 609 helium-filled balloonsA real-life recreation of the beloved Pixar film Up sent a house soaring above southern California on Friday morning, with 609 helium-filled balloons carrying the structure into the sky over Riverside county.The whimsical flight came to an early end in the Coachella valley after eight hours in the air, cutting short a planned 24-hour journey that would have spanned California, Nevada, Arizona and New Mexico. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "8225c3cd04e56e57f993",
+    "title": "Judge throws out classified leak case against former FBI boss James Comey",
+    "category": "U.S.",
+    "published_at": "2026-12-15T02:06:56Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "Judge throws out classified leak case against former FBI boss James Comey",
+        "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-15T02:06:56Z",
+        "primary": false,
+        "excerpt": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e48d7217d1ab879ec7af",
+    "title": "ICE officers say Bay Area arrests were approved with heart emojis, not warrants",
+    "category": "U.S.",
+    "published_at": "2026-12-15T02:59:13Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "ICE officers say Bay Area arrests were approved with heart emojis, not warrants",
+        "url": "https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-15T02:59:13Z",
+        "primary": false,
+        "excerpt": "Agents testified they detained immigrants after vehicle stops based on supervisors’ heart reactions to ID photos in Microsoft Teams, with arrest orders sometimes issued laterA supervisor’s heart emoji in an online chat was enough to detain immigrants picked up by federal agents during vehicle stops in the San Francisco Bay Area, according to court testimony on Monday.US Immigration and Customs Enforcement officers testified they picked vehicles at random, then asked a team back at the office to run the license plates and check the registered owners’ immigration history. If the owner was not in"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4c3144b68ee8cf7fb92c",
+    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "category": "World",
+    "published_at": "2026-12-15T04:15:13Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-15T04:15:13Z",
+        "primary": false,
+        "excerpt": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ab3edf02c406821a4175",
+    "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+    "category": "Science",
+    "published_at": "2026-12-15T04:14:31Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+        "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-15T04:14:31Z",
+        "primary": false,
+        "excerpt": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "dd9d2cbeba63d39ce97c",
+    "title": "US signs trade deals with Vietnam and India at G20",
+    "category": "World",
+    "published_at": "2026-12-15T04:05:57Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "US signs trade deals with Vietnam and India at G20",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-15T04:05:57Z",
+        "primary": false,
+        "excerpt": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b950b1ea67bf47afccfa",
+    "title": "Florida Highway Patrol Turned Its Focus to Immigration Enforcement. The Consequences Have Been Stark.",
+    "category": "U.S.",
+    "published_at": "2026-12-14T10:00:00Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "Florida Highway Patrol Turned Its Focus to Immigration Enforcement. The Consequences Have Been Stark.",
+        "url": "https://www.propublica.org/article/florida-highway-patrol-immigration-palm-beach-county",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-14T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post Florida Highway Patrol Turned Its Focus to Immigration Enforcement. The Consequences Have Been Stark. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9a34cd80fa39f334485f",
+    "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+    "category": "U.S.",
+    "published_at": "2026-12-14T23:47:09Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+        "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-14T23:47:09Z",
+        "primary": false,
+        "excerpt": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "efb25b895ac688940c3a",
+    "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+    "category": "U.S.",
+    "published_at": "2026-12-14T22:01:23Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+        "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-14T22:01:23Z",
+        "primary": false,
+        "excerpt": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "46193ffce6049bbdcfa5",
+    "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+    "category": "U.S.",
+    "published_at": "2026-12-14T12:02:02Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+        "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-14T12:02:02Z",
+        "primary": false,
+        "excerpt": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "abbc8622e0b99eb78919",
+    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "category": "World",
+    "published_at": "2026-12-14T16:03:02Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+        "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-14T16:03:02Z",
+        "primary": false,
+        "excerpt": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b4db0b57d86376727d40",
+    "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+    "category": "U.S.",
+    "published_at": "2026-12-14T23:50:57Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-14T23:50:57Z",
+        "primary": false,
+        "excerpt": "In our news wrap Monday, the Supreme Court is allowing Texas and Louisiana to continue requiring public schools to display the Ten Commandments in classrooms, a judge ruled that the 17-year-old charged in the fatal beating of a Chinese immigrant on the New York subway will be tried in adult court and a federal judge dismissed a criminal case against former FBI Director James Comey."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "acf191907a847bde4456",
+    "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+    "category": "U.S.",
+    "published_at": "2026-12-14T23:16:22Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+        "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-14T23:16:22Z",
+        "primary": false,
+        "excerpt": "The court turned away cases arguing laws in Louisiana and Texas violated the US Constitution."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bcd2ad0f5605a7c3a0f6",
+    "title": "Judge dismisses classified leak case against former FBI director James Comey",
+    "category": "U.S.",
+    "published_at": "2026-12-14T21:12:34Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "Judge dismisses classified leak case against former FBI director James Comey",
+        "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-14T21:12:34Z",
+        "primary": false,
+        "excerpt": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist, saying the Justice Department had missed a 10-year legal time limit for bringing an indictment."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6b772dfe9bff0ee7dae7",
+    "title": "Supreme Court allows laws in 2 states requiring Ten Commandments in public schools",
+    "category": "U.S.",
+    "published_at": "2026-12-14T16:54:29Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "Supreme Court allows laws in 2 states requiring Ten Commandments in public schools",
+        "url": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-14T16:54:29Z",
+        "primary": false,
+        "excerpt": "A group of Texas families and a teacher in Louisiana argued the measures violate First Amendment principles."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b078b91eadbb77d93a10",
+    "title": "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook",
+    "category": "U.S.",
+    "published_at": "2026-12-14T16:15:09Z",
+    "first_seen_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "sources": [
+      {
+        "title": "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook",
+        "url": "https://www.pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-14T16:15:09Z",
+        "primary": false,
+        "excerpt": "In a Friday letter released by Cook's lawyers, top White House economist Kevin Hassett and two colleagues wrote, \"We are told that there is no active DOJ criminal investigation into you.\""
       }
     ],
     "tier": "brief",
