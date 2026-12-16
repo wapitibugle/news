@@ -17203,7 +17203,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "be124d0a2d39457839ae",
@@ -17230,7 +17231,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d554f614b430e1ad9c93",
@@ -17257,7 +17259,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fed82a17f3cf17233a84",
@@ -17284,7 +17287,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "676fb1e454a3a1d0dae3",
@@ -17311,7 +17315,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cf1e65e3634d01945614",
@@ -17338,7 +17343,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f79d1b230a13e8f4c842",
@@ -17365,7 +17371,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "66bb1ed34840f4c1bcb3",
@@ -17392,7 +17399,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f9ad233f4c0586c4b9df",
@@ -17419,7 +17427,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cc65c46205f0bdd8784c",
@@ -17446,7 +17455,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b343ea3cb0d441515fcf",
@@ -17473,7 +17483,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "55f2e16afb459d1fcb2a",
@@ -17500,7 +17511,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "46b473903aaefbbe3f12",
@@ -17527,7 +17539,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8f858912e695f7586c8b",
@@ -17554,7 +17567,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2297116f6d99bccb64b1",
@@ -17581,7 +17595,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1a3491f4a959ccef5aa4",
@@ -17608,7 +17623,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d31573a7099276107f6e",
@@ -17635,7 +17651,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "317c935990d6f6ec6d54",
@@ -17662,7 +17679,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "01f66cc27c6229e8fc06",
@@ -17689,7 +17707,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b9cf41cf0215b97887b4",
@@ -17716,7 +17735,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "502675bf07ba511491b1",
@@ -17736,14 +17756,15 @@
         "excerpt": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a42a486670f6a85d3fd3",
@@ -17763,14 +17784,15 @@
         "excerpt": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "59d5e4b29c9ad7fdc3ac",
@@ -17797,7 +17819,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cfbe9d15f8d86cf2d1be",
@@ -17817,14 +17840,15 @@
         "excerpt": "Approval of the Galleri test came despite reservations from experts. But many say next-generation versions could be beneficial."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a8cfaa247117e8dbb694",
@@ -17844,14 +17868,15 @@
         "excerpt": "In the 1984 movie This Is Spinal Tap, the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "92b17e3cfe70b577750a",
@@ -17871,14 +17896,15 @@
         "excerpt": "More than 1,100 dietary supplements claim to aid memory. Two top health officials in the Trump administration are fans of supplements, yet there is little scientific evidence the products succeed."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "71b6b397d97447f5632e",
@@ -17905,7 +17931,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "45df3661d0cdbadd0bf5",
@@ -17932,7 +17959,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1f7bdba709e2242731a9",
@@ -17959,7 +17987,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c3f045be2d3c79b69b09",
@@ -17986,7 +18015,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1830d3b378711cfec202",
@@ -18013,7 +18043,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a4f80d1ccf273c1d7361",
@@ -18040,7 +18071,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "47d59e7b5e8ea5789506",
@@ -18067,7 +18099,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b5383421dbc127659bea",
@@ -18094,7 +18127,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b5d7dd1e051b5cfb4777",
@@ -18121,7 +18155,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "64405c907e79722a4e8e",
@@ -18148,7 +18183,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9a91cac4e909e775473c",
@@ -18175,7 +18211,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "70c85e5ab09c04c9ac4e",
@@ -18193,6 +18230,970 @@
         "published_at": "2026-12-15T17:42:51Z",
         "primary": false,
         "excerpt": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of UkraineBurnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not newDowning Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position.Burnham insisted he took a firm line against Russia’s invasion of Ukraine during the G20 summit and said the former prime minister was not correct to interpret it as a softening of l"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "eb27c602ea319fc3058a",
+    "title": "Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office",
+    "category": "Elections",
+    "published_at": "2026-12-16T10:30:00Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office",
+        "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws",
+        "publisher": "ProPublica",
+        "category": "Elections",
+        "published_at": "2026-12-16T10:30:00Z",
+        "primary": false,
+        "excerpt": "The post Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "da31680a98af87b05b93",
+    "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+    "category": "U.S.",
+    "published_at": "2026-12-16T10:00:00Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-16T10:00:00Z",
+        "primary": false,
+        "excerpt": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b778f3efacdb3b87ab96",
+    "title": "State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas",
+    "category": "U.S.",
+    "published_at": "2026-12-16T11:00:00Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas",
+        "url": "https://www.propublica.org/article/oklahoma-corporation-commission-oil-gas-oversight-investigation",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-16T11:00:00Z",
+        "primary": false,
+        "excerpt": "The post State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fd95c5444f8706df871c",
+    "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+    "category": "World",
+    "published_at": "2026-12-16T11:36:02Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-16T11:36:02Z",
+        "primary": false,
+        "excerpt": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7d355cb6eae89f9f1988",
+    "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+    "category": "World",
+    "published_at": "2026-12-16T11:00:37Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+        "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-16T11:00:37Z",
+        "primary": false,
+        "excerpt": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violationsThree Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US military aid to Israel, arguing that the state department cannot evade a law barring assistance to foreign military units implicated in gross human rights violations.In a brief filed on 25 November, senators Chris Van Hollen, Jeff Merkley and Peter Welch asked the court to reject the government’s latest bid to dismiss the case and to allow limi"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "aea6688e9833c55d769c",
+    "title": "What a new food insecurity survey found months after USDA halted its annual hunger report",
+    "category": "U.S.",
+    "published_at": "2026-12-16T10:05:31Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "What a new food insecurity survey found months after USDA halted its annual hunger report",
+        "url": "https://www.pbs.org/newshour/nation/what-a-new-food-insecurity-survey-found-months-after-usda-halted-its-annual-hunger-report",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T10:05:31Z",
+        "primary": false,
+        "excerpt": "On average, around 20% of adults and 29% of children were found to be living in a household experiencing food insecurity in the past 30 days, the Center for Strategic and International Studies said."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f670447966ddc4939f14",
+    "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+    "category": "U.S.",
+    "published_at": "2026-12-16T12:21:39Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+        "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-16T12:21:39Z",
+        "primary": false,
+        "excerpt": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0a38d9a812f86c4869d9",
+    "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
+    "category": "U.S.",
+    "published_at": "2026-12-16T12:00:37Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-16T12:00:37Z",
+        "primary": false,
+        "excerpt": "Healthcare workers and medical facilities begin to feel impacts of Trump’s cuts to Medicaid and Medicare Angel Hendrickson works in home care in LaPorte, Indiana, caring for clients with debilitating illnesses.In January, Hendrickson, 27, became one of the more than 343,000 people in Indiana who lost Medicaid coverage – the federal and state program that provides free or low-cost health coverage to people with limited income – between June 2025 and June 2026. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1cfef8f432d56ffc3c4b",
+    "title": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign",
+    "category": "U.S.",
+    "published_at": "2026-12-16T11:30:00Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign",
+        "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-16T11:30:00Z",
+        "primary": false,
+        "excerpt": "The post Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9718e1922eeae0ebb542",
+    "title": "The impossible predicament of JD Vance",
+    "category": "U.S.",
+    "published_at": "2026-12-16T11:00:37Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "The impossible predicament of JD Vance",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/jd-vance-campaign-maga-midterms",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-16T11:00:37Z",
+        "primary": false,
+        "excerpt": "The vice-president is stuck between a rock named Maga and a hard place called the United States. Has he lost his shot at the Oval Office?Earlier this month, JD Vance gave a speech at Samford University, a Christian college in Alabama. Acknowledging his party’s recent electoral humiliation (“I won’t hide from it; it was a setback”), the vice-president laid out his vision for a Republican revival. The speech was an autopsy – and an act of urgent political CPR.Over the course of 40 minutes, he did not once mention the Iran war. Instead, despite occupying one of the most powerful offices in the wo"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8fd11f9767f446fbc54c",
+    "title": "The Mitch McConnell Era Is Over. He Leaves a Weakened Senate as His Legacy.",
+    "category": "U.S.",
+    "published_at": "2026-12-16T10:00:00Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "The Mitch McConnell Era Is Over. He Leaves a Weakened Senate as His Legacy.",
+        "url": "https://www.propublica.org/article/mitch-mcconnell-senate-legacy-retired",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-16T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post The Mitch McConnell Era Is Over. He Leaves a Weakened Senate as His Legacy. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "44e6216e3f9022e7fe3a",
+    "title": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
+    "category": "Health",
+    "published_at": "2026-12-16T10:00:00Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
+        "url": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-16T10:00:00Z",
+        "primary": false,
+        "excerpt": "Pushed by business leaders struggling with healthcare costs, Indiana legislators passed a law that threatens the tax-exempt status of major hospital systems that don’t meet price limits set by the state."
+      },
+      {
+        "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+        "publisher": "NPR",
+        "category": "Health",
+        "published_at": "2026-12-15T10:00:00Z",
+        "primary": false,
+        "excerpt": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "847fa2a9b6da8dccb8fa",
+    "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
+    "category": "Outdoors",
+    "published_at": "2026-12-16T11:00:36Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-16T11:00:36Z",
+        "primary": false,
+        "excerpt": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’A UK-based “blue tick” seafood sustainability label is under pressure from unions, migrant workers and rights groups to suspend a large tuna fishery from its certification assessment, after widespread allegations of forced labour onboard its distant water vessels.The Trans-Pacific tuna longline fishery supplies tuna to StarKist, a leading US canned tuna brand, and is being assessed against sustainability standards set by the UK’s Marine Stewardship Council. In No"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "51b58d1adac98bd0aa59",
+    "title": "What can slime mould teach us about intelligence? - video",
+    "category": "Science",
+    "published_at": "2026-12-16T10:55:46Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "What can slime mould teach us about intelligence? - video",
+        "url": "https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-16T10:55:46Z",
+        "primary": false,
+        "excerpt": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate mazes, replicate rail networks and even apparently remember and learn. But how are these brainless blobs doing it?To understand the extraordinary capabilities of slime moulds, Madeleine Finlay speaks to Dr Audrey Dussutour, director of research at the French National Centre for Scientific Research and an expert in the behaviour of slime moul"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9fc5b4e2c7921fbabe09",
+    "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+    "category": "Technology",
+    "published_at": "2026-12-16T09:47:16Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-16T09:47:16Z",
+        "primary": false,
+        "excerpt": "Revelations expected to raise further questions over ability to lead world’s most valuable AI chip companyA timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his returnBusiness live – latest updatesNvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in public.Huang told a closed-door session of the US House intelligence committee last Thursday that he had a sexual relationship with a woman from Taiwan and at least one other foreign national, according to reports from Reuters and the New York Times. Continue r"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4865129ebad4162437c8",
+    "title": "New Maternity Billing System Rollout Is No Bundle of Joy",
+    "category": "Health",
+    "published_at": "2026-12-16T10:00:00Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "New Maternity Billing System Rollout Is No Bundle of Joy",
+        "url": "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-16T10:00:00Z",
+        "primary": false,
+        "excerpt": "For patients who are expecting, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b6f1556133cf44545d94",
+    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "category": "World",
+    "published_at": "2026-12-16T10:02:36Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-16T10:02:36Z",
+        "primary": false,
+        "excerpt": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "76413edfea96eb59d124",
+    "title": "‘The counter-revolution in person’: the secretive rightwing US organization forging ties with Trump allies",
+    "category": "World",
+    "published_at": "2026-12-16T12:00:38Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "‘The counter-revolution in person’: the secretive rightwing US organization forging ties with Trump allies",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/delphica-society-right-wing-club-trump-republican-ties",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-16T12:00:38Z",
+        "primary": false,
+        "excerpt": "Revealed: Delphica Society, the invitation-only club that stages lavish salons for the American far right, has invited pro-Trump Republicans to events as ‘special guests’Until recently the Delphica Society described itself on its website as an exclusive club “dedicated to the unapologetic pursuit of excellence, trust, capital, and a beautiful culture”.But in members-only material on the site viewed by the Guardian, Delphica described itself in very different terms; it was “Right-wing only”, and spelled out its mission as a secretive, invitation-only club that stages lavish salons for the Ameri"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "879e498867b7e4cb4458",
+    "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+    "category": "World",
+    "published_at": "2026-12-16T11:01:36Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-16T11:01:36Z",
+        "primary": false,
+        "excerpt": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project ("
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "68256faa88b2f1d9500f",
+    "title": "‘Part of the job’: US snowplow driver carves 50-mile path to help baby get emergency care",
+    "category": "World",
+    "published_at": "2026-12-16T11:00:36Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "‘Part of the job’: US snowplow driver carves 50-mile path to help baby get emergency care",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/snowplow-emergency-care-baby",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-16T11:00:36Z",
+        "primary": false,
+        "excerpt": "Idaho snowplow driver clears path for ambulance to help infant get specialized emergency hospital care during stormAn Idaho snowplow driver carved a 50-mile (80km) path through a snowstorm to help a baby get specialized emergency hospital care, a volunteer mission that potentially saved the newborn’s life recently – then shrugged off the family’s ensuing gratitude as “just part of the job”.Deloy Kunz’s intervention on behalf of infant Amaya Faith Sullivan has captured attention within sectors of the internet dedicated to uplifting human interest stories after officials reported that the baby h"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "22e6318cffdd6eed4c67",
+    "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+    "category": "U.S.",
+    "published_at": "2026-12-16T02:03:40Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-16T02:03:40Z",
+        "primary": false,
+        "excerpt": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0935cc9ebfba0fb2a54e",
+    "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+    "category": "World",
+    "published_at": "2026-12-16T02:42:29Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+        "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-16T02:42:29Z",
+        "primary": false,
+        "excerpt": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "70833719da61f45841da",
+    "title": "G20 exposes rifts between Trump and allies on Russia",
+    "category": "World",
+    "published_at": "2026-12-16T01:44:27Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-16T01:44:27Z",
+        "primary": false,
+        "excerpt": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2a670a0bd905684bc7eb",
+    "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
+    "category": "World",
+    "published_at": "2026-12-16T07:00:32Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
+        "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-16T07:00:32Z",
+        "primary": false,
+        "excerpt": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessorIsrael’s new security minister has committed to improving conditions in prisons, as the country’s supreme court investigates an outbreak of scabies, an easily treatable disease that has maimed and likely killed Palestinian detainees.Yair Golan promised to review detention policy “as soon as possible” and act swiftly to tackle violations and hold abusers accountable. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "98926cf2b0441810ba44",
+    "title": "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and social'",
+    "category": "U.S.",
+    "published_at": "2026-12-16T01:08:38Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and social'",
+        "url": "https://www.pbs.org/newshour/politics/watch-rubio-says-his-chat-with-russian-foreign-minister-lavrov-was-mostly-casual-and-social",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T01:08:38Z",
+        "primary": false,
+        "excerpt": "Secretary of State Marco Rubio said Tuesday his conversation with Russian Foreign Minister Sergey Lavrov at a G20 summit dinner was \"mostly casual and social\" after official Russian social media accounts suggested sarcastically it was evidence that attempts to isolate Russia over the war in Ukraine are failing."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cf0778a6720c630e80c6",
+    "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+    "category": "World",
+    "published_at": "2026-12-16T05:06:20Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+        "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-16T05:06:20Z",
+        "primary": false,
+        "excerpt": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and BeijingThe future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami.“If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we can’t.” Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "041081ac7fae1737bef2",
+    "title": "Does your baby need an early measles shot? Consider these factors",
+    "category": "U.S.",
+    "published_at": "2026-12-15T21:50:42Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Does your baby need an early measles shot? Consider these factors",
+        "url": "https://www.pbs.org/newshour/health/does-your-baby-need-an-early-measles-shot-consider-these-factors",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T21:50:42Z",
+        "primary": false,
+        "excerpt": "As families travel for the holidays, the American Academy of Pediatrics has updated its measles vaccine guidance, recommending some children get an early dose of the vaccine as young as 6 months old."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5dfd22b8d8813ee94ed0",
+    "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+    "category": "U.S.",
+    "published_at": "2026-12-16T09:09:36Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-16T09:09:36Z",
+        "primary": false,
+        "excerpt": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration's aggressive immigration crackdown in Minnesota in January."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b42f4bdd3267ad258810",
+    "title": "Philanthropist MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+    "category": "U.S.",
+    "published_at": "2026-12-15T21:49:30Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Philanthropist MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+        "url": "https://www.pbs.org/newshour/nation/philanthropist-mackenzie-scott-donates-1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T21:49:30Z",
+        "primary": false,
+        "excerpt": "The grant is the biggest donation in the nonprofit's history — and the greatest publicly disclosed gift from Scott."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "347cc83f29aae2a5166e",
+    "title": "Morning news brief",
+    "category": "U.S.",
+    "published_at": "2026-12-16T09:03:06Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Morning news brief",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-16T09:03:06Z",
+        "primary": false,
+        "excerpt": "Border Patrol agent charged with murder in killing of Alex Pretti, Trump-hosted G20 summit wraps up, Ukraine and Russia to swap over a thousand prisoners."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "88a9fdf0cb5c4dedca6a",
+    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+    "category": "U.S.",
+    "published_at": "2026-12-16T05:55:59Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-16T05:55:59Z",
+        "primary": false,
+        "excerpt": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f482e647cc3c59986052",
+    "title": "WATCH: Trump holds news conference at G20 summit",
+    "category": "U.S.",
+    "published_at": "2026-12-15T20:52:37Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "WATCH: Trump holds news conference at G20 summit",
+        "url": "https://www.pbs.org/newshour/politics/watch-live-trump-holds-news-conference-at-g20-summit",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T20:52:37Z",
+        "primary": false,
+        "excerpt": "President Donald Trump boasted that the just-concluded G20 summit hosted at his golf club near Miami did not address climate change or increased regulation for business and industry, topics that he says marred previous such gatherings hosted by other countries."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "06fcf04ca7e7d9a92e97",
+    "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+    "category": "U.S.",
+    "published_at": "2026-12-16T06:48:18Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-16T06:48:18Z",
+        "primary": false,
+        "excerpt": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war."
+      },
+      {
+        "title": "Russia and Ukraine say they've exchanged 500 prisoners of war from each side",
+        "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T21:13:50Z",
+        "primary": false,
+        "excerpt": "The swap is due to be completed Wednesday and is expected to be the biggest prisoner exchange of the nearly 5-year-old war."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d869eb67e0aacf18e5a9",
+    "title": "Divisions over Ukraine overshadow Trump's G20 summit",
+    "category": "U.S.",
+    "published_at": "2026-12-16T02:02:13Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Divisions over Ukraine overshadow Trump's G20 summit",
+        "url": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-16T02:02:13Z",
+        "primary": false,
+        "excerpt": "Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3108ddb3294cac96c2a8",
+    "title": "Wholesale prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+    "category": "U.S.",
+    "published_at": "2026-12-15T20:26:38Z",
+    "first_seen_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "sources": [
+      {
+        "title": "Wholesale prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+        "url": "https://www.pbs.org/newshour/economy/wholesale-prices-dropped-0-1-last-month-on-plunging-energy-prices-but-inflation-remains-high",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T20:26:38Z",
+        "primary": false,
+        "excerpt": "Compared to November 2025, wholesale prices were up 5.7%, down from a 6.3% year-over-year increase in October but still uncomfortably high."
       }
     ],
     "tier": "brief",
