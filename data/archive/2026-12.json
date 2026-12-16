@@ -15927,7 +15927,7 @@
         "excerpt": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fearUK accuses Russia of launching major cyber-attack on energy sectorIt has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver. In such a “hot” conflict, the destruction comes from missiles and drones, leaving populations stressed and demoralised. But in the cooler “grey zone” conflict that many analysts believe Russia is now waging against the west, it deploys more furtive cyber-attacks that intimidate and spread anxiety even when thw"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -15955,7 +15955,7 @@
         "excerpt": "Ministers consider making firms pay for CO2 to be captured and stored underground to offset climate impactNorth Sea drillers may have to pay for the emissions from the fossil fuels they produce by helping to fund the government’s multibillion-pound carbon capture ambitions.Under plans being considered by ministers, oil and gas producers could be required to pay for carbon dioxide to be captured and stored underground to offset the climate impact of their operations in the North Sea. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -15983,7 +15983,7 @@
         "excerpt": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -16039,7 +16039,7 @@
         "excerpt": "The brilliance of the ‘morning star’ means it will soon be visible even from the middle of a townUp before sunrise this week? Then you are in for a treat. The brilliant light of Venus will be visible even from the middle of a town. The chart shows the view looking south-east from London at 6am GMT on 15 December, but the view will be largely unchanged all week.About an hour before sunrise, Venus will be well clear of the horizon. This week offers a shining example of why the planet is often called the morning star, and then the evening star when the planet is on the other side of its orbit and"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -16774,7 +16774,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e48d7217d1ab879ec7af",
@@ -16801,7 +16802,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4c3144b68ee8cf7fb92c",
@@ -16828,7 +16830,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ab3edf02c406821a4175",
@@ -16848,14 +16851,15 @@
         "excerpt": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "dd9d2cbeba63d39ce97c",
@@ -16882,7 +16886,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b950b1ea67bf47afccfa",
@@ -16909,7 +16914,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9a34cd80fa39f334485f",
@@ -16936,7 +16942,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "efb25b895ac688940c3a",
@@ -16963,7 +16970,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "46193ffce6049bbdcfa5",
@@ -16990,7 +16998,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "abbc8622e0b99eb78919",
@@ -17017,7 +17026,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b4db0b57d86376727d40",
@@ -17044,7 +17054,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "acf191907a847bde4456",
@@ -17071,7 +17082,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bcd2ad0f5605a7c3a0f6",
@@ -17079,7 +17091,7 @@
     "category": "U.S.",
     "published_at": "2026-12-14T21:12:34Z",
     "first_seen_at": "2026-12-15T05:06:41.589769Z",
-    "updated_at": "2026-12-15T05:06:41.589769Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
     "sources": [
       {
         "title": "Judge dismisses classified leak case against former FBI director James Comey",
@@ -17089,6 +17101,15 @@
         "published_at": "2026-12-14T21:12:34Z",
         "primary": false,
         "excerpt": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist, saying the Justice Department had missed a 10-year legal time limit for bringing an indictment."
+      },
+      {
+        "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-15T08:38:01Z",
+        "primary": false,
+        "excerpt": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey."
       }
     ],
     "tier": "brief",
@@ -17098,7 +17119,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6b772dfe9bff0ee7dae7",
@@ -17125,7 +17147,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b078b91eadbb77d93a10",
@@ -17143,6 +17166,1033 @@
         "published_at": "2026-12-14T16:15:09Z",
         "primary": false,
         "excerpt": "In a Friday letter released by Cook's lawyers, top White House economist Kevin Hassett and two colleagues wrote, \"We are told that there is no active DOJ criminal investigation into you.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "0ace3a011a21e185d28a",
+    "title": "FEMA Delays Pushed These Rural Voters Toward Democrats. But a Fix Won’t Be Easy.",
+    "category": "Elections",
+    "published_at": "2026-12-15T10:00:00Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "FEMA Delays Pushed These Rural Voters Toward Democrats. But a Fix Won’t Be Easy.",
+        "url": "https://kffhealthnews.org/elections/fema-hurricane-helene-recovery-midterm-voters-democrats-flip-north-carolina/",
+        "publisher": "KFF Health News",
+        "category": "Elections",
+        "published_at": "2026-12-15T10:00:00Z",
+        "primary": false,
+        "excerpt": "Six rural counties in western North Carolina that bore the brunt of Hurricane Helene flipped from red to blue, helping send a Democrat from their district to Congress for the first time in 16 years. They’re still waiting on billions in recovery funding."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "be124d0a2d39457839ae",
+    "title": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
+    "category": "U.S.",
+    "published_at": "2026-12-16T00:58:57Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
+        "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T00:58:57Z",
+        "primary": false,
+        "excerpt": "The justices denied an emergency appeal from a high school wrestler challenging rules allowing transgender athletes to compete on girls' teams, over a dissent from Justices Samuel Alito and Clarence Thomas."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d554f614b430e1ad9c93",
+    "title": "US immigration agent charged with murder over Alex Pretti shooting",
+    "category": "U.S.",
+    "published_at": "2026-12-16T00:07:01Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "US immigration agent charged with murder over Alex Pretti shooting",
+        "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-16T00:07:01Z",
+        "primary": false,
+        "excerpt": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fed82a17f3cf17233a84",
+    "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:03:14Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:03:14Z",
+        "primary": false,
+        "excerpt": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings The Food and Drug Administration (FDA) has approved the first screening test for cancer that uses a blood draw. The Galleri test, created by Grail, searches for cancer signals in “cell-free DNA”, or fragments of DNA that float freely in the bloodstream.Even as doctors expressed cautious optimism about the new test – most types of cancer have no screening – it remains unclear whether the new test will translate to improved cancer survival. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "676fb1e454a3a1d0dae3",
+    "title": "WATCH: 'I'm not a corrupt person,' Trump says after not letting a reporter finish her question",
+    "category": "U.S.",
+    "published_at": "2026-12-16T00:07:55Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "WATCH: 'I'm not a corrupt person,' Trump says after not letting a reporter finish her question",
+        "url": "https://www.pbs.org/newshour/politics/watch-im-not-a-corrupt-person-trump-says-after-not-letting-a-reporter-finish-her-question",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T00:07:55Z",
+        "primary": false,
+        "excerpt": "President Donald Trump said Tuesday during his closing news conference at the G20 summit that he is \"not a corrupt person.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cf1e65e3634d01945614",
+    "title": "News Wrap: Immigration officer charged in death of Alex Pretti",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:45:02Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "News Wrap: Immigration officer charged in death of Alex Pretti",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-immigration-officer-charged-in-death-of-alex-pretti",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:45:02Z",
+        "primary": false,
+        "excerpt": "In our news wrap Tuesday, a federal officer has been charged with two counts of second-degree murder in the death of Alex Pretti, the FAA is investigating a collision at New York's JFK International Airport and the FDA approved a blood test designed to detect some 50 types of cancer in a single blood draw—the first test of its kind to win U.S. regulatory approval."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f79d1b230a13e8f4c842",
+    "title": "BBC lawyers to question Trump under oath next month in defamation case",
+    "category": "U.S.",
+    "published_at": "2026-12-15T22:37:17Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "BBC lawyers to question Trump under oath next month in defamation case",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-15T22:37:17Z",
+        "primary": false,
+        "excerpt": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "66bb1ed34840f4c1bcb3",
+    "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
+    "category": "U.S.",
+    "published_at": "2026-12-16T00:15:35Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-16T00:15:35Z",
+        "primary": false,
+        "excerpt": "Highway patrol says festive displays can be mistaken for emergency vehicle lights, after a photo of a decorated van being pulled over sparked backlash onlineCalifornia drivers are getting pulled over for celebrating Christmas too hard this holiday season.The California Highway Patrol (CHP) issued a recent warning to motorists that they could get stopped by officers if they put festive lights on their vehicles, a winter tradition for some holiday-loving motorists in the region. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f9ad233f4c0586c4b9df",
+    "title": "Federal grand jury declined to indict James Comey over alleged leak",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:40:41Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Federal grand jury declined to indict James Comey over alleged leak",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:40:41Z",
+        "primary": false,
+        "excerpt": "Decision came days before federal judge dismissed charge ex-FBI director authorized disclosure of classified materialA federal grand jury declined to return an indictment last week against former FBI director James Comey, a prosecutor told a judge on Tuesday.The decision on Friday came days before a federal judge dismissed an unusual charging document that had accused Comey, a foe of Donald Trump, of authorizing a disclosure of classified information to a reporter 10 years ago. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cc65c46205f0bdd8784c",
+    "title": "Grand jury refused to indict Comey in classified leak case, prosecutor says",
+    "category": "U.S.",
+    "published_at": "2026-12-16T00:38:30Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Grand jury refused to indict Comey in classified leak case, prosecutor says",
+        "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T00:38:30Z",
+        "primary": false,
+        "excerpt": "A federal grand jury declined to return an indictment last week against former FBI Director James Comey, a prosecutor told a judge Tuesday, in yet another setback for President Donald Trump's relentless pursuit of his longtime foe."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b343ea3cb0d441515fcf",
+    "title": "Trump woos world leaders at his Miami hotel – Decoding America video",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:09:06Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Trump woos world leaders at his Miami hotel – Decoding America video",
+        "url": "https://www.theguardian.com/us-news/video/2026/dec/16/trump-woos-world-leaders-at-his-miami-hotel-decoding-america-video",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:09:06Z",
+        "primary": false,
+        "excerpt": "In their last episode of the year, Reged Ahmad and Jonathan Yerushalmy take a call from senior Guardian reporter Ben Doherty, who is at the heart of the G20 in Florida.They also look ahead at what to expect from US politics in 2027 – from who is tipped to be the frontrunners in both the Democratic and Republican party races to whether we might see an end to the Iran war and if tech company leaders need to be worried about a new Democratic party majority in Congress Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "55f2e16afb459d1fcb2a",
+    "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:55:24Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+        "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:55:24Z",
+        "primary": false,
+        "excerpt": "G20 world leaders wrapped up their final day in Florida, releasing a joint declaration on areas of agreement, but no mention of serious issues, like AI regulation or Russia's war in Ukraine, which loomed large once again. Though the summit has ended, a dinner between President Trump and China's Xi Jinping is up next. Liz Landers reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "46b473903aaefbbe3f12",
+    "title": "San Francisco police release video of educator shot dead by off-duty CBP officer",
+    "category": "U.S.",
+    "published_at": "2026-12-15T22:52:38Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "San Francisco police release video of educator shot dead by off-duty CBP officer",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/san-francisco-cbp-shooting-educator-killed",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-15T22:52:38Z",
+        "primary": false,
+        "excerpt": "Officials say Olivia Kim Quinn was shot by off-duty Customs and Border Protection agent during a road rage incidentThe San Francisco police department released footage on Tuesday of the minutes leading up to the moment an off-duty Customs and Border Protection (CBP) officer shot and killed an educator on Friday evening.The footage comes as friends, community members and local officials in San Francisco have been demanding answers from authorities after the death of Olivia Kim Quinn. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8f858912e695f7586c8b",
+    "title": "What Trump's treatment of Russia at G20 signals to the world",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:50:45Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "What Trump's treatment of Russia at G20 signals to the world",
+        "url": "https://www.pbs.org/newshour/show/what-trumps-treatment-of-russia-at-g20-signals-to-the-world",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:50:45Z",
+        "primary": false,
+        "excerpt": "At President Trump's insistence, Russia was given a prominent role at the G20 summit, while Ukraine's President Zelenskyy was not invited and faced renewed criticism from Trump. What does that suggest about where the U.S. stands on Russia's war in Ukraine, nearly five years after the full-scale invasion? Nick Schifrin discussed that with Samuel Charap of RAND."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2297116f6d99bccb64b1",
+    "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+    "category": "U.S.",
+    "published_at": "2026-12-15T22:18:24Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-15T22:18:24Z",
+        "primary": false,
+        "excerpt": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killedMinnesota prosecutors have charged a federal agent with second-degree murder in the death of Alex Pretti, a Minneapolis nurse who was shot and killed nearly a year ago on the streets of Minneapolis.The Hennepin county attorney, Mary Moriarty, filed the charges on Tuesday against Jesus Ochoa, a federal Customs and Border Protection agent from Texas. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1a3491f4a959ccef5aa4",
+    "title": "Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:40:49Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China",
+        "url": "https://www.pbs.org/newshour/show/gina-raimondo-says-lutnick-unwound-safeguards-against-ai-chip-exports-to-china",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:40:49Z",
+        "primary": false,
+        "excerpt": "Commerce Secretary Howard Lutnick will appear before the Senate Banking Committee and is expected to receive a bipartisan grilling on his oversight of Nvidia's exports to China, and whether his department turned a blind eye to smuggling that allowed China access to advanced tech. Geoff Bennett spoke with Gina Raimondo, commerce secretary under President Biden."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d31573a7099276107f6e",
+    "title": "Afghanistan's youth bear physical and emotional scars from decades of war",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:35:07Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Afghanistan's youth bear physical and emotional scars from decades of war",
+        "url": "https://www.pbs.org/newshour/show/afghanistans-youth-bear-physical-and-emotional-scars-from-decades-of-war",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:35:07Z",
+        "primary": false,
+        "excerpt": "In the final installment of their series from Afghanistan, special correspondent Leila Molana-Allen and videographer Eric O'Connor examine the toll decades of war have taken on the country's children. They take us to the remote front lines of Afghanistan's latest conflict, this time with neighboring Pakistan, for this exclusive report. A warning: Some of the images are disturbing."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "317c935990d6f6ec6d54",
+    "title": "WATCH: Trump says he'll discuss AI 'guardrails' with Xi after G20",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:33:09Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "WATCH: Trump says he'll discuss AI 'guardrails' with Xi after G20",
+        "url": "https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:33:09Z",
+        "primary": false,
+        "excerpt": "President Donald Trump on Tuesday said he could be open to discussing with China, and perhaps other countries, establishing some international guardrails on the rapidly growing artificial intelligence industry."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "01f66cc27c6229e8fc06",
+    "title": "On 'Settle In,' Ashley Parker and Amna Nawaz discuss why everyone 'needs a wife'",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:30:55Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "On 'Settle In,' Ashley Parker and Amna Nawaz discuss why everyone 'needs a wife'",
+        "url": "https://www.pbs.org/newshour/show/on-settle-in-ashley-parker-and-amna-nawaz-discuss-why-everyone-needs-a-wife",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:30:55Z",
+        "primary": false,
+        "excerpt": "The Atlantic staff writer Ashley Parker says everyone needs a wife: someone to do the cooking, cleaning, sick days, school pickups, and the mental and emotional load of raising a family. It's the topic of one of her latest pieces, and she joined Amna Nawaz on our PBS video podcast \"Settle In\" to discuss the labor that keeps families running."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b9cf41cf0215b97887b4",
+    "title": "Diane Rehm on choosing how and when to die: 'Dying is part of living'",
+    "category": "U.S.",
+    "published_at": "2026-12-15T23:25:03Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Diane Rehm on choosing how and when to die: 'Dying is part of living'",
+        "url": "https://www.pbs.org/newshour/show/diane-rehm-on-choosing-how-and-when-to-die-dying-is-part-of-living",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T23:25:03Z",
+        "primary": false,
+        "excerpt": "Public radio listeners know Diane Rehm from her decades of thoughtful, candid conversations on her namesake show. She's also one of the most prominent advocates for medical aid in dying — sometimes called physician-assisted death. Facing a terminal cancer diagnosis, Rehm will pursue the very option she's spent years advocating for. She sat down with Geoff Bennett to talk about that decision."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "502675bf07ba511491b1",
+    "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+    "category": "Science",
+    "published_at": "2026-12-16T00:30:35Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+        "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-16T00:30:35Z",
+        "primary": true,
+        "excerpt": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a42a486670f6a85d3fd3",
+    "title": "Watch: Trying out South Korea's free official AI chatbot",
+    "category": "Technology",
+    "published_at": "2026-12-15T23:08:57Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Watch: Trying out South Korea's free official AI chatbot",
+        "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-15T23:08:57Z",
+        "primary": false,
+        "excerpt": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "59d5e4b29c9ad7fdc3ac",
+    "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+    "category": "World",
+    "published_at": "2026-12-15T23:23:42Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-15T23:23:42Z",
+        "primary": false,
+        "excerpt": "Failure could mean that must-pass defense bill legislation might not be approved for first time in 65 yearsRepublican infighting has thrown passage of a colossal $1.14tn defense bill into jeopardy, after a failed vote on Tuesday raised the possibility that Congress might not approve the must-pass legislation for the first time in 65 years.A band of conservatives revolted, joining Democrats in opposing a procedural rule that would have allowed for debate and a final vote on the National Defense Authorization Act (NDAA), a blueprint for how the US military conducts business. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cfbe9d15f8d86cf2d1be",
+    "title": "The FDA has approved the first multicancer detection blood test",
+    "category": "Science",
+    "published_at": "2026-12-15T22:15:27Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "The FDA has approved the first multicancer detection blood test",
+        "url": "https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test",
+        "publisher": "Science News",
+        "category": "Science",
+        "published_at": "2026-12-15T22:15:27Z",
+        "primary": false,
+        "excerpt": "Approval of the Galleri test came despite reservations from experts. But many say next-generation versions could be beneficial."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a8cfaa247117e8dbb694",
+    "title": "Science has debunked the so-called 'curse of the drummer'",
+    "category": "Science",
+    "published_at": "2026-12-16T00:01:38Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Science has debunked the so-called 'curse of the drummer'",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
+        "publisher": "NPR",
+        "category": "Science",
+        "published_at": "2026-12-16T00:01:38Z",
+        "primary": false,
+        "excerpt": "In the 1984 movie This Is Spinal Tap, the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "92b17e3cfe70b577750a",
+    "title": "Dementia Fears Fuel an $11B Global Market for Unproven Brain Supplements",
+    "category": "Health",
+    "published_at": "2026-12-15T10:00:00Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Dementia Fears Fuel an $11B Global Market for Unproven Brain Supplements",
+        "url": "https://kffhealthnews.org/aging/dementia-supplements-brain-memory-unproven-older-people-rfk-oz-fda-neuroscience/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-15T10:00:00Z",
+        "primary": false,
+        "excerpt": "More than 1,100 dietary supplements claim to aid memory. Two top health officials in the Trump administration are fans of supplements, yet there is little scientific evidence the products succeed."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "71b6b397d97447f5632e",
+    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "category": "World",
+    "published_at": "2026-12-15T18:22:58Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-15T18:22:58Z",
+        "primary": false,
+        "excerpt": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "45df3661d0cdbadd0bf5",
+    "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+    "category": "U.S.",
+    "published_at": "2026-12-15T11:11:00Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-15T11:11:00Z",
+        "primary": false,
+        "excerpt": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1f7bdba709e2242731a9",
+    "title": "‘Severe human rights abuses’: Jon Ossoff’s 10-month investigation at Alligator Alcatraz jail",
+    "category": "U.S.",
+    "published_at": "2026-12-15T19:15:53Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "‘Severe human rights abuses’: Jon Ossoff’s 10-month investigation at Alligator Alcatraz jail",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/alligator-alcatraz-jail-ossoff-investigation",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-15T19:15:53Z",
+        "primary": false,
+        "excerpt": "Democratic senator documented ‘torture’ at the Florida immigration jail, from maggots in food to tiny metal boxesA damning account of “torture and severe human rights abuses” at Florida’s notorious “Alligator Alcatraz” immigration jail was published by Senator Jon Ossoff on Tuesday, including claims of maggot-infested food, arbitrary beatings by guards, and confinement of detainees in tiny metal boxes.Ossoff, a Democrat from Georgia, spent 10 months investigating allegations surrounding the since-closed facility in the remote Florida Everglades. And the 30-page report represents some of the mo"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c3f045be2d3c79b69b09",
+    "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+    "category": "U.S.",
+    "published_at": "2026-12-15T17:36:26Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-15T17:36:26Z",
+        "primary": false,
+        "excerpt": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next monthAfter months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally agreed to dates – from 19 January to 20 January – for the president to be deposed as part of his $10bn defamation lawsuit against the BBC, according to a court order.The parties set the date during a 15-minute hearing in a Florida courtroom on Tuesday morning after they could not agree on the logistics of the president’s deposition, which will begin at 10am at an undisclosed locati"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1830d3b378711cfec202",
+    "title": "Trump administration cites national security in asking an appeals court to allow arch construction to begin",
+    "category": "U.S.",
+    "published_at": "2026-12-15T20:40:55Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Trump administration cites national security in asking an appeals court to allow arch construction to begin",
+        "url": "https://www.pbs.org/newshour/politics/trump-administration-cites-national-security-in-asking-an-appeals-court-to-allow-arch-construction-to-begin",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T20:40:55Z",
+        "primary": false,
+        "excerpt": "The proposed 250-foot arch would serve as a military complex, hosting drones and snipers."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a4f80d1ccf273c1d7361",
+    "title": "Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis",
+    "category": "U.S.",
+    "published_at": "2026-12-15T19:45:40Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis",
+        "url": "https://www.pbs.org/newshour/nation/immigration-officer-charged-with-murder-in-shooting-death-of-alex-pretti-in-minneapolis",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-15T19:45:40Z",
+        "primary": false,
+        "excerpt": "A Minnesota prosecutor has charged a federal officer in the January shooting death of Alex Pretti."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "47d59e7b5e8ea5789506",
+    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "category": "World",
+    "published_at": "2026-12-15T21:32:38Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-15T21:32:38Z",
+        "primary": false,
+        "excerpt": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b5383421dbc127659bea",
+    "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "category": "World",
+    "published_at": "2026-12-15T09:30:15Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-15T09:30:15Z",
+        "primary": false,
+        "excerpt": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b5d7dd1e051b5cfb4777",
+    "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+    "category": "World",
+    "published_at": "2026-12-15T17:42:03Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+        "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-15T17:42:03Z",
+        "primary": false,
+        "excerpt": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "64405c907e79722a4e8e",
+    "title": "Israel and EU's top diplomats promise to repair strained relations",
+    "category": "World",
+    "published_at": "2026-12-15T14:46:47Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Israel and EU's top diplomats promise to repair strained relations",
+        "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-15T14:46:47Z",
+        "primary": false,
+        "excerpt": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9a91cac4e909e775473c",
+    "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+    "category": "World",
+    "published_at": "2026-12-15T21:00:08Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+        "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-15T21:00:08Z",
+        "primary": false,
+        "excerpt": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticismsThe White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the country – hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister Sergei Lavrov.Donald Trump scrambled to get the summit back on track after rambling speeches and a late night at his Mar-a-Lago club on Monday, where Rubio, the US secretary of state, and the US vice-preside"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "70c85e5ab09c04c9ac4e",
+    "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+    "category": "World",
+    "published_at": "2026-12-15T17:42:51Z",
+    "first_seen_at": "2026-12-16T01:10:57.836584Z",
+    "updated_at": "2026-12-16T01:10:57.836584Z",
+    "sources": [
+      {
+        "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+        "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-15T17:42:51Z",
+        "primary": false,
+        "excerpt": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of UkraineBurnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not newDowning Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position.Burnham insisted he took a firm line against Russia’s invasion of Ukraine during the G20 summit and said the former prime minister was not correct to interpret it as a softening of l"
       }
     ],
     "tier": "brief",
