@@ -20590,7 +20590,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0095dfcccbc7b021b2b2",
@@ -20608,6 +20609,142 @@
         "published_at": "2026-12-17T14:55:05Z",
         "primary": false,
         "excerpt": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "d13757588308bd2b4d97",
+    "title": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
+    "category": "Elections",
+    "published_at": "2026-12-17T20:06:56Z",
+    "first_seen_at": "2026-12-17T21:13:20.846560Z",
+    "updated_at": "2026-12-17T21:13:20.846560Z",
+    "sources": [
+      {
+        "title": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
+        "url": "https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-17T20:06:56Z",
+        "primary": false,
+        "excerpt": "The Supreme Court on Wednesday tossed out a lower court decision that found an Alabama congressional map intentionally diluted the voting power of Black citizens, the latest action in a long-running voting rights dispute."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b81f1069dfb04d7ac928",
+    "title": "More people leaving US than arriving in reversal of historical immigration trend",
+    "category": "World",
+    "published_at": "2026-12-17T19:19:09Z",
+    "first_seen_at": "2026-12-17T21:13:20.846560Z",
+    "updated_at": "2026-12-17T21:13:20.846560Z",
+    "sources": [
+      {
+        "title": "More people leaving US than arriving in reversal of historical immigration trend",
+        "url": "https://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-17T19:19:09Z",
+        "primary": false,
+        "excerpt": "US experienced negative immigration flow in year to July for first time since 1930, Census Bureau reportsMore people left the US in the year to July than arrived, the US Census Bureau said on Thursday, marking a striking turnaround on positive immigration flows that have existed since 1930 in a country whose self-identity is linked with being a melting pot.According to the government, the US population grew by 507,881 people, or 0.15%, between 1 July 2025, and 1 July 2026, down from 0.52% the previous year. But that increase was reduced by negative net international migration. Continue reading"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a0f90ce7e91e7f7d59ca",
+    "title": "Rep. Andy Ogles referred for possible prosecution by House ethics panel",
+    "category": "U.S.",
+    "published_at": "2026-12-17T20:12:46Z",
+    "first_seen_at": "2026-12-17T21:13:20.846560Z",
+    "updated_at": "2026-12-17T21:13:20.846560Z",
+    "sources": [
+      {
+        "title": "Rep. Andy Ogles referred for possible prosecution by House ethics panel",
+        "url": "https://www.pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-17T20:12:46Z",
+        "primary": false,
+        "excerpt": "The report found substantial evidence that Ogles knowingly inflated his campaign fundraising totals during his 2022 run for Congress and sought to conceal the misreporting for two years."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1ae14330e56e7df16fc2",
+    "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+    "category": "U.S.",
+    "published_at": "2026-12-17T18:17:44Z",
+    "first_seen_at": "2026-12-17T21:13:20.846560Z",
+    "updated_at": "2026-12-17T21:13:20.846560Z",
+    "sources": [
+      {
+        "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+        "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-17T18:17:44Z",
+        "primary": false,
+        "excerpt": "President Donald Trump's administration said Wednesday it was ending a temporary status that had protected nearly 1,800 nationals of Sudan from deportation and allowed them to work legally in the United States for nearly three decades."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4aabe6b5cf891da8fff3",
+    "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+    "category": "World",
+    "published_at": "2026-12-17T19:15:50Z",
+    "first_seen_at": "2026-12-17T21:13:20.846560Z",
+    "updated_at": "2026-12-17T21:13:20.846560Z",
+    "sources": [
+      {
+        "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+        "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-17T19:15:50Z",
+        "primary": false,
+        "excerpt": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firmLutnick testifies to Senate committee – follow liveHoward Lutnick, the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him about how China gained access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family.Senators from both parties pressed Lutnick on was why the Singaporean cloud computing company Megaspeed, which is accused of diverting chips to "
       }
     ],
     "tier": "brief",
