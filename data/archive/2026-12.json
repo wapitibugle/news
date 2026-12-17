@@ -19265,7 +19265,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ec9d82e2b7acb28dfe30",
@@ -19283,6 +19284,277 @@
         "published_at": "2026-12-16T21:25:11Z",
         "primary": false,
         "excerpt": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "3f72ea331858e6597e97",
+    "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+    "category": "Elections",
+    "published_at": "2026-12-16T22:57:06Z",
+    "first_seen_at": "2026-12-17T02:24:14.008078Z",
+    "updated_at": "2026-12-17T02:24:14.008078Z",
+    "sources": [
+      {
+        "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-16T22:57:06Z",
+        "primary": false,
+        "excerpt": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b388d15841050d315812",
+    "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken",
+    "category": "Elections",
+    "published_at": "2026-12-16T21:52:28Z",
+    "first_seen_at": "2026-12-17T02:24:14.008078Z",
+    "updated_at": "2026-12-17T02:24:14.008078Z",
+    "sources": [
+      {
+        "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken",
+        "url": "https://www.pbs.org/newshour/politics/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws-broken",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-16T21:52:28Z",
+        "primary": false,
+        "excerpt": "Alaska authorities said Wednesday that they have closed a criminal investigation into the state's U.S. Senate election, finding no evidence that laws were broken when a candidate with the same name as the incumbent appeared on the ballot."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "39c6d22d23538c753d0d",
+    "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+    "category": "U.S.",
+    "published_at": "2026-12-16T23:50:12Z",
+    "first_seen_at": "2026-12-17T02:24:14.008078Z",
+    "updated_at": "2026-12-17T02:24:14.008078Z",
+    "sources": [
+      {
+        "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T23:50:12Z",
+        "primary": false,
+        "excerpt": "Wednesday on the News Hour, the Supreme Court will hear President Trump's appeal against an $83 million defamation judgment he owes writer E. Jean Carroll, four states are suing some of the world's biggest tech companies over what they call their 'high-risk' AI models and Russia and Ukraine completed a prisoner swap involving more than 2,000 prisoners between them."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4e2109e8fb2ce4a387ba",
+    "title": "Young Africans hired to play video games for Chinese players",
+    "category": "World",
+    "published_at": "2026-12-17T01:28:36Z",
+    "first_seen_at": "2026-12-17T02:24:14.008078Z",
+    "updated_at": "2026-12-17T02:24:14.008078Z",
+    "sources": [
+      {
+        "title": "Young Africans hired to play video games for Chinese players",
+        "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-17T01:28:36Z",
+        "primary": false,
+        "excerpt": "Delta Force players in China pay young African gamers to play the boring bits of the game."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "68ad15d5be88e23afaa3",
+    "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+    "category": "World",
+    "published_at": "2026-12-17T00:30:57Z",
+    "first_seen_at": "2026-12-17T02:24:14.008078Z",
+    "updated_at": "2026-12-17T02:24:14.008078Z",
+    "sources": [
+      {
+        "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+        "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-17T00:30:57Z",
+        "primary": false,
+        "excerpt": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "32acc1b6d8e7488a1644",
+    "title": "Minnesota charges against agent in Pretti killing set up state-federal legal battle",
+    "category": "U.S.",
+    "published_at": "2026-12-16T23:55:52Z",
+    "first_seen_at": "2026-12-17T02:24:14.008078Z",
+    "updated_at": "2026-12-17T02:24:14.008078Z",
+    "sources": [
+      {
+        "title": "Minnesota charges against agent in Pretti killing set up state-federal legal battle",
+        "url": "https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T23:55:52Z",
+        "primary": false,
+        "excerpt": "Minnesota prosecutors are seeking the arrest of a Border Patrol agent who shot and killed Alex Pretti last winter. The agent, Jesus Ochoa, is charged with second-degree murder. He is not in custody and is believed to be in Texas. The Justice Department is opposed to his arrest and there could be several obstacles ahead. Geoff Bennett discussed more with Hennepin County Attorney Mary Moriarty."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fce018add9fc19c063c2",
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "category": "U.S.",
+    "published_at": "2026-12-17T01:19:32Z",
+    "first_seen_at": "2026-12-17T02:24:14.008078Z",
+    "updated_at": "2026-12-17T02:24:14.008078Z",
+    "sources": [
+      {
+        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-17T01:19:32Z",
+        "primary": false,
+        "excerpt": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "719d060f1e6ecb7db641",
+    "title": "Trump signals openness to AI cooperation with China after dinner with Xi",
+    "category": "U.S.",
+    "published_at": "2026-12-16T23:45:00Z",
+    "first_seen_at": "2026-12-17T02:24:14.008078Z",
+    "updated_at": "2026-12-17T02:24:14.008078Z",
+    "sources": [
+      {
+        "title": "Trump signals openness to AI cooperation with China after dinner with Xi",
+        "url": "https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T23:45:00Z",
+        "primary": false,
+        "excerpt": "Following his dinner with Chinese leader Xi Jinping, President Trump said he would \"love\" to sell more relatively low-level semiconductors to China. The president's willingness to collaborate and cooperate with America's chief rival comes ahead of a key congressional hearing where the administration is expected to receive bipartisan criticism. Nick Schifrin discussed more with Dan Blumenthal."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "237c3e6073d12d69219c",
+    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "category": "U.S.",
+    "published_at": "2026-12-17T00:18:13Z",
+    "first_seen_at": "2026-12-17T02:24:14.008078Z",
+    "updated_at": "2026-12-17T02:24:14.008078Z",
+    "sources": [
+      {
+        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+        "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-17T00:18:13Z",
+        "primary": false,
+        "excerpt": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c5231c03d80a2b4d204f",
+    "title": "What's in the farm bill Congress is racing to pass before the year ends",
+    "category": "U.S.",
+    "published_at": "2026-12-16T23:40:35Z",
+    "first_seen_at": "2026-12-17T02:24:14.008078Z",
+    "updated_at": "2026-12-17T02:24:14.008078Z",
+    "sources": [
+      {
+        "title": "What's in the farm bill Congress is racing to pass before the year ends",
+        "url": "https://www.pbs.org/newshour/show/whats-in-the-farm-bill-congress-is-racing-to-pass-before-the-year-ends",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T23:40:35Z",
+        "primary": false,
+        "excerpt": "Congress is racing to get a bill across the finish line that would reinforce the federal safety net for farmers, while delaying changes to the Supplemental Nutrition Assistance Program that were part of last year's Republican tax bill. It would also expand sales of gasoline that contains more ethanol. To break down the farm bill, Lisa Desjardins spoke with Helena Bottemiller Evich of Food Fix."
       }
     ],
     "tier": "brief",
