@@ -18577,7 +18577,7 @@
         "excerpt": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -18605,7 +18605,7 @@
         "excerpt": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’A UK-based “blue tick” seafood sustainability label is under pressure from unions, migrant workers and rights groups to suspend a large tuna fishery from its certification assessment, after widespread allegations of forced labour onboard its distant water vessels.The Trans-Pacific tuna longline fishery supplies tuna to StarKist, a leading US canned tuna brand, and is being assessed against sustainability standards set by the UK’s Marine Stewardship Council. In No"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -18633,7 +18633,7 @@
         "excerpt": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate mazes, replicate rail networks and even apparently remember and learn. But how are these brainless blobs doing it?To understand the extraordinary capabilities of slime moulds, Madeleine Finlay speaks to Dr Audrey Dussutour, director of research at the French National Centre for Scientific Research and an expert in the behaviour of slime moul"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -18661,7 +18661,7 @@
         "excerpt": "Revelations expected to raise further questions over ability to lead world’s most valuable AI chip companyA timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his returnBusiness live – latest updatesNvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in public.Huang told a closed-door session of the US House intelligence committee last Thursday that he had a sexual relationship with a woman from Taiwan and at least one other foreign national, according to reports from Reuters and the New York Times. Continue r"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -18689,7 +18689,7 @@
         "excerpt": "For patients who are expecting, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -19069,7 +19069,7 @@
     "category": "U.S.",
     "published_at": "2026-12-16T09:03:06Z",
     "first_seen_at": "2026-12-16T12:23:49.474438Z",
-    "updated_at": "2026-12-16T12:23:49.474438Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
     "sources": [
       {
         "title": "Morning news brief",
@@ -19079,6 +19079,15 @@
         "published_at": "2026-12-16T09:03:06Z",
         "primary": false,
         "excerpt": "Border Patrol agent charged with murder in killing of Alex Pretti, Trump-hosted G20 summit wraps up, Ukraine and Russia to swap over a thousand prisoners."
+      },
+      {
+        "title": "Morning news brief",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T09:19:04Z",
+        "primary": false,
+        "excerpt": "U.S. Commerce Secretary Howard Lutnick to testify before Senate, Trump vetoes bill designed to release more Epstein files, SCOTUS to hear appeal on E. Jean Carroll's case."
       }
     ],
     "tier": "brief",
@@ -19321,7 +19330,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b388d15841050d315812",
@@ -19348,7 +19358,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "39c6d22d23538c753d0d",
@@ -19375,7 +19386,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4e2109e8fb2ce4a387ba",
@@ -19402,7 +19414,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "68ad15d5be88e23afaa3",
@@ -19429,7 +19442,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "32acc1b6d8e7488a1644",
@@ -19456,7 +19470,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fce018add9fc19c063c2",
@@ -19483,7 +19498,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "719d060f1e6ecb7db641",
@@ -19510,7 +19526,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "237c3e6073d12d69219c",
@@ -19537,7 +19554,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c5231c03d80a2b4d204f",
@@ -19555,6 +19573,952 @@
         "published_at": "2026-12-16T23:40:35Z",
         "primary": false,
         "excerpt": "Congress is racing to get a bill across the finish line that would reinforce the federal safety net for farmers, while delaying changes to the Supplemental Nutrition Assistance Program that were part of last year's Republican tax bill. It would also expand sales of gasoline that contains more ethanol. To break down the farm bill, Lisa Desjardins spoke with Helena Bottemiller Evich of Food Fix."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "b4987c10aa9312e8ff6c",
+    "title": "Swing voters weigh in on Nvidia scandal",
+    "category": "Elections",
+    "published_at": "2026-12-17T09:25:16Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Swing voters weigh in on Nvidia scandal",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-17T09:25:16Z",
+        "primary": false,
+        "excerpt": "As Commerce Secretary Howard Lutnick takes questions about the Nvidia scandal in the U.S. Senate, NPR checks in with swing voters to see what they think of it all."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "699733c52928604a4f36",
+    "title": "Supreme Court to hear DOJ's appeal on E. Jean Carroll's case",
+    "category": "U.S.",
+    "published_at": "2026-12-17T09:23:56Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Supreme Court to hear DOJ's appeal on E. Jean Carroll's case",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6081635/supreme-court-to-hear-dojs-appeal-on-e-jean-carrolls-case",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T09:23:56Z",
+        "primary": false,
+        "excerpt": "The Supreme Court has revived President Trump's challenge to a multimillion-dollar jury award won by writer E. Jean Carroll."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e9d9f2373ce4750a721b",
+    "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+    "category": "World",
+    "published_at": "2026-12-17T07:00:07Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+        "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-17T07:00:07Z",
+        "primary": false,
+        "excerpt": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike Three unique 18th-century ships, the jewels of the collection of the Chaika maritime museum in south-eastern Ukraine, have been destroyed by a Russian drone attack.The priceless vessels were “burned to ashes” in the strike, according to the historian and heritage expert Leonid Marushchak, who investigated the scene on Monday. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c88a81b6dcf05164a410",
+    "title": "The man who took a walk through every American state – in pictures",
+    "category": "U.S.",
+    "published_at": "2026-12-17T07:00:06Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "The man who took a walk through every American state – in pictures",
+        "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/the-man-who-took-a-walk-through-every-american-state-in-pictures",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-17T07:00:06Z",
+        "primary": false,
+        "excerpt": "Mark Power’s new book Good Morning, America (Volume V) completes an epic travelogue that takes in shapeshifting cities, rural poverty … and the odd angry truck Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e87372dfef866988e7d2",
+    "title": "College sports bill faces U.S. Senate",
+    "category": "U.S.",
+    "published_at": "2026-12-17T09:27:00Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "College sports bill faces U.S. Senate",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6081558/college-sports-bill-faces-u-s-senate",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T09:27:00Z",
+        "primary": false,
+        "excerpt": "A bill that would enact major reforms in college sports to issues like transfers, eligibility, NIL deals and international student participation has passed the House and now faces Senate action."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d0750bf2ad5fec982ff3",
+    "title": "Author Sarah Isgur discusses SCOTUS decision to review E. Jean Carroll's case",
+    "category": "U.S.",
+    "published_at": "2026-12-17T09:24:09Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Author Sarah Isgur discusses SCOTUS decision to review E. Jean Carroll's case",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6081329/author-sarah-isgur-discusses-scotus-decision-to-review-e-jean-carrolls-case",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T09:24:09Z",
+        "primary": false,
+        "excerpt": "NPR's Michel Martin asks SCOTUSblog editor Sarah Isgur about a Supreme Court review of the Justice Department's appeal of E. Jean Carroll's $83 million defamation verdict against President Trump."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d1f0f95078ac4a15f873",
+    "title": "U.S. military turns to NASCAR for battlefield equipment",
+    "category": "U.S.",
+    "published_at": "2026-12-17T09:23:38Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "U.S. military turns to NASCAR for battlefield equipment",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6078548/u-s-military-turns-to-nascar-for-battlefield-equipment",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T09:23:38Z",
+        "primary": false,
+        "excerpt": "The Pentagon wants more speed out of its contracts, and lately it has been turning to some experts in moving fast: North Carolina's NASCAR race teams and their suppliers."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0953eac198462572a0d1",
+    "title": "Congress passes air safety bill",
+    "category": "U.S.",
+    "published_at": "2026-12-17T09:20:35Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Congress passes air safety bill",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6081565/congress-passes-air-safety-bill",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T09:20:35Z",
+        "primary": false,
+        "excerpt": "Following pressure from the NTSB and families of victims of the deadly midair collision near Washington nearly two years ago, Congress has passed comprehensive air safety legislation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bb29fb46d150a7a539b9",
+    "title": "Former U.S.trade official discusses Lutnick's role in Nvidia and export controls",
+    "category": "U.S.",
+    "published_at": "2026-12-17T09:20:14Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Former U.S.trade official discusses Lutnick's role in Nvidia and export controls",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T09:20:14Z",
+        "primary": false,
+        "excerpt": "NPR's Michel Martin speaks with former Deputy Assistant U.S. Trade Representative Emily Kilcrease about Commerce Secretary Howard Lutnick and Nvidia AI chips that wound up in China."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0801ee8133fe7f399b0e",
+    "title": "U.S. Commerce Secretary Lutnick to testify before Senate",
+    "category": "U.S.",
+    "published_at": "2026-12-17T09:19:54Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "U.S. Commerce Secretary Lutnick to testify before Senate",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6080003/u-s-commerce-secretary-lutnick-to-testify-before-senate",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T09:19:54Z",
+        "primary": false,
+        "excerpt": "Two weeks after Nvidia CEO Jensen Huang appeared before the panel Banking Committee, the committee is set to hear from Commerce Secretary Howard Lutnick. Lawmakers want to know what role Lutnick played in allowing China to gain access to Nvidia's most advanced computer chips."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7e88c07fafe4958088db",
+    "title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
+    "category": "Science",
+    "published_at": "2026-12-17T08:55:55Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
+        "url": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-17T08:55:55Z",
+        "primary": false,
+        "excerpt": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel cameraNasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large. Many of these initial images from the Nancy Grace Roman space telescope are in fact multiple shots, stitched together by supercomputers into extremely high-resolution panoramas. Here we examine some of the most interesting and most beautiful.You can tap the full-screen icon fullscreen icon on each image to have more room to explore. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9895fb33177b38e85bc1",
+    "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+    "category": "Technology",
+    "published_at": "2026-12-17T08:36:01Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+        "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-17T08:36:01Z",
+        "primary": false,
+        "excerpt": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here?Somehow, suddenly, everything started looking the same. At some point in the past six months, every high street and every shop in the country became indistinguishable from one another. Look at your own town or city – how many restaurants, takeaways, corner shops or pizza places have new signs in their windows, new flyers on their counters, new menus on their walls, all with the exact same aesthetic? How about in your schools or workplaces or pubs"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4949bfbbefc186983bfe",
+    "title": "U.S. life expectancy hits another all-time high",
+    "category": "Health",
+    "published_at": "2026-12-17T09:24:27Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "U.S. life expectancy hits another all-time high",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
+        "publisher": "NPR",
+        "category": "Health",
+        "published_at": "2026-12-17T09:24:27Z",
+        "primary": false,
+        "excerpt": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a351ab1693a24de4c2b6",
+    "title": "Trump vetoes Epstein files bill minutes before deadline",
+    "category": "World",
+    "published_at": "2026-12-17T09:31:08Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Trump vetoes Epstein files bill minutes before deadline",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-17T09:31:08Z",
+        "primary": false,
+        "excerpt": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2aca565badb903c5b5f1",
+    "title": "New Mexico's Attorney General Torrez on AI lawsuit",
+    "category": "Technology",
+    "published_at": "2026-12-17T09:26:44Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "New Mexico's Attorney General Torrez on AI lawsuit",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6081325/new-mexicos-attorney-general-torrez-on-ai-lawsuit",
+        "publisher": "NPR",
+        "category": "Technology",
+        "published_at": "2026-12-17T09:26:44Z",
+        "primary": false,
+        "excerpt": "NPR's Steve Inskeep speaks with New Mexico Attorney General Raul Torrez about a lawsuit that seeks to compel AI companies to adopt new safety practices."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c0fe7ea90d9981750bbd",
+    "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+    "category": "World",
+    "published_at": "2026-12-17T07:52:54Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+        "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-17T07:52:54Z",
+        "primary": false,
+        "excerpt": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "811e41ac67547a4949dc",
+    "title": "States sue AI firms",
+    "category": "Technology",
+    "published_at": "2026-12-17T09:26:05Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "States sue AI firms",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms",
+        "publisher": "NPR",
+        "category": "Technology",
+        "published_at": "2026-12-17T09:26:05Z",
+        "primary": false,
+        "excerpt": "The attorneys general from four states are suing AI companies. Instead of damages, they're asking the court to set up regulation of AI models so they can't harm the public."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cef16c6423d208e6daac",
+    "title": "Veto over FCA boss could protect against ‘dangerous’ Trump-style appointments, MP argues",
+    "category": "World",
+    "published_at": "2026-12-17T09:32:05Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Veto over FCA boss could protect against ‘dangerous’ Trump-style appointments, MP argues",
+        "url": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-17T09:32:05Z",
+        "primary": false,
+        "excerpt": "Exclusive: Meg Hillier, chair of cross-party Treasury committee, cites need for backstop against politicised appointments by ‘mad’ governmentsThe influential Treasury committee is demanding veto powers over the appointment of the UK’s financial watchdog chair, as it attempts to prevent Donald Trump-style political appointments by “mad, bad or dangerous governments”.The committee’s chair, Labour MP Meg Hillier, has tabled an amendment to the financial services and markets bill which would give the cross-party parliamentary group final say over the appointment and dismissal of the chair of the F"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c80e1d0b7b66f8e954b2",
+    "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+    "category": "World",
+    "published_at": "2026-12-17T09:29:10Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+        "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-17T09:29:10Z",
+        "primary": false,
+        "excerpt": "Thousands of riot police deployed as opposing groups of demonstrators gather for verdict against daughter of Rodrigo DutertePhilippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader.After a drama-filled ​23-week trial, 14 of 20 senators present at the verdict voted against Duterte, who was accused of amassing unexplained wealth as vice-president, based on what prosecutors said were clear discrepancies in her financial records and asset decla"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "044013feadf49fec00da",
+    "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
+    "category": "World",
+    "published_at": "2026-12-17T09:21:13Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
+        "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-17T09:21:13Z",
+        "primary": false,
+        "excerpt": "FTSE 100 firm tells investors that bid from Altria and Japan Tobacco ‘significantly undervalues’ companyImperial Brands has rejected a £28.8bn cash takeover offer from its rivals Altria and Japan Tobacco, telling its investors that the bid “significantly undervalues” the cigarette maker.The FTSE 100 company, which owns Davidoff cigarettes and Blu vapes, said it was “willing to consider any further proposal”, as it confirmed that it had already rejected two prior offers from its rivals. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a56bdd78f46ba1cea564",
+    "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+    "category": "World",
+    "published_at": "2026-12-17T09:21:11Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-17T09:21:11Z",
+        "primary": false,
+        "excerpt": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a2b424ccc41358d132df",
+    "title": "Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements",
+    "category": "Health",
+    "published_at": "2026-12-16T21:50:40Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements",
+        "url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-16T21:50:40Z",
+        "primary": false,
+        "excerpt": "The announcement came after lawmakers as well as industry and consumer groups warned that customers were having trouble navigating new Affordable Care Act identity verification requirements."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a1890f5a2aa2485d4975",
+    "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+    "category": "World",
+    "published_at": "2026-12-16T19:26:16Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+        "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-16T19:26:16Z",
+        "primary": false,
+        "excerpt": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ae47cd39e4d963cd8d64",
+    "title": "AP report: New York attorney general is investigating Nvidia",
+    "category": "U.S.",
+    "published_at": "2026-12-16T20:48:01Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "AP report: New York attorney general is investigating Nvidia",
+        "url": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T20:48:01Z",
+        "primary": false,
+        "excerpt": "The investigation was first reported by The Wall Street Journal."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6ece198d09d2b3e02446",
+    "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+    "category": "World",
+    "published_at": "2026-12-16T23:07:00Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-16T23:07:00Z",
+        "primary": false,
+        "excerpt": "Case presents the court with another chance to address scope of gun rights, which it has broadened in other rulingsThe US supreme court agreed on Wednesday to weigh the legality of ⁠a New Jersey law ⁠limiting how much ammunition a ​gun’s magazine can hold, giving the justices another chance to address the scope of gun rights in America.The justices took up an appeal by New Jersey officials ⁠of a lower court ruling that said the state’s ban on magazines that hold more than 10 rounds of ammunition violates the US constitution’s second amendment right to “keep and bear arms”. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "11c0168c791ed1abc0f6",
+    "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
+    "category": "U.S.",
+    "published_at": "2026-12-16T20:29:41Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
+        "url": "https://www.pbs.org/newshour/politics/trump-will-sit-for-deposition-starting-jan-19-in-10b-defamation-lawsuit-against-bbc",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T20:29:41Z",
+        "primary": false,
+        "excerpt": "A federal judge on Tuesday scheduled President Donald Trump to sit for a deposition starting Jan. 19 in his $10 billion defamation lawsuit against the BBC."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a7544350410ccab27287",
+    "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in",
+    "category": "U.S.",
+    "published_at": "2026-12-16T18:53:28Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in",
+        "url": "https://www.pbs.org/newshour/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T18:53:28Z",
+        "primary": false,
+        "excerpt": "A Minnesota judge issued a nationwide warrant Tuesday for the arrest of Jesus Ochoa, 44, who lives in Texas. Court records filed to obtain the warrant say that Ochoa's \"whereabouts are unknown\" and that there is \"a substantial likelihood\" he would ignore a summons."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e219bf41020ce9ae776b",
+    "title": "Trump administration change allows guns inside US national parks facilities",
+    "category": "U.S.",
+    "published_at": "2026-12-17T02:20:44Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Trump administration change allows guns inside US national parks facilities",
+        "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-17T02:20:44Z",
+        "primary": false,
+        "excerpt": "Visitors still cannot use or discharge a firearm in a national park unless specifically authorised by law."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5fccfdf855a322165dbb",
+    "title": "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker",
+    "category": "U.S.",
+    "published_at": "2026-12-16T18:35:26Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker",
+        "url": "https://www.pbs.org/newshour/economy/ap-report-trump-administration-says-ai-is-changing-jobs-so-far-not-eliminating-them-in-a-new-tracker",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T18:35:26Z",
+        "primary": false,
+        "excerpt": "The Trump administration on Wednesday launched an initiative to monitor how artificial intelligence is reshaping the U.S. economy — an effort to try to reassure a skeptical public about the technology's potential benefits for workers."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e8bc7826bd8da69a9ef7",
+    "title": "New York neighbourhood misses its famous owls as case heads to court",
+    "category": "U.S.",
+    "published_at": "2026-12-16T22:39:17Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "New York neighbourhood misses its famous owls as case heads to court",
+        "url": "https://www.bbc.co.uk/news/articles/cm75200l6lrro",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-16T22:39:17Z",
+        "primary": false,
+        "excerpt": "A Manhattan neighbourhood became transfixed by a family of barn owls - until some repairs destroyed their nest."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d5ddf1c6130e2800a92d",
+    "title": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
+    "category": "U.S.",
+    "published_at": "2026-12-16T17:19:56Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
+        "url": "https://www.pbs.org/newshour/politics/trump-is-in-the-midst-of-a-lengthy-holiday-stay-in-florida-the-white-house-says-its-no-vacation",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T17:19:56Z",
+        "primary": false,
+        "excerpt": "It is Trump's longest stretch outside Washington of either term and will leave lots of time for golfing, as he did on Sunday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5152ca0eee6055bf09be",
+    "title": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
+    "category": "U.S.",
+    "published_at": "2026-12-16T16:26:24Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
+        "url": "https://www.pbs.org/newshour/politics/supreme-court-will-hear-appeal-of-83-million-verdict-won-by-writer-e-jean-carroll-against-trump",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-16T16:26:24Z",
+        "primary": false,
+        "excerpt": "The Justice Department asked the high court to review the case. Federal lawyers argue that Trump cannot be sued for comments he made while he was carrying out his official duties as president."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f2725cbaafc4e46d39fb",
+    "title": "Democrats release report that denounces US immigration court system and calls for its overhaul",
+    "category": "U.S.",
+    "published_at": "2026-12-16T22:44:23Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Democrats release report that denounces US immigration court system and calls for its overhaul",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/democratic-lawmakers-immigration-court-system-overhaul",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-16T22:44:23Z",
+        "primary": false,
+        "excerpt": "Senate report condemns Trump immigration policy and calls immigration court system a ‘deportation machine’ Leading Democrats have denounced what they call the “breakdown” of the US immigration courts under the second Trump administration, in a new report that argues the system has been turned into a “deportation machine”.The US senator Dick Durbin of Illinois accused Donald Trump of firing immigration judges that don’t adhere to the US president’s immigration policy of mass deportation, and called for an overhaul of the immigration court system, which is based within the Department of Justice "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1d58e3d292d38c55cba2",
+    "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
+    "category": "U.S.",
+    "published_at": "2026-12-16T22:38:59Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-16T22:38:59Z",
+        "primary": false,
+        "excerpt": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3de353bb3f16f1aadf1d",
+    "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+    "category": "U.S.",
+    "published_at": "2026-12-16T21:52:47Z",
+    "first_seen_at": "2026-12-17T09:49:15.844914Z",
+    "updated_at": "2026-12-17T09:49:15.844914Z",
+    "sources": [
+      {
+        "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-16T21:52:47Z",
+        "primary": false,
+        "excerpt": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll."
       }
     ],
     "tier": "brief",
