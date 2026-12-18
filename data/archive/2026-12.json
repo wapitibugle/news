@@ -19883,7 +19883,7 @@
         "excerpt": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel cameraNasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large. Many of these initial images from the Nancy Grace Roman space telescope are in fact multiple shots, stitched together by supercomputers into extremely high-resolution panoramas. Here we examine some of the most interesting and most beautiful.You can tap the full-screen icon fullscreen icon on each image to have more room to explore. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -19939,7 +19939,7 @@
         "excerpt": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -19995,7 +19995,7 @@
         "excerpt": "NPR's Steve Inskeep speaks with New Mexico Attorney General Raul Torrez about a lawsuit that seeks to compel AI companies to adopt new safety practices."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -20051,7 +20051,7 @@
         "excerpt": "The attorneys general from four states are suing AI companies. Instead of damages, they're asking the court to set up regulation of AI models so they can't harm the public."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -20786,7 +20786,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "97eb9b3e3507a7ccaf9b",
@@ -20813,7 +20814,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6dd7a8bd9f6ca39e76ad",
@@ -20840,7 +20842,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c3c4ca2b980b800a7142",
@@ -20867,7 +20870,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a22bb979ee7c76673b1c",
@@ -20894,7 +20898,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "786becc16cfa681f2923",
@@ -20921,7 +20926,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f1201b9bb3b6f7d1c093",
@@ -20939,6 +20945,952 @@
         "published_at": "2026-12-17T23:22:33Z",
         "primary": false,
         "excerpt": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "c76a6d6a42a7e287153e",
+    "title": "‘It will be a tough day. You will be tired’: long shifts and low pay in the UK’s Chinese warehouses",
+    "category": "World",
+    "published_at": "2026-12-18T06:00:04Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "‘It will be a tough day. You will be tired’: long shifts and low pay in the UK’s Chinese warehouses",
+        "url": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-18T06:00:04Z",
+        "primary": false,
+        "excerpt": "Guardian reporter who went undercover in facility run by Shein and TikTok Shop supplier finds agency staff working shattering hoursUK workers in Chinese-owned warehouses deprived of pay and asked to work for freeWe know it is going to be another gruelling shift. At 7am on a cool October day, I am standing in a group of about 20 workers inside a large warehouse a mile behind Leicestershire’s East Midlands airport – just 12 hours after many left feeling so drained.“Sick leave is not appreciated,” one of the Chinese supervisors at the facility announces as she preps her warehouse workers for anot"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "404ecc9a96e26238a1bd",
+    "title": "Brock Purdy and 49ers overpower Chargers in seventh straight win",
+    "category": "U.S.",
+    "published_at": "2026-12-18T05:51:47Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Brock Purdy and 49ers overpower Chargers in seventh straight win",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-18T05:51:47Z",
+        "primary": false,
+        "excerpt": "San Francisco 49ers 31-21 Los Angeles ChargersMVP-favorite QB throws for three touchdownsNFC West champions improve to 13-1 Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.With their seventh straight win, the Niners notched their third 13-1 start in franchise history on the same SoFi Stadium field where they hope to be playing in the Super Bowl in February. Their red-clad fans showed up in droves, making the stands resemble Levi’s Stadium in the Bay Area. Conti"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "297fd962adf5d2ca69eb",
+    "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+    "category": "World",
+    "published_at": "2026-12-18T06:00:02Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+        "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-18T06:00:02Z",
+        "primary": false,
+        "excerpt": "Undercover investigation reveals gruelling 12-hour shifts at warehouses in Midlands run by Shein and TikTok supplier Super Smart Service‘It will be a tough day’: long shifts and low pay in the UK’s Chinese warehousesMinimum-wage British warehouse workers packing goods for the Chinese online retailers Shein and TikTok Shop have been deprived of pay in a series of apparent breaches of employment rules, an undercover investigation by the Guardian suggests.Agency staff at warehouses run by a Chinese logistics company appear to be owed wages, holiday pay and sick pay as they work gruelling 12-hour "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ac88cdf95f3c729d2366",
+    "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+    "category": "World",
+    "published_at": "2026-12-18T05:00:03Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-18T05:00:03Z",
+        "primary": false,
+        "excerpt": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasionSteve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Russian prisoners. Witkoff, appointed as Donald Trump’s special envoy, had, after all, recently praised Vladimir Putin as a great humanitarian, and the Christmas prisoner exchange helped confirm Witkoff in this Pollyanna-like worldview of the Russian leader.Earlier in the week, at the G20 in Florida, Witkoff found himself "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0055428e7dc1d0f5245a",
+    "title": "Heath's restoration to 'cut fire and flood risk'",
+    "category": "Science",
+    "published_at": "2026-12-18T06:15:31Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Heath's restoration to 'cut fire and flood risk'",
+        "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-18T06:15:31Z",
+        "primary": false,
+        "excerpt": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bf987f93274d77a727e2",
+    "title": "A Gold View of the Blue Planet",
+    "category": "Science",
+    "published_at": "2026-12-18T05:01:00Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "A Gold View of the Blue Planet",
+        "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-18T05:01:00Z",
+        "primary": true,
+        "excerpt": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3bfde82518bf96aff32a",
+    "title": "Volunteers claim secrecy is slowing nurdle clean up",
+    "category": "Science",
+    "published_at": "2026-12-18T06:10:03Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Volunteers claim secrecy is slowing nurdle clean up",
+        "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-18T06:10:03Z",
+        "primary": false,
+        "excerpt": "Nurdle clean-up volunteers say they are not being told how decisions are made or how they can help."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9374cdb7d994739d1375",
+    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "category": "World",
+    "published_at": "2026-12-18T05:44:39Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-18T05:44:39Z",
+        "primary": false,
+        "excerpt": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a16592ea2c8b633ad74e",
+    "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+    "category": "Science",
+    "published_at": "2026-12-18T05:48:48Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-18T05:48:48Z",
+        "primary": false,
+        "excerpt": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbirdGet our breaking news email, free app or daily news podcastConservationists have accused the South Australian government of “significantly increasing” the chance of extinction for two native birds after it amended environment regulations to permit clearing for a rocket launch facility on the Eyre peninsula.The South Australian government said first works for the controversial “orbital launch complex” at Whalers Way would "
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0ddeeddd910a9ef9ef58",
+    "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+    "category": "Science",
+    "published_at": "2026-12-18T05:05:00Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-18T05:05:00Z",
+        "primary": true,
+        "excerpt": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a8536183b0a40c89fa6a",
+    "title": "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior.",
+    "category": "U.S.",
+    "published_at": "2026-12-17T11:30:00Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior.",
+        "url": "https://www.propublica.org/article/draftkings-fanduel-vip-data-analysis",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-17T11:30:00Z",
+        "primary": false,
+        "excerpt": "The post DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5e6d671315b54c77c350",
+    "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
+    "category": "World",
+    "published_at": "2026-12-18T02:00:36Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
+        "url": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-18T02:00:36Z",
+        "primary": false,
+        "excerpt": "California governor to move ahead with plans even as state supreme court pushes back on hundreds of other commutationsGavin Newsom said Thursday he is moving forward with commutations for 166 people with death sentences while urging the state supreme court to allow him to grant commutations to nearly 400 others condemned to capital punishment.The office of the outgoing California Democratic governor laid out his plans in a court briefing as part of an ongoing legal battle surrounding his push to carry out the largest-ever universal clemency action for people on death row in the US. In November"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "777da29eddf0c7505cba",
+    "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+    "category": "World",
+    "published_at": "2026-12-17T17:52:54Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+        "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-17T17:52:54Z",
+        "primary": false,
+        "excerpt": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesA lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country.Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bec78c7b230cbf55ef3e",
+    "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+    "category": "Business",
+    "published_at": "2026-12-17T10:00:00Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+        "publisher": "NPR",
+        "category": "Business",
+        "published_at": "2026-12-17T10:00:00Z",
+        "primary": false,
+        "excerpt": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ff57b41551fb0857ef93",
+    "title": "Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party",
+    "category": "U.S.",
+    "published_at": "2026-12-18T00:10:34Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party",
+        "url": "https://www.pbs.org/newshour/politics/turning-point-usa-convenes-americafest-as-it-confronts-a-post-trump-republican-party",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-18T00:10:34Z",
+        "primary": false,
+        "excerpt": "A decade after Charlie Kirk cofounded Turning Point USA, the influential conservative group is at a potentially perilous crossroads, fighting to retain its sway within a demoralized Republican Party as it gingerly prepares for a future after President Donald Trump."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f60ee726b2bed9aae7bc",
+    "title": "Congress pushes back against Trump, overriding his Epstein files veto",
+    "category": "U.S.",
+    "published_at": "2026-12-17T23:55:41Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Congress pushes back against Trump, overriding his Epstein files veto",
+        "url": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-17T23:55:41Z",
+        "primary": false,
+        "excerpt": "A bill that aims to force the release of more Epstein files has now become law. In a rare act of defiance, Congress voted swiftly and overwhelmingly to override President Trump's veto for the first time since he returned to the White House. The Senate approved the override with one vote against it, while the House had the largest override margin in the chamber's history. Liz Landers reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a0273333c68101fe03de",
+    "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+    "category": "U.S.",
+    "published_at": "2026-12-17T23:00:00Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+        "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-17T23:00:00Z",
+        "primary": false,
+        "excerpt": "The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "83ac0e85f5698d3f949c",
+    "title": "Sen. Cortez Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws",
+    "category": "U.S.",
+    "published_at": "2026-12-17T21:30:46Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Sen. Cortez Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6080219/sen-cortez-masto-says-commerce-secretary-lutnick-failed-to-enforce-u-s-export-laws",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T21:30:46Z",
+        "primary": false,
+        "excerpt": "NPR's Ailsa Chang talks with Sen. Catherine Cortez Masto, D-Nev., about her biggest takeaways from Secretary of Commerce Howard Lutnick's testimony to the Senate Banking Committee."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9ca9c900dd94c60bd3cb",
+    "title": "Epstein survivor on Trump's veto and the fight to make files public",
+    "category": "U.S.",
+    "published_at": "2026-12-17T23:50:38Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Epstein survivor on Trump's veto and the fight to make files public",
+        "url": "https://www.pbs.org/newshour/show/epstein-survivor-on-trumps-veto-and-the-fight-to-make-files-public",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-17T23:50:38Z",
+        "primary": false,
+        "excerpt": "Dani Bensky is an Epstein survivor who has testified before Congress about her abuse. Lauren Hersh is the CEO of World Without Exploitation, a national coalition of groups working to end human trafficking and exploitation. Liz Landers spoke with Bensky and Hersh about President Trump's veto and Congress's override."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ce45967243c897182a41",
+    "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "category": "World",
+    "published_at": "2026-12-18T02:02:10Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-18T02:02:10Z",
+        "primary": false,
+        "excerpt": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "743fa629a6e7d525239e",
+    "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+    "category": "U.S.",
+    "published_at": "2026-12-17T19:04:18Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T19:04:18Z",
+        "primary": false,
+        "excerpt": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3b1f51cefdf13ed70129",
+    "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+    "category": "World",
+    "published_at": "2026-12-18T03:33:59Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+        "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-18T03:33:59Z",
+        "primary": false,
+        "excerpt": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leaderThe US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing.After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.” Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e8369cde1bd9a2b4657c",
+    "title": "European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions",
+    "category": "U.S.",
+    "published_at": "2026-12-17T18:50:00Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions",
+        "url": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-17T18:50:00Z",
+        "primary": false,
+        "excerpt": "The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9addc4355fb1343c4e8d",
+    "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+    "category": "World",
+    "published_at": "2026-12-17T21:58:47Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+        "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-17T21:58:47Z",
+        "primary": false,
+        "excerpt": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territoryDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6e1f92b98f9ac673c448",
+    "title": "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says",
+    "category": "U.S.",
+    "published_at": "2026-12-17T23:40:52Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says",
+        "url": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-17T23:40:52Z",
+        "primary": false,
+        "excerpt": "Republican Sen. Jim Banks has been a vocal critic of both Nvidia and the Trump administration over the flow of advanced American chips to China. Thursday, he pressed Commerce Secretary Lutnick on why the administration didn't act sooner to stop suspected chip smuggling and whether Jensen Huang should face scrutiny from federal investigators. Sen. Banks joined Geoff Bennett to discuss more."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bfe15dc44ed61adcf513",
+    "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+    "category": "U.S.",
+    "published_at": "2026-12-17T18:25:13Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T18:25:13Z",
+        "primary": false,
+        "excerpt": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "71ed22d2ed803b84b599",
+    "title": "Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science",
+    "category": "U.S.",
+    "published_at": "2026-12-17T18:00:00Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science",
+        "url": "https://www.propublica.org/article/climate-scientists-united-nations-fossil-fuels-carbon-capture",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-17T18:00:00Z",
+        "primary": false,
+        "excerpt": "The post Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "58c474640d3fa4e83821",
+    "title": "Richard Glossip sentenced in Oklahoma to time served and probation in 1997 motel killing",
+    "category": "U.S.",
+    "published_at": "2026-12-17T23:39:53Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Richard Glossip sentenced in Oklahoma to time served and probation in 1997 motel killing",
+        "url": "https://www.pbs.org/newshour/nation/richard-glossip-sentenced-in-oklahoma-to-time-served-and-probation-in-1997-motel-killing",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-17T23:39:53Z",
+        "primary": false,
+        "excerpt": "A judge on Thursday sentenced former Oklahoma death row prisoner Richard Glossip to time served and probation over a 1997 motel killing that put him on the brink of execution three times."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8f97aa8470c9a885b007",
+    "title": "What to know about Epstein Files Transparency Act II and when files could be released",
+    "category": "U.S.",
+    "published_at": "2026-12-17T22:41:23Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "What to know about Epstein Files Transparency Act II and when files could be released",
+        "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-17T22:41:23Z",
+        "primary": false,
+        "excerpt": "US lawmakers vote to override Trump's veto of the bill, compelling the release of more files related to Epstein, the late convicted sex offender."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "00877124b5387ec41b2b",
+    "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+    "category": "U.S.",
+    "published_at": "2026-12-17T16:34:58Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T16:34:58Z",
+        "primary": false,
+        "excerpt": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a60c24a5f1aa4dbc70d0",
+    "title": "Inside Some of the Least Regulated Schools in the Country",
+    "category": "U.S.",
+    "published_at": "2026-12-17T11:00:00Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Inside Some of the Least Regulated Schools in the Country",
+        "url": "https://www.propublica.org/article/microschools-child-safety-west-virginia-arkansas",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-17T11:00:00Z",
+        "primary": false,
+        "excerpt": "The post Inside Some of the Least Regulated Schools in the Country appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3c9c08f54e3368d7dce5",
+    "title": "Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain",
+    "category": "U.S.",
+    "published_at": "2026-12-17T23:35:52Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain",
+        "url": "https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-17T23:35:52Z",
+        "primary": false,
+        "excerpt": "For more perspective on Commerce Secretary Howard Lutnick's Capitol Hill testimony, Amna Nawaz spoke with Democratic Sen. Andy Kim of New Jersey, a member of the Senate Banking Committee."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d818ed34ea24bc09bb00",
+    "title": "Watch: Why is the US population growing at its lowest rate in history?",
+    "category": "U.S.",
+    "published_at": "2026-12-17T22:41:04Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Watch: Why is the US population growing at its lowest rate in history?",
+        "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-17T22:41:04Z",
+        "primary": false,
+        "excerpt": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "886ac5c51972b7e3be17",
+    "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
+    "category": "U.S.",
+    "published_at": "2026-12-17T16:08:21Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T16:08:21Z",
+        "primary": false,
+        "excerpt": "NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5a892e0132a283ec3083",
+    "title": "The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done.",
+    "category": "U.S.",
+    "published_at": "2026-12-17T10:30:00Z",
+    "first_seen_at": "2026-12-18T06:34:39.556367Z",
+    "updated_at": "2026-12-18T06:34:39.556367Z",
+    "sources": [
+      {
+        "title": "The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done.",
+        "url": "https://www.propublica.org/article/omaha-nebraska-lead-testing-council-bluffs-epa",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-17T10:30:00Z",
+        "primary": false,
+        "excerpt": "The post The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done. appeared first on ProPublica."
       }
     ],
     "tier": "brief",
