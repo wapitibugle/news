@@ -21962,7 +21962,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f1691b64f938d15b75f4",
@@ -21989,7 +21990,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3e9d7462b68b4f6ea373",
@@ -22016,7 +22018,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b5636027d9afb1a8c269",
@@ -22034,6 +22037,169 @@
         "published_at": "2026-12-18T11:17:06Z",
         "primary": false,
         "excerpt": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced peopleA big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit.The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado (one measuring 0 on the Enhanced Fujita scale) touched down in Port Orange, c"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "4e7f4140eb4d643e62f0",
+    "title": "The U.S. population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+    "category": "U.S.",
+    "published_at": "2026-12-18T18:06:07Z",
+    "first_seen_at": "2026-12-18T18:54:04.734096Z",
+    "updated_at": "2026-12-18T18:54:04.734096Z",
+    "sources": [
+      {
+        "title": "The U.S. population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+        "url": "https://www.pbs.org/newshour/politics/the-u-s-population-grew-at-the-slowest-rate-ever-recorded-amid-trumps-immigration-crackdown",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-18T18:06:07Z",
+        "primary": false,
+        "excerpt": "The U.S. population grew at the slowest yearly rate ever recorded amid President Donald Trump's immigration crackdown, as for the first time in decades, more people moved out of the United States than into it, according to new data from the U.S. Census Bureau."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "58b8ca80cd2715647e90",
+    "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
+    "category": "U.S.",
+    "published_at": "2026-12-18T18:21:06Z",
+    "first_seen_at": "2026-12-18T18:54:04.734096Z",
+    "updated_at": "2026-12-18T18:54:04.734096Z",
+    "sources": [
+      {
+        "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-18T18:21:06Z",
+        "primary": false,
+        "excerpt": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024Luigi Mangione sentencing – liveLuigi Mangione appeared in the federal courtroom in Manhattan on Friday ahead of his sentencing in the killing in New York of the US health insurance giant UnitedHealthcare’s CEO, Brian Thompson.Mangione has been given permission to wear ordinary clothes in court, not prison uniform, in a special concession because he still faces a jury trial on state charges related to the killing. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2bbf0d1b96d1df72901b",
+    "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+    "category": "U.S.",
+    "published_at": "2026-12-18T17:34:43Z",
+    "first_seen_at": "2026-12-18T18:54:04.734096Z",
+    "updated_at": "2026-12-18T18:54:04.734096Z",
+    "sources": [
+      {
+        "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-18T17:34:43Z",
+        "primary": false,
+        "excerpt": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girlsAn appeals court in Indiana on Friday overturned the murder conviction and ordered a new trial for a man in an infamous case in the state who was sentenced two years ago to 130 years in prison for killing two teenage girls.The Indiana court of appeals issued a majority ruling from the three-judge bench concluding that Richard Allen did not receive a fair trial. The court found that his confessions were improperly admitted in the case and also that vital defense evidence was exclu"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c0c75ce481783ce1ab73",
+    "title": "Miliband warns US against renewing hostilities against Iran",
+    "category": "World",
+    "published_at": "2026-12-18T17:17:44Z",
+    "first_seen_at": "2026-12-18T18:54:04.734096Z",
+    "updated_at": "2026-12-18T18:54:04.734096Z",
+    "sources": [
+      {
+        "title": "Miliband warns US against renewing hostilities against Iran",
+        "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-18T17:17:44Z",
+        "primary": false,
+        "excerpt": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in BerlinThe start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed.Speaking at a meeting of eight foreign ministers in Berlin on Friday, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedom "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5cbe2c570d8ed0297f12",
+    "title": "Trump's defeat over the Epstein files may signal a weakening grip on his own party",
+    "category": "U.S.",
+    "published_at": "2026-12-18T17:31:30Z",
+    "first_seen_at": "2026-12-18T18:54:04.734096Z",
+    "updated_at": "2026-12-18T18:54:04.734096Z",
+    "sources": [
+      {
+        "title": "Trump's defeat over the Epstein files may signal a weakening grip on his own party",
+        "url": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-18T17:31:30Z",
+        "primary": false,
+        "excerpt": "The overwhelming congressional override of President Donald Trump's attempt to block the release of additional Jeffrey Epstein files offered him an early taste of the unpleasantness likely to come more frequently in his term's final two years."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c462761808fdf029d39f",
+    "title": "Luigi Mangione arrives for sentencing in the killing of UnitedHealthcare's CEO",
+    "category": "U.S.",
+    "published_at": "2026-12-18T17:14:34Z",
+    "first_seen_at": "2026-12-18T18:54:04.734096Z",
+    "updated_at": "2026-12-18T18:54:04.734096Z",
+    "sources": [
+      {
+        "title": "Luigi Mangione arrives for sentencing in the killing of UnitedHealthcare's CEO",
+        "url": "https://www.pbs.org/newshour/nation/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-18T17:14:34Z",
+        "primary": false,
+        "excerpt": "Luigi Mangione arrived in court for his sentencing Friday on federal stalking charges in the killing of UnitedHealthcare CEO Brian Thompson, a point-blank attack that rattled corporate America while galvanizing anger at the insurance industry."
       }
     ],
     "tier": "brief",
