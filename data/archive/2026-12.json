@@ -20191,7 +20191,7 @@
         "excerpt": "The announcement came after lawmakers as well as industry and consumer groups warned that customers were having trouble navigating new Affordable Care Act identity verification requirements."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -20646,7 +20646,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b81f1069dfb04d7ac928",
@@ -20673,7 +20674,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a0f90ce7e91e7f7d59ca",
@@ -20700,7 +20702,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1ae14330e56e7df16fc2",
@@ -20727,7 +20730,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4aabe6b5cf891da8fff3",
@@ -20745,6 +20749,196 @@
         "published_at": "2026-12-17T19:15:50Z",
         "primary": false,
         "excerpt": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firmLutnick testifies to Senate committee – follow liveHoward Lutnick, the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him about how China gained access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family.Senators from both parties pressed Lutnick on was why the Singaporean cloud computing company Megaspeed, which is accused of diverting chips to "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "c0496f3738e5165469d8",
+    "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
+    "category": "Health",
+    "published_at": "2026-12-17T23:28:53Z",
+    "first_seen_at": "2026-12-18T00:36:00.045502Z",
+    "updated_at": "2026-12-18T00:36:00.045502Z",
+    "sources": [
+      {
+        "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment",
+        "publisher": "NPR",
+        "category": "Health",
+        "published_at": "2026-12-17T23:28:53Z",
+        "primary": false,
+        "excerpt": "The FDA has approved a non-invasive procedure to liquify liver tumors with high-frequency sound waves, called histotripsy. One patient who wanted it was denied. Here's why, and what happened next."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "97eb9b3e3507a7ccaf9b",
+    "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+    "category": "U.S.",
+    "published_at": "2026-12-17T22:53:10Z",
+    "first_seen_at": "2026-12-18T00:36:00.045502Z",
+    "updated_at": "2026-12-18T00:36:00.045502Z",
+    "sources": [
+      {
+        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-17T22:53:10Z",
+        "primary": false,
+        "excerpt": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6dd7a8bd9f6ca39e76ad",
+    "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China",
+    "category": "U.S.",
+    "published_at": "2026-12-17T23:45:39Z",
+    "first_seen_at": "2026-12-18T00:36:00.045502Z",
+    "updated_at": "2026-12-18T00:36:00.045502Z",
+    "sources": [
+      {
+        "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China",
+        "url": "https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-17T23:45:39Z",
+        "primary": false,
+        "excerpt": "On Capitol Hill, Commerce Secretary Howard Lutnick sat before a Senate committee looking into how China obtained cutting-edge computer chips from Nvidia. That technology has massive military and economic potential. Lisa Desjardins reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c3c4ca2b980b800a7142",
+    "title": "Arkansas Supreme Court suspends chief justice amid fallout from bar exam scandal",
+    "category": "U.S.",
+    "published_at": "2026-12-17T22:58:07Z",
+    "first_seen_at": "2026-12-18T00:36:00.045502Z",
+    "updated_at": "2026-12-18T00:36:00.045502Z",
+    "sources": [
+      {
+        "title": "Arkansas Supreme Court suspends chief justice amid fallout from bar exam scandal",
+        "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-suspends-chief-justice-amid-fallout-from-bar-exam-scandal",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-17T22:58:07Z",
+        "primary": false,
+        "excerpt": "The chief justice of the Arkansas Supreme Court was suspended Thursday, the latest fallout from a scandal involving the tampering with dozens of exams taken by aspiring lawyers."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a22bb979ee7c76673b1c",
+    "title": "Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai",
+    "category": "U.S.",
+    "published_at": "2026-12-17T22:41:26Z",
+    "first_seen_at": "2026-12-18T00:36:00.045502Z",
+    "updated_at": "2026-12-18T00:36:00.045502Z",
+    "sources": [
+      {
+        "title": "Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai",
+        "url": "https://www.pbs.org/newshour/nation/judge-releases-15-year-old-girl-arrested-after-nyc-subway-beating-that-killed-liang-jiecai",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-17T22:41:26Z",
+        "primary": false,
+        "excerpt": "A 15-year-old girl who was arrested after the New York City subway beating that killed Chinese cook Liang Jiecai was released by a judge Thursday and will be allowed to live with her mother in Connecticut while she awaits trial."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "786becc16cfa681f2923",
+    "title": "Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case",
+    "category": "U.S.",
+    "published_at": "2026-12-17T23:28:56Z",
+    "first_seen_at": "2026-12-18T00:36:00.045502Z",
+    "updated_at": "2026-12-18T00:36:00.045502Z",
+    "sources": [
+      {
+        "title": "Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-17T23:28:56Z",
+        "primary": false,
+        "excerpt": "Nicolas Maduro and his wife appeared in a New York courthouse to try to stop the administration's case against them by arguing Maduro is protected from prosecution as a head of state."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f1201b9bb3b6f7d1c093",
+    "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+    "category": "World",
+    "published_at": "2026-12-17T23:22:33Z",
+    "first_seen_at": "2026-12-18T00:36:00.045502Z",
+    "updated_at": "2026-12-18T00:36:00.045502Z",
+    "sources": [
+      {
+        "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+        "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-17T23:22:33Z",
+        "primary": false,
+        "excerpt": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
       }
     ],
     "tier": "brief",
