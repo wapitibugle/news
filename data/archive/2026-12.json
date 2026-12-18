@@ -22074,7 +22074,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "58b8ca80cd2715647e90",
@@ -22101,7 +22102,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2bbf0d1b96d1df72901b",
@@ -22128,7 +22130,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c0c75ce481783ce1ab73",
@@ -22155,7 +22158,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5cbe2c570d8ed0297f12",
@@ -22182,7 +22186,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c462761808fdf029d39f",
@@ -22200,6 +22205,142 @@
         "published_at": "2026-12-18T17:14:34Z",
         "primary": false,
         "excerpt": "Luigi Mangione arrived in court for his sentencing Friday on federal stalking charges in the killing of UnitedHealthcare CEO Brian Thompson, a point-blank attack that rattled corporate America while galvanizing anger at the insurance industry."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "edf81b5f95d8019d8f8d",
+    "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+    "category": "World",
+    "published_at": "2026-12-18T20:06:26Z",
+    "first_seen_at": "2026-12-18T22:46:56.278650Z",
+    "updated_at": "2026-12-18T22:46:56.278650Z",
+    "sources": [
+      {
+        "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-18T20:06:26Z",
+        "primary": false,
+        "excerpt": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removalAn Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution.A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN r"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8917ed0490c077450730",
+    "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+    "category": "U.S.",
+    "published_at": "2026-12-18T21:40:14Z",
+    "first_seen_at": "2026-12-18T22:46:56.278650Z",
+    "updated_at": "2026-12-18T22:46:56.278650Z",
+    "sources": [
+      {
+        "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+        "url": "https://www.bbc.co.uk/news/articles/cqd010ej0977o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-18T21:40:14Z",
+        "primary": false,
+        "excerpt": "The family of the CEO, who was killed in New York in 2024, delivered emotional victim impact statements during a hearing on Friday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c80c05211bcd203f7c17",
+    "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+    "category": "U.S.",
+    "published_at": "2026-12-18T22:33:47Z",
+    "first_seen_at": "2026-12-18T22:46:56.278650Z",
+    "updated_at": "2026-12-18T22:46:56.278650Z",
+    "sources": [
+      {
+        "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+        "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-18T22:33:47Z",
+        "primary": false,
+        "excerpt": "President Donald Trump said Friday during a meeting with South Korean President Lee Jae Myung that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal with his administration on trade and military costs."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6051cd02b2bf119e0311",
+    "title": "Judge rules Trump broke US law by sending migrants to Guantánamo Bay",
+    "category": "U.S.",
+    "published_at": "2026-12-18T21:23:07Z",
+    "first_seen_at": "2026-12-18T22:46:56.278650Z",
+    "updated_at": "2026-12-18T22:46:56.278650Z",
+    "sources": [
+      {
+        "title": "Judge rules Trump broke US law by sending migrants to Guantánamo Bay",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-18T21:23:07Z",
+        "primary": false,
+        "excerpt": "Ruling blocks administration from detaining non-citizens designated for deportation at naval base in CubaA judge ruled on Friday that the Trump administration violated federal law by ⁠holding migrants designated for deportation at the US navy base at Guantánamo Bay, Cuba.In an 80-page ruling, US district judge ⁠Sparkle Sooknanan blocked a Department ⁠of Homeland ​Security (DHS) policy of detaining non-citizens at the naval base, better known for holding foreign terrorism suspects following the September 11, ⁠2001, attacks on the United States. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d7bbc556086f26907f3d",
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "category": "World",
+    "published_at": "2026-12-18T19:55:02Z",
+    "first_seen_at": "2026-12-18T22:46:56.278650Z",
+    "updated_at": "2026-12-18T22:46:56.278650Z",
+    "sources": [
+      {
+        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-18T19:55:02Z",
+        "primary": false,
+        "excerpt": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
       }
     ],
     "tier": "brief",
