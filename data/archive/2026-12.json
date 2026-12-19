@@ -23576,7 +23576,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "339069b83211b088d208",
@@ -23603,7 +23604,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6ab7a3488815cdd5868d",
@@ -23630,7 +23632,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1c507ec771c238d077ba",
@@ -23657,7 +23660,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "724ad37a6309fa973594",
@@ -23684,7 +23688,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "750afe361d619efd29ef",
@@ -23702,6 +23707,61 @@
         "published_at": "2026-12-19T17:04:41Z",
         "primary": false,
         "excerpt": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected communities."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "a475be70ac5492bf3843",
+    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+    "category": "U.S.",
+    "published_at": "2026-12-19T21:00:36Z",
+    "first_seen_at": "2026-12-19T22:08:27.050730Z",
+    "updated_at": "2026-12-19T22:08:27.050730Z",
+    "sources": [
+      {
+        "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-19T21:00:36Z",
+        "primary": false,
+        "excerpt": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d21d3164f94677e05f11",
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "category": "World",
+    "published_at": "2026-12-19T19:12:38Z",
+    "first_seen_at": "2026-12-19T22:08:27.050730Z",
+    "updated_at": "2026-12-19T22:08:27.050730Z",
+    "sources": [
+      {
+        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+        "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-19T19:12:38Z",
+        "primary": false,
+        "excerpt": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
       }
     ],
     "tier": "brief",
