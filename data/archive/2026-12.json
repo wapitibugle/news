@@ -22503,7 +22503,7 @@
     "category": "U.S.",
     "published_at": "2026-12-19T00:31:58Z",
     "first_seen_at": "2026-12-19T07:53:55.388544Z",
-    "updated_at": "2026-12-19T07:53:55.388544Z",
+    "updated_at": "2026-12-19T18:25:01.943174Z",
     "sources": [
       {
         "title": "Somali refugees without permanent residence can be deported, Rubio determines",
@@ -22513,6 +22513,15 @@
         "published_at": "2026-12-19T00:31:58Z",
         "primary": false,
         "excerpt": "The State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings of all Somali refugees who have not become lawful permanent residents."
+      },
+      {
+        "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-19T16:16:45Z",
+        "primary": false,
+        "excerpt": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedingsThe US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.The state department said Rubio made the decision on Friday and it would allow the Department of Homeland Security to begin removal proceedings for all Somali refugees who have not become lawful permanent residents. Continue reading..."
       }
     ],
     "tier": "brief",
@@ -23371,7 +23380,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3e287d2fa0b11f028ddb",
@@ -23398,7 +23408,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5414aa7af0f6cc237188",
@@ -23425,7 +23436,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "72d3a8f29bc8e4fb3227",
@@ -23452,7 +23464,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fd798923f65a00ce7ba7",
@@ -23479,7 +23492,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0361dc0958a705c5c7cc",
@@ -23506,7 +23520,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "776dabb9ab45b78c99cf",
@@ -23524,6 +23539,169 @@
         "published_at": "2026-12-19T11:58:09Z",
         "primary": false,
         "excerpt": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "7b229934b7741b95fb17",
+    "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+    "category": "World",
+    "published_at": "2026-12-19T15:55:16Z",
+    "first_seen_at": "2026-12-19T18:25:01.943174Z",
+    "updated_at": "2026-12-19T18:25:01.943174Z",
+    "sources": [
+      {
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-19T15:55:16Z",
+        "primary": false,
+        "excerpt": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and GeorgiaThe Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents.A ​state department spokesperson told Reuters the administration had moved ahead with notifying Congress of 13 arms sales cases, totaling $7.775bn, ⁠to four countries. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "339069b83211b088d208",
+    "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
+    "category": "U.S.",
+    "published_at": "2026-12-19T17:26:33Z",
+    "first_seen_at": "2026-12-19T18:25:01.943174Z",
+    "updated_at": "2026-12-19T18:25:01.943174Z",
+    "sources": [
+      {
+        "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
+        "url": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T17:26:33Z",
+        "primary": false,
+        "excerpt": "Since Trump signed an emergency order in 2025, National Guard troops have become a highly visible reminder of the Republican president's outsize influence on a Democratic-run city that has limited self-government."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6ab7a3488815cdd5868d",
+    "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
+    "category": "U.S.",
+    "published_at": "2026-12-19T16:24:08Z",
+    "first_seen_at": "2026-12-19T18:25:01.943174Z",
+    "updated_at": "2026-12-19T18:25:01.943174Z",
+    "sources": [
+      {
+        "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
+        "url": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T16:24:08Z",
+        "primary": false,
+        "excerpt": "A federal judge pressed a Trump administration lawyer Friday over a meeting of a key panel set to approve several of the president's projects in Washington, D.C., expressing skepticism over the administration and the panel's insistence that it be held days before a new Congress is sworn in."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1c507ec771c238d077ba",
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "category": "World",
+    "published_at": "2026-12-19T17:22:40Z",
+    "first_seen_at": "2026-12-19T18:25:01.943174Z",
+    "updated_at": "2026-12-19T18:25:01.943174Z",
+    "sources": [
+      {
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-19T17:22:40Z",
+        "primary": false,
+        "excerpt": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "724ad37a6309fa973594",
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "category": "World",
+    "published_at": "2026-12-19T15:59:59Z",
+    "first_seen_at": "2026-12-19T18:25:01.943174Z",
+    "updated_at": "2026-12-19T18:25:01.943174Z",
+    "sources": [
+      {
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-19T15:59:59Z",
+        "primary": false,
+        "excerpt": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "750afe361d619efd29ef",
+    "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+    "category": "U.S.",
+    "published_at": "2026-12-19T17:04:41Z",
+    "first_seen_at": "2026-12-19T18:25:01.943174Z",
+    "updated_at": "2026-12-19T18:25:01.943174Z",
+    "sources": [
+      {
+        "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+        "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T17:04:41Z",
+        "primary": false,
+        "excerpt": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected communities."
       }
     ],
     "tier": "brief",
