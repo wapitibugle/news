@@ -23800,7 +23800,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c7111e515f5f20441328",
@@ -23827,7 +23828,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "44705d057dd93c1c0804",
@@ -23854,7 +23856,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "991f0da8d55afe81dfbd",
@@ -23881,7 +23884,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1ced3946c12d4a70a21e",
@@ -23908,7 +23912,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2b00a6324020785d3dfc",
@@ -23935,7 +23940,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "14b7fa5fa7564d0144ed",
@@ -23962,7 +23968,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f55818279cf1e7aaa690",
@@ -23989,7 +23996,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3c6baf66d83b61ce7430",
@@ -24016,7 +24024,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d296f123f311f69856ea",
@@ -24043,7 +24052,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2d202ea3c721d8a5ac17",
@@ -24070,7 +24080,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "216715921bfd8952d523",
@@ -24097,7 +24108,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "37cf41eb14f3dabd0630",
@@ -24124,7 +24136,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "df72053f2eb0faed06c5",
@@ -24151,7 +24164,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6dd5ec2a1bea1d30a3ba",
@@ -24159,7 +24173,7 @@
     "category": "U.S.",
     "published_at": "2026-12-19T20:35:41Z",
     "first_seen_at": "2026-12-20T06:19:03.460561Z",
-    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T13:18:40.233390Z",
     "sources": [
       {
         "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
@@ -24169,6 +24183,15 @@
         "published_at": "2026-12-19T20:35:41Z",
         "primary": false,
         "excerpt": "Netanyahu, who led Israel's most nationalistic government ever, addressed the protest by livestream from a nearby location after originally saying he would attend in person. He encouraged the crowd to rally again next Saturday."
+      },
+      {
+        "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-20T06:27:11Z",
+        "primary": false,
+        "excerpt": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens."
       }
     ],
     "tier": "brief",
@@ -24178,7 +24201,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f685928ae7161305fb14",
@@ -24205,7 +24229,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3758e0bc269727872346",
@@ -24232,7 +24257,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e9e27f08940063e1838b",
@@ -24259,7 +24285,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4b0e06ff2e55610acccd",
@@ -24286,7 +24313,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a99c6c9ba564fe3753f9",
@@ -24313,7 +24341,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "10e8751784a9cd655ce3",
@@ -24340,7 +24369,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1660cc5f061a158a4eec",
@@ -24367,7 +24397,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cbabbeb807b8ad8adbfa",
@@ -24394,7 +24425,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cc61cf2cd0c37d23f1b3",
@@ -24421,7 +24453,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9e0f5af0a10b78a47cdd",
@@ -24448,7 +24481,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "dd69037f68b514c9d85e",
@@ -24475,7 +24509,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "259289d4b0abe011da2c",
@@ -24502,7 +24537,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3e5e3cfee52f3aa440d7",
@@ -24529,7 +24565,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4012398b8caa9c65fb80",
@@ -24556,7 +24593,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a800de3349ecd6bd57ef",
@@ -24583,7 +24621,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "165ba83e5fbeb438a5a1",
@@ -24610,7 +24649,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "69bf67bddba99c1e6976",
@@ -24637,7 +24677,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8365fc3a1714aad91e9b",
@@ -24664,7 +24705,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fa30de75b317ef710d57",
@@ -24691,7 +24733,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "86881e31d79885fe153f",
@@ -24709,6 +24752,223 @@
         "published_at": "2026-12-19T17:00:41Z",
         "primary": false,
         "excerpt": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts sayA wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations.Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human interventio"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "9a034044da9d55723490",
+    "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+    "category": "World",
+    "published_at": "2026-12-20T12:00:10Z",
+    "first_seen_at": "2026-12-20T13:18:40.233390Z",
+    "updated_at": "2026-12-20T13:18:40.233390Z",
+    "sources": [
+      {
+        "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-20T12:00:10Z",
+        "primary": false,
+        "excerpt": "Group greenlights Xuewu Liu, who calls himself ‘an independent inventor’, using chlorine dioxide on 100 peopleThe US Food and Drug Administration (FDA) has given the green light to a clinical trial in which highly concentrated bleach solution will be injected directly into the tumors of up to 100 patients with advanced-stage cancer.The FDA issued a “study may proceed” letter last month to Xuewu Liu, a Chinese national who calls himself “an independent inventor”. Liu, who was trained in atmospheric science and business studies, is not licensed as a physician. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fac5918e28a5a07c70c4",
+    "title": "Politics chat: Republicans break with Trump on the Epstein files",
+    "category": "U.S.",
+    "published_at": "2026-12-20T12:02:57Z",
+    "first_seen_at": "2026-12-20T13:18:40.233390Z",
+    "updated_at": "2026-12-20T13:18:40.233390Z",
+    "sources": [
+      {
+        "title": "Politics chat: Republicans break with Trump on the Epstein files",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-20T12:02:57Z",
+        "primary": false,
+        "excerpt": "Despite setbacks delivered by Congressional Republicans, President Trump says he sees no change to his influence in the GOP."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b78d6f48663fe8cfc8bd",
+    "title": "Researchers say ban on lesser-known psychedelics could hamper rollout of new medical treatments",
+    "category": "U.S.",
+    "published_at": "2026-12-20T13:00:08Z",
+    "first_seen_at": "2026-12-20T13:18:40.233390Z",
+    "updated_at": "2026-12-20T13:18:40.233390Z",
+    "sources": [
+      {
+        "title": "Researchers say ban on lesser-known psychedelics could hamper rollout of new medical treatments",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T13:00:08Z",
+        "primary": false,
+        "excerpt": "As DEA moves to restrict access to certain psychedelics, researchers say they might help treat serious conditionsA proposed federal ban on five lesser-known psychedelics could hamper efforts to develop new psychiatric treatments and investigate debilitating auditory disorders, scientists have warned.The Drug Enforcement Administration (DEA) in September moved to dump an obscure quintet of psychedelic drugs – 4-OH-DiPT, 5-MeO-AMT, 5-MeO-MiPT, 5-MeO-DET and DiPT – into Schedule I the Controlled Substances Act due to “a risk to public health due to their hallucinogenic properties”. Continue readi"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4fc17781de695d4037ac",
+    "title": "Mamdani helped Jacky Jia Cai Liang’s family get emergency visas. For others, it’s not so simple",
+    "category": "U.S.",
+    "published_at": "2026-12-20T13:00:08Z",
+    "first_seen_at": "2026-12-20T13:18:40.233390Z",
+    "updated_at": "2026-12-20T13:18:40.233390Z",
+    "sources": [
+      {
+        "title": "Mamdani helped Jacky Jia Cai Liang’s family get emergency visas. For others, it’s not so simple",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/us-emergency-visas-families",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T13:00:08Z",
+        "primary": false,
+        "excerpt": "Immigration attorneys say the US visa system leaves families navigating lengthy waits and limited options during medical emergencies or funeralsFollowing the brutal killing of Chinese chef Jacky Jia Cai Liang on a Brooklyn subway last month, New York City mayor Zohran Mamdani announced that he had asked Donald Trump to secure visas for Liang’s relatives in China so they could attend his funeral, as the high-profile case continues to spark international outrage.But for families without high-profile political intervention from figures like Mamdani, bringing relatives to the US for a medical emer"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7ab43e7a514ae0b050ae",
+    "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
+    "category": "U.S.",
+    "published_at": "2026-12-20T13:00:07Z",
+    "first_seen_at": "2026-12-20T13:18:40.233390Z",
+    "updated_at": "2026-12-20T13:18:40.233390Z",
+    "sources": [
+      {
+        "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T13:00:07Z",
+        "primary": false,
+        "excerpt": "Experts caution against sports teams promoting conspiracy theories as quirky hot takes in an age of misinformationSt Louis Blues forward Dylan Holloway recently said his mother “fully believes” in the moon landing, which did, in fact, happen.The ice hockey player’s take? “Mom, there’s no way,” Holloway recalled from a conversation with her. “Like, it’s so far away.” Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7685cc16c348bc0cb50a",
+    "title": "Antti Niemi, Finnish ice hockey legend and former Stanley Cup winner, dies aged 43",
+    "category": "U.S.",
+    "published_at": "2026-12-20T12:55:59Z",
+    "first_seen_at": "2026-12-20T13:18:40.233390Z",
+    "updated_at": "2026-12-20T13:18:40.233390Z",
+    "sources": [
+      {
+        "title": "Antti Niemi, Finnish ice hockey legend and former Stanley Cup winner, dies aged 43",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/antti-niemi-finnish-ice-hockey-legend-dies-aged-43",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T12:55:59Z",
+        "primary": false,
+        "excerpt": "Niemi became the first Finnish goaltender to win NHL’s Stanley Cup in 2010 when he played for ChicagoAntti Niemi, the first Finnish goaltender to win the Stanley Cup, has died at the age of 43, his junior club Kiekko-Vantaa, which he was also one of the owners of, said Sunday.“Antti’s passing is a tremendous loss for the entire Finnish ice hockey community,” Anssi Aura, chair of Kiekko-Vantaa’s board, said in a statement. “For Kiekko-Vantaa, the loss is also deeply personal. I have lost a dear childhood friend.” Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3ff05c7f7b387f0483b7",
+    "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
+    "category": "U.S.",
+    "published_at": "2026-12-20T12:00:11Z",
+    "first_seen_at": "2026-12-20T13:18:40.233390Z",
+    "updated_at": "2026-12-20T13:18:40.233390Z",
+    "sources": [
+      {
+        "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
+        "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T12:00:11Z",
+        "primary": false,
+        "excerpt": "Can the giant sequoias prevail in an era of megafires?Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of Liberty.Humans have long revered these mighty trees, which grow only under precise conditions in a narrow band on the western slope of California’s Sierra Nevada. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "862c3aa64e9ab32e00a4",
+    "title": "Proposed changes to how personality disorders are classified could change treatment options",
+    "category": "U.S.",
+    "published_at": "2026-12-20T12:00:09Z",
+    "first_seen_at": "2026-12-20T13:18:40.233390Z",
+    "updated_at": "2026-12-20T13:18:40.233390Z",
+    "sources": [
+      {
+        "title": "Proposed changes to how personality disorders are classified could change treatment options",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T12:00:09Z",
+        "primary": false,
+        "excerpt": "Existing treatments for personality disorders primarily draw from research on borderline personality disorderExperts disagree on whether the proposed “dimensional model” of personality disorder diagnosis goes far enough in addressing stigma and links to trauma.While many experts agree that treatment should focus less on broad category labels and more on specific symptoms for individual patients, there is debate over whether the dimensional model is a sufficient solution. Existing treatments for personality disorders primarily draw from research on borderline personality disorder, which some ex"
       }
     ],
     "tier": "brief",
