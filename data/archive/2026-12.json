@@ -22403,7 +22403,7 @@
         "excerpt": "This Christmas, more people are finding value in crafting gifts and decorations from scratch."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -22431,7 +22431,7 @@
         "excerpt": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries, causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -22459,7 +22459,7 @@
         "excerpt": "The 2026 solar eclipse was a rare moment of unity and perspective, as friends and families gathered to watch the sky darken. For some, their lives afterwards will never be the sameJerry Bone, 30, Essex Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -22487,7 +22487,7 @@
         "excerpt": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -23774,5 +23774,950 @@
     "context": "",
     "scientific_assessment": "",
     "editorial_excluded": false
+  },
+  {
+    "id": "69f63245b7ae5df288ee",
+    "title": "Dozens injured as Israel anti-government protests turn violent",
+    "category": "World",
+    "published_at": "2026-12-20T05:48:41Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Dozens injured as Israel anti-government protests turn violent",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-20T05:48:41Z",
+        "primary": false,
+        "excerpt": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c7111e515f5f20441328",
+    "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+    "category": "Science",
+    "published_at": "2026-12-20T06:00:59Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+        "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-20T06:00:59Z",
+        "primary": false,
+        "excerpt": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consentAn academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent.The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes o"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "44705d057dd93c1c0804",
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "category": "World",
+    "published_at": "2026-12-20T04:15:07Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Vance calls out hecklers as he's booed at conservative conference",
+        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-20T04:15:07Z",
+        "primary": false,
+        "excerpt": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "991f0da8d55afe81dfbd",
+    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+    "category": "Science",
+    "published_at": "2026-12-20T05:05:00Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-20T05:05:00Z",
+        "primary": true,
+        "excerpt": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1ced3946c12d4a70a21e",
+    "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+    "category": "U.S.",
+    "published_at": "2026-12-19T22:46:45Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+        "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T22:46:45Z",
+        "primary": false,
+        "excerpt": "House Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions. It also prohibits transition surgeries for minors and bars transgender girls and women from competing on girls' and women's sports teams in schools and colleges."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2b00a6324020785d3dfc",
+    "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+    "category": "U.S.",
+    "published_at": "2026-12-19T18:33:53Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-19T18:33:53Z",
+        "primary": false,
+        "excerpt": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killingA Memphis judge has gone viral for delivering an emotional speech while vacating the conviction of a man who spent nearly 20 years in prison for a crime he did not commit, telling him: “The world you knew when you entered the criminal justice system is not the world you are returning to today.”Andrew Hayes, who was convicted in the 2007 killing of 55-year-old Danny Harris, had his conviction overturned and was freed on Friday after spending more than two decades in prison. Conti"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "14b7fa5fa7564d0144ed",
+    "title": "US says thousands of Somali refugees could be deported",
+    "category": "World",
+    "published_at": "2026-12-19T07:27:23Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "US says thousands of Somali refugees could be deported",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-19T07:27:23Z",
+        "primary": false,
+        "excerpt": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f55818279cf1e7aaa690",
+    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+    "category": "U.S.",
+    "published_at": "2026-12-20T00:38:41Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-20T00:38:41Z",
+        "primary": false,
+        "excerpt": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3c6baf66d83b61ce7430",
+    "title": "“We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman",
+    "category": "U.S.",
+    "published_at": "2026-12-19T10:00:00Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "“We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman",
+        "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-19T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d296f123f311f69856ea",
+    "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+    "category": "World",
+    "published_at": "2026-12-19T18:33:48Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+        "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-19T18:33:48Z",
+        "primary": false,
+        "excerpt": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from RussiaUkraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials have said.The Security Service of Ukraine, known as the SBU, said in a statement on Saturday that the suspect had planted the car bomb on the orders of Russian intelligence services before fleeing to Belarus. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2d202ea3c721d8a5ac17",
+    "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+    "category": "U.S.",
+    "published_at": "2026-12-19T22:31:42Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-19T22:31:42Z",
+        "primary": false,
+        "excerpt": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "216715921bfd8952d523",
+    "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
+    "category": "U.S.",
+    "published_at": "2026-12-19T22:12:45Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
+        "url": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T22:12:45Z",
+        "primary": false,
+        "excerpt": "At least nine people died on Friday in San Vicente, on the coast in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood. Three people died in the nearby major port city of Manta, also in Manabi."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "37cf41eb14f3dabd0630",
+    "title": "Tense moments at Turning Point USA's 'America Fest'",
+    "category": "U.S.",
+    "published_at": "2026-12-19T22:27:15Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Tense moments at Turning Point USA's 'America Fest'",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-19T22:27:15Z",
+        "primary": false,
+        "excerpt": "Tense moments for Vice President JD Vance when he spoke at Turning Point USA's annual America Fest conference, where thousands of young conservatives are meeting to discuss the future of the Republican party."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "df72053f2eb0faed06c5",
+    "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+    "category": "U.S.",
+    "published_at": "2026-12-19T20:51:20Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+        "url": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T20:51:20Z",
+        "primary": false,
+        "excerpt": "The raucous greeting for Vance, which included competing chants from his supporters and frequent interruptions from dissidents, was a sign of the deep divisions on the right as he contemplates running for president with the Republican Party reeling from heavy losses in November's midterm elections."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6dd5ec2a1bea1d30a3ba",
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "category": "U.S.",
+    "published_at": "2026-12-19T20:35:41Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+        "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T20:35:41Z",
+        "primary": false,
+        "excerpt": "Netanyahu, who led Israel's most nationalistic government ever, addressed the protest by livestream from a nearby location after originally saying he would attend in person. He encouraged the crowd to rally again next Saturday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f685928ae7161305fb14",
+    "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+    "category": "U.S.",
+    "published_at": "2026-12-19T16:50:19Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-19T16:50:19Z",
+        "primary": false,
+        "excerpt": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in povertyFederal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case on Friday, alleging that he spent congregant and donor money on personal expenses, including a $15,000 monthly rent, Tesla vehicles, concert tickets, Las Vegas hotel rooms and expensive restaurants.Matthew Louis Wirgler, 55, is accused of pressuring congregants to donate and live in poverty while he lived large. Wirgler currently leads a church in Huntington Beach, California, va"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3758e0bc269727872346",
+    "title": "High fuel costs are eating into city budgets, which has a domino effect",
+    "category": "U.S.",
+    "published_at": "2026-12-19T11:00:00Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "High fuel costs are eating into city budgets, which has a domino effect",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-19T11:00:00Z",
+        "primary": false,
+        "excerpt": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e9e27f08940063e1838b",
+    "title": "The last Saturday before Christmas means it's time for millions of people to go shopping",
+    "category": "U.S.",
+    "published_at": "2026-12-19T20:08:13Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "The last Saturday before Christmas means it's time for millions of people to go shopping",
+        "url": "https://www.pbs.org/newshour/economy/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T20:08:13Z",
+        "primary": false,
+        "excerpt": "The retail industry calls it \"Super Saturday,\" and it's likely to be the nation's second-busiest day of the holiday shopping season after Black Friday, according to Sensormatic Solutions, which tracks foot traffic at stores."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4b0e06ff2e55610acccd",
+    "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
+    "category": "U.S.",
+    "published_at": "2026-12-19T15:32:04Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
+        "url": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-19T15:32:04Z",
+        "primary": false,
+        "excerpt": "To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutesThroughout the week of MLS Cup, the rain in Vancouver has refused to relent. It hasn’t been notable for any ferocity – locals would rightly bristle at accusations of this varying from the region’s seasonal custom. Instead, the clouds have focused their efforts for a marathon rather than a sprint.That’s just how it goes in Vancouver; either grab your umbrella to weather it, or the city will go about its merry way without you. In Friday’s 1-0 win in MLS Cup, their beloved Whitecaps operated wi"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a99c6c9ba564fe3753f9",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "category": "U.S.",
+    "published_at": "2026-12-19T10:00:00Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-19T10:00:00Z",
+        "primary": false,
+        "excerpt": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "10e8751784a9cd655ce3",
+    "title": "What parents should know about the federal school choice tax credit taking effect in 2027",
+    "category": "U.S.",
+    "published_at": "2026-12-19T19:47:14Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "What parents should know about the federal school choice tax credit taking effect in 2027",
+        "url": "https://www.pbs.org/newshour/education/what-parents-should-know-about-the-federal-school-choice-tax-credit-taking-effect-in-2027",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T19:47:14Z",
+        "primary": false,
+        "excerpt": "The administration has called the Education Freedom Tax Credit initiative \"America's first nationwide school choice program.\" But state governors are largely split along party lines on the controversial plan, which takes effect on Jan. 1."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1660cc5f061a158a4eec",
+    "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
+    "category": "U.S.",
+    "published_at": "2026-12-19T15:30:15Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-19T15:30:15Z",
+        "primary": false,
+        "excerpt": "Allesha De’One Young charged with murder after allegedly shooting dead two girls involved in fight with her childrenAn Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as she fled the scene, prosecutors said on Friday.Allesha De’One Young, 37, was indicted by a grand jury in Columbus, Ohio, on counts that include aggravated murder, murder and felonious assault in a shooting near a Columbus elementary school on 8 December. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cbabbeb807b8ad8adbfa",
+    "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+    "category": "U.S.",
+    "published_at": "2026-12-19T19:06:56Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+        "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T19:06:56Z",
+        "primary": false,
+        "excerpt": "Forecasters are warning travelers to monitor the potential impact in the coming days, as the massive storm system still carries some uncertainty around the timing and magnitude of rainfall or snowfall."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cc61cf2cd0c37d23f1b3",
+    "title": "‘It’s unacceptable’: Mike Brown tears into struggling Knicks after seventh loss in 10 games",
+    "category": "U.S.",
+    "published_at": "2026-12-19T15:16:35Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "‘It’s unacceptable’: Mike Brown tears into struggling Knicks after seventh loss in 10 games",
+        "url": "https://www.theguardian.com/sport/2026/dec/19/new-york-knicks-mike-brown-washington-wizards-nba-slump",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-19T15:16:35Z",
+        "primary": false,
+        "excerpt": "Defending NBA champions have lost seven of last 10Wizards beat New York 108-105 without Anthony DavisBrunson misses two crucial free throws in final secondsThe defending champions are in a funk, and their coach is trying to snap them out of it.Maybe this will be the wake-up call the New York Knicks needed – a loss to a Washington team that were without Anthony Davis. The Wizards beat New York 108-105 on Friday night, the second time they’d defeated the Knicks in less than two weeks. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9e0f5af0a10b78a47cdd",
+    "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
+    "category": "U.S.",
+    "published_at": "2026-12-19T16:52:21Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
+        "url": "https://www.pbs.org/newshour/nation/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution-9-times",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-19T16:52:21Z",
+        "primary": false,
+        "excerpt": "Sitting in his Oklahoma City apartment with his wife Friday, a day after a judge ruled he will remain free, Glossip could hardly believe that life was behind him."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "dd69037f68b514c9d85e",
+    "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
+    "category": "U.S.",
+    "published_at": "2026-12-19T13:00:36Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-19T13:00:36Z",
+        "primary": false,
+        "excerpt": "The Trump administration’s politicized approach to crises fuels chaos and misinformation during critical momentsWith a poorly handled hantavirus outbreak, rumors of Siberian plague and the hasty detonation of lead azide in Iowa, 2026 was a year of mistrust and panic online – one that was amplified by the Trump administration’s politicized approach to crises, which will likely continue to fuel misinformation.As public trust in the leaders of federal scientific agencies plummets during the Trump administration, independent organizations and career scientists will play an important role in battli"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "259289d4b0abe011da2c",
+    "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+    "category": "U.S.",
+    "published_at": "2026-12-19T12:00:38Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+        "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-19T12:00:38Z",
+        "primary": false,
+        "excerpt": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendasA few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a city street, and it wasn’t the first time. She is protesting against the “corporations that displace human delivery workers in order to enrich their own bottom line”.She’s not wrong. Some corporations are replacing people with technology. And, if you believe the predictions, the future looks kind of terrifying for the typical worker. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3e5e3cfee52f3aa440d7",
+    "title": "Huge sinkhole opens up under Fourth Avenue in Brooklyn, New York – video",
+    "category": "U.S.",
+    "published_at": "2026-12-19T11:26:47Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Huge sinkhole opens up under Fourth Avenue in Brooklyn, New York – video",
+        "url": "https://www.theguardian.com/world/video/2026/dec/19/sinkhole-fourth-avenue-brooklyn-new-york-video",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-19T11:26:47Z",
+        "primary": false,
+        "excerpt": "A broken water main caused a large sinkhole at an intersection in Brooklyn, New York, forcing the evacuation of four buildings and leaving about 30 people displaced. The hole opened after a water main broke at about 3am, damaging the road and affecting a nearby building Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4012398b8caa9c65fb80",
+    "title": "Journalists Drill Down the Top Health Topics of 2026, From Measles to Opioid Payouts",
+    "category": "Health",
+    "published_at": "2026-12-19T10:00:00Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Journalists Drill Down the Top Health Topics of 2026, From Measles to Opioid Payouts",
+        "url": "https://kffhealthnews.org/on-air/december-19-2026-measles-opioid-settlements-top-stories-2026/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-19T10:00:00Z",
+        "primary": false,
+        "excerpt": "KFF Health News journalists made the rounds on national or local media recently to discuss topical stories. Here’s a collection of their appearances."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a800de3349ecd6bd57ef",
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "category": "Technology",
+    "published_at": "2026-12-20T00:40:33Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "I asked an AI bot to make my phone calls. Here's what happened",
+        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-20T00:40:33Z",
+        "primary": false,
+        "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "165ba83e5fbeb438a5a1",
+    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "category": "Technology",
+    "published_at": "2026-12-19T23:05:29Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+        "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-19T23:05:29Z",
+        "primary": false,
+        "excerpt": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "69bf67bddba99c1e6976",
+    "title": "California bans quartz countertop fabrication",
+    "category": "Health",
+    "published_at": "2026-12-19T22:27:18Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "California bans quartz countertop fabrication",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
+        "publisher": "NPR",
+        "category": "Health",
+        "published_at": "2026-12-19T22:27:18Z",
+        "primary": false,
+        "excerpt": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8365fc3a1714aad91e9b",
+    "title": "Discovering birdsong's secret language during my painful year",
+    "category": "Science",
+    "published_at": "2026-12-20T00:17:49Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "Discovering birdsong's secret language during my painful year",
+        "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-20T00:17:49Z",
+        "primary": false,
+        "excerpt": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fa30de75b317ef710d57",
+    "title": "AI toys and why child development experts are concerned about them",
+    "category": "Health",
+    "published_at": "2026-12-19T22:27:14Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "AI toys and why child development experts are concerned about them",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
+        "publisher": "NPR",
+        "category": "Health",
+        "published_at": "2026-12-19T22:27:14Z",
+        "primary": false,
+        "excerpt": "There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "86881e31d79885fe153f",
+    "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+    "category": "Technology",
+    "published_at": "2026-12-19T17:00:41Z",
+    "first_seen_at": "2026-12-20T06:19:03.460561Z",
+    "updated_at": "2026-12-20T06:19:03.460561Z",
+    "sources": [
+      {
+        "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-19T17:00:41Z",
+        "primary": false,
+        "excerpt": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts sayA wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations.Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human interventio"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
   }
 ]
