@@ -25013,7 +25013,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "47f6e141c0d808375db0",
@@ -25040,7 +25041,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6ce64278ddd02f005d48",
@@ -25067,7 +25069,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4a891e054e48a71c3173",
@@ -25103,7 +25106,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2250bf3d6c91605deda7",
@@ -25130,7 +25134,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "74a3cd18252a54b4f9c6",
@@ -25148,6 +25153,34 @@
         "published_at": "2026-12-20T17:52:20Z",
         "primary": false,
         "excerpt": "Democrats had vocally opposed the nomination of Eric Ueland as comptroller general of the GAO, warning his selection was Trump's attempt to weaken the agency. Retiring Republican Sen. Thom Tillis of North Carolina also spoke out against Ueland and helped sink his nomination."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "49f3d1672da58f59ae5b",
+    "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+    "category": "World",
+    "published_at": "2026-12-20T20:29:16Z",
+    "first_seen_at": "2026-12-20T22:23:08.432675Z",
+    "updated_at": "2026-12-20T22:23:08.432675Z",
+    "sources": [
+      {
+        "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-20T20:29:16Z",
+        "primary": false,
+        "excerpt": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “a true Maga warrior”, according to the Donald Trump ally Steve Bannon. But a review of her social media history reveals that she, like Waltz, was very publicly against the US president before she was for him.Her most stinging criticism of Trump came in late 2012, when Wren, who had worked on the failed presidential campaign of Republican Jo"
       }
     ],
     "tier": "brief",
