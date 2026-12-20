@@ -24789,7 +24789,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fac5918e28a5a07c70c4",
@@ -24816,7 +24817,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b78d6f48663fe8cfc8bd",
@@ -24843,7 +24845,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4fc17781de695d4037ac",
@@ -24870,7 +24873,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7ab43e7a514ae0b050ae",
@@ -24897,7 +24901,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7685cc16c348bc0cb50a",
@@ -24924,7 +24929,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3ff05c7f7b387f0483b7",
@@ -24951,7 +24957,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "862c3aa64e9ab32e00a4",
@@ -24969,6 +24976,178 @@
         "published_at": "2026-12-20T12:00:09Z",
         "primary": false,
         "excerpt": "Existing treatments for personality disorders primarily draw from research on borderline personality disorderExperts disagree on whether the proposed “dimensional model” of personality disorder diagnosis goes far enough in addressing stigma and links to trauma.While many experts agree that treatment should focus less on broad category labels and more on specific symptoms for individual patients, there is debate over whether the dimensional model is a sufficient solution. Existing treatments for personality disorders primarily draw from research on borderline personality disorder, which some ex"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "2fe98a4e7e3380222291",
+    "title": "Trump says US report on election fraud and foreign interference submitted",
+    "category": "Elections",
+    "published_at": "2026-12-20T16:10:12Z",
+    "first_seen_at": "2026-12-20T18:21:36.864877Z",
+    "updated_at": "2026-12-20T18:21:36.864877Z",
+    "sources": [
+      {
+        "title": "Trump says US report on election fraud and foreign interference submitted",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+        "publisher": "Guardian",
+        "category": "Elections",
+        "published_at": "2026-12-20T16:10:12Z",
+        "primary": false,
+        "excerpt": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠detailsDonald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner.“It is ‌both comprehensive and highly accurate and, it is also, at ‌this moment, temporarily classified, ​but will be declassified at the appropriate ⁠time,” the president ​added in ​a ​Truth Social post, ​without ‌giving further ​details. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "47f6e141c0d808375db0",
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "category": "World",
+    "published_at": "2026-12-20T15:50:30Z",
+    "first_seen_at": "2026-12-20T18:21:36.864877Z",
+    "updated_at": "2026-12-20T18:21:36.864877Z",
+    "sources": [
+      {
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-20T15:50:30Z",
+        "primary": false,
+        "excerpt": "Services across the bridge have been suspended as officials inspect the structure for damage."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6ce64278ddd02f005d48",
+    "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+    "category": "World",
+    "published_at": "2026-12-20T15:28:15Z",
+    "first_seen_at": "2026-12-20T18:21:36.864877Z",
+    "updated_at": "2026-12-20T18:21:36.864877Z",
+    "sources": [
+      {
+        "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+        "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-20T15:28:15Z",
+        "primary": false,
+        "excerpt": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontlineUkraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv.The attack, reportedly involving about 200 drones and rockets, brought train traffic on the bridge to a halt, according to Sergey Aksyonov, the region’s Moscow-installed leader. Continue re"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4a891e054e48a71c3173",
+    "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "category": "U.S.",
+    "published_at": "2026-12-20T18:08:03Z",
+    "first_seen_at": "2026-12-20T18:21:36.864877Z",
+    "updated_at": "2026-12-20T18:21:36.864877Z",
+    "sources": [
+      {
+        "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+        "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T18:08:03Z",
+        "primary": false,
+        "excerpt": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstration in weeks in Beirut as a power struggle between the two sides intensifies."
+      },
+      {
+        "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+        "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-20T13:41:34Z",
+        "primary": false,
+        "excerpt": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2250bf3d6c91605deda7",
+    "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+    "category": "U.S.",
+    "published_at": "2026-12-20T17:02:00Z",
+    "first_seen_at": "2026-12-20T18:21:36.864877Z",
+    "updated_at": "2026-12-20T18:21:36.864877Z",
+    "sources": [
+      {
+        "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+        "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-20T17:02:00Z",
+        "primary": false,
+        "excerpt": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "74a3cd18252a54b4f9c6",
+    "title": "Senate refuses to confirm Trump's pick to lead Government Accountability Office",
+    "category": "U.S.",
+    "published_at": "2026-12-20T17:52:20Z",
+    "first_seen_at": "2026-12-20T18:21:36.864877Z",
+    "updated_at": "2026-12-20T18:21:36.864877Z",
+    "sources": [
+      {
+        "title": "Senate refuses to confirm Trump's pick to lead Government Accountability Office",
+        "url": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T17:52:20Z",
+        "primary": false,
+        "excerpt": "Democrats had vocally opposed the nomination of Eric Ueland as comptroller general of the GAO, warning his selection was Trump's attempt to weaken the agency. Retiring Republican Sen. Thom Tillis of North Carolina also spoke out against Ueland and helped sink his nomination."
       }
     ],
     "tier": "brief",
