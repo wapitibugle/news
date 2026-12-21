@@ -23821,7 +23821,7 @@
         "excerpt": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consentAn academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent.The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes o"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -23877,7 +23877,7 @@
         "excerpt": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -25192,5 +25192,950 @@
     "context": "",
     "scientific_assessment": "",
     "editorial_excluded": false
+  },
+  {
+    "id": "e444f7db01ff7feae489",
+    "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+    "category": "Elections",
+    "published_at": "2026-12-21T00:08:55Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-21T00:08:55Z",
+        "primary": false,
+        "excerpt": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a74765b3d6a21d254a2c",
+    "title": "China confirms first Mers virus cases since 2015, including one death",
+    "category": "World",
+    "published_at": "2026-12-21T05:58:56Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "China confirms first Mers virus cases since 2015, including one death",
+        "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-21T05:58:56Z",
+        "primary": false,
+        "excerpt": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO saysChina has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said.The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "12532d4222e65f873e5c",
+    "title": "Beavers return to Castle Howard estate",
+    "category": "Science",
+    "published_at": "2026-12-21T06:20:50Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Beavers return to Castle Howard estate",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-21T06:20:50Z",
+        "primary": false,
+        "excerpt": "The mother and three kits have been transported from Scotland."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1bd39aeb1b5513f20d45",
+    "title": "Can you solve it? A right box of crackers",
+    "category": "Science",
+    "published_at": "2026-12-21T07:10:27Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Can you solve it? A right box of crackers",
+        "url": "https://www.theguardian.com/science/2026/dec/21/can-you-solve-it-a-right-box-of-crackers",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-21T07:10:27Z",
+        "primary": false,
+        "excerpt": "Stocking fillers for the mindToday’s puzzles are an assortment of differently-flavoured festive treats.1. A Christmas Crackerfive 4sfive 8sfive 5ssix 1ssix 2ssix 6ssix 7s Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "02ce1b6342c383b2d65c",
+    "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+    "category": "World",
+    "published_at": "2026-12-21T06:02:24Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-21T06:02:24Z",
+        "primary": false,
+        "excerpt": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in drovesGet our breaking news email, free app or daily news podcastShould Australia crack down on so-called “headphone dodgers”? We asked, and readers answered.The UK recently announced a new campaign to address the scourge of public transport passengers who fail to use headphones when listening to music or watching obnoxious videos on their phones.The trains and trams are where I’ve encountered a few passengers treating the carriage like a personal DJ booth. To me, the most"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "14d44f306521419e2c31",
+    "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+    "category": "U.S.",
+    "published_at": "2026-12-20T21:03:37Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+        "url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T21:03:37Z",
+        "primary": false,
+        "excerpt": "The trio of bills had wide bipartisan support in the Senate and passed without objection early Sunday. The House, which plans a brief session Monday, is expected to approve similar legislation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "98141545750262974977",
+    "title": "Four Seasons frontman Frankie Valli dies aged 92",
+    "category": "U.S.",
+    "published_at": "2026-12-21T05:35:00Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Four Seasons frontman Frankie Valli dies aged 92",
+        "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-21T05:35:00Z",
+        "primary": false,
+        "excerpt": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4115e3f99eafbdff8d5c",
+    "title": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
+    "category": "U.S.",
+    "published_at": "2026-12-21T05:25:31Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
+        "url": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-21T05:25:31Z",
+        "primary": false,
+        "excerpt": "Newark native Frankie Valli has died at the age of 92. The frontman for the group The Four Seasons, he recorded dozens of hits in the 1960s and inspired the Broadway musical Jersey Boys."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4b03c78d1c662f3ebf9b",
+    "title": "China detains 60 people in diseased pork scandal",
+    "category": "World",
+    "published_at": "2026-12-21T05:06:46Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "China detains 60 people in diseased pork scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-21T05:06:46Z",
+        "primary": false,
+        "excerpt": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d6fec9d6843546e17e96",
+    "title": "Why is Christmas celebrated on Dec. 25?",
+    "category": "U.S.",
+    "published_at": "2026-12-20T22:40:10Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Why is Christmas celebrated on Dec. 25?",
+        "url": "https://www.pbs.org/newshour/world/why-is-christmas-celebrated-on-dec-25",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T22:40:10Z",
+        "primary": false,
+        "excerpt": "Many Christians celebrate Christmas on Dec. 25, although the Bible does not identify the date as Jesus' birthday, and some denominations observe the holiday in January."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9925405cc58312e5021a",
+    "title": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
+    "category": "U.S.",
+    "published_at": "2026-12-20T22:23:28Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-20T22:23:28Z",
+        "primary": false,
+        "excerpt": "NPR's Felix Contreras talks with Dan Diamond, a Washington Post reporter, and Shrai Popat, of The Guardian, about a surge in productivity in the GOP held Senate just before a Democratic majority takes both chambers of Congress."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1519f730f8d82f4963b3",
+    "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+    "category": "U.S.",
+    "published_at": "2026-12-20T21:59:28Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+        "url": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T21:59:28Z",
+        "primary": false,
+        "excerpt": "The world's biggest and most powerful rocket was almost halfway fueled when leaking ground equipment at the Texas base automatically halted the countdown."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "461c74457bf940b740eb",
+    "title": "Lance Henriksen: a life in pictures",
+    "category": "U.S.",
+    "published_at": "2026-12-21T05:49:06Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Lance Henriksen: a life in pictures",
+        "url": "https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-21T05:49:06Z",
+        "primary": false,
+        "excerpt": "The versatile American actor has died aged 86. Best known for his roles as Bishop in Aliens and Frank Black in Millennium, Henriksen had 250 roles across sci-fi, horror and drama films and TV. Here we look back at his prolific careerLance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86 Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8995cf349b8a298cb748",
+    "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+    "category": "U.S.",
+    "published_at": "2026-12-21T04:50:40Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+        "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-21T04:50:40Z",
+        "primary": false,
+        "excerpt": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "45f1577bac6e7bf3c30d",
+    "title": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
+    "category": "U.S.",
+    "published_at": "2026-12-20T21:33:51Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
+        "url": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T21:33:51Z",
+        "primary": false,
+        "excerpt": "The tensions over how much water Belo Monte releases reflect a challenge facing Brazil and other countries as they look for ways to meet rising power demand — partially driven by data centers — while limiting environmental damage."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "89f1032cd34f335aafb4",
+    "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+    "category": "U.S.",
+    "published_at": "2026-12-20T15:23:20Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-20T15:23:20Z",
+        "primary": false,
+        "excerpt": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2ed893f8fd79d91ad57d",
+    "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+    "category": "U.S.",
+    "published_at": "2026-12-21T02:48:47Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-21T02:48:47Z",
+        "primary": false,
+        "excerpt": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8a7e49ec68a4b1b35465",
+    "title": "Faster transfusions could save thousands of crash victims. Drones and refrigerated cars are helping",
+    "category": "U.S.",
+    "published_at": "2026-12-20T20:21:14Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Faster transfusions could save thousands of crash victims. Drones and refrigerated cars are helping",
+        "url": "https://www.pbs.org/newshour/health/faster-transfusions-could-save-thousands-of-crash-victims-drones-and-refrigerated-cars-are-helping",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T20:21:14Z",
+        "primary": false,
+        "excerpt": "An analysis last year by the National Highway Traffic Safety Administration determined that 43% of all people killed in motor vehicle crashes were alive when medics got to the scene."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b5389eb1c2321d5f6e95",
+    "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+    "category": "U.S.",
+    "published_at": "2026-12-20T17:23:26Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T17:23:26Z",
+        "primary": false,
+        "excerpt": "Charges include providing false information but none have been charged directly with causing death of Carey VinsonFlorida authorities have arrested four young men after the fatal shooting of a college student who was struck by gunfire while camping – a move they made when faced with public criticism over their initial move to not charge anyone in the killing.Carey Washington “Wash” Vinson, 19, was struck by a round fired across the Blackwater River in Santa Rosa county while camping with friends on the night of 22 November, authorities said. His father, a local county commissioner, had reporte"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7e02db33f5c928de2d44",
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "category": "U.S.",
+    "published_at": "2026-12-20T14:12:40Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+        "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-20T14:12:40Z",
+        "primary": false,
+        "excerpt": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "276942bd8b1b7fd860f7",
+    "title": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights",
+    "category": "U.S.",
+    "published_at": "2026-12-20T20:00:22Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights",
+        "url": "https://www.pbs.org/newshour/politics/senate-declines-to-vote-on-trump-nominee-who-stirred-controversy-over-pregnancy-rights",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T20:00:22Z",
+        "primary": false,
+        "excerpt": "The nomination of Matt Zandi to fill an open seat on the EEOC had also raised concerns about the erosion of bipartisanship at the agency, which has cracked down on diversity programs, rolled back protections for transgender workers and is planning to revise regulations on pregnancy-related rights."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ca1bb0eb06ce59a38f49",
+    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+    "category": "U.S.",
+    "published_at": "2026-12-20T17:12:28Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-20T17:12:28Z",
+        "primary": false,
+        "excerpt": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\"."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b5c039c84769d7b21fb9",
+    "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+    "category": "U.S.",
+    "published_at": "2026-12-20T15:33:41Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T15:33:41Z",
+        "primary": false,
+        "excerpt": "Stevens infuriated fellow Democrats by endorsing Republican Michigan Senate nominee over Abdul El-SayedHaley Stevens would consider working for Donald Trump’s administration despite insisting that she is a Democrat and the president’s being a Republican, the outgoing Michigan congresswoman said in a new interview.“If I can make a difference, if I’m called and asked – I’m going to weigh it out,” Stevens told the cable network NewsNation in a conversation aired on Saturday night, weeks after infuriating her fellow Democrats by endorsing Republican Michigan Senate nominee Mike Rogers over her par"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1814f23a8005e42db24b",
+    "title": "What to know about Trump Accounts — and their $1,000 gift",
+    "category": "U.S.",
+    "published_at": "2026-12-20T10:00:00Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "What to know about Trump Accounts — and their $1,000 gift",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-20T10:00:00Z",
+        "primary": false,
+        "excerpt": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2bbd72d95efc8a64ef2e",
+    "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+    "category": "U.S.",
+    "published_at": "2026-12-20T19:44:19Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+        "url": "https://www.pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T19:44:19Z",
+        "primary": false,
+        "excerpt": "NATO and Western officials accuse Russia of waging a campaign of sabotage and disruption across Europe to undermine support for Ukraine and destabilize governments. That campaign grew more disturbing after Russian missiles struck Polish territory last month."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ddba98ec3dc382aba739",
+    "title": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’",
+    "category": "U.S.",
+    "published_at": "2026-12-20T14:00:09Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/el-chapo-us-drug-war-eric-balliet",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T14:00:09Z",
+        "primary": false,
+        "excerpt": "Eric Balliet on his 25 years as a top federal agent – and his epiphany that the drug war was never meant to be won, merely managedIt should have been the pinnacle of his 25-year career in law enforcement, the moment when justice was delivered before a watching world.But when Eric Balliet watched Joaquín “El Chapo” Guzmán, a Mexican drug lord dubbed the most notorious criminal of modern times, stand trial in a courtroom in Brooklyn, New York, he had a sinking feeling. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2771b46878ee2474141a",
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "category": "U.S.",
+    "published_at": "2026-12-20T10:00:00Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "4 million Americans have no vote in Congress. Who represents them?",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-20T10:00:00Z",
+        "primary": false,
+        "excerpt": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f40ba3e5f2f7516219db",
+    "title": "A new rule bans sexual relations between U.S. senators and staff",
+    "category": "U.S.",
+    "published_at": "2026-12-20T17:35:39Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "A new rule bans sexual relations between U.S. senators and staff",
+        "url": "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T17:35:39Z",
+        "primary": false,
+        "excerpt": "Sen. Katie Britt, a Republican from Alabama, and Sen. Adam Schiff, a Democrat from California, proposed the change, which was swiftly approved as the Senate wrapped up its work for the year during an all-night session."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5220b4cb415f183b34f1",
+    "title": "Why does the US give Israel so much aid? Your questions answered | Politics Weekly America",
+    "category": "U.S.",
+    "published_at": "2026-12-20T14:00:08Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Why does the US give Israel so much aid? Your questions answered | Politics Weekly America",
+        "url": "https://www.theguardian.com/politics/video/2026/dec/18/why-does-the-us-give-israel-so-much-aid-politics-weekly-america",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T14:00:08Z",
+        "primary": false,
+        "excerpt": "Jonathan Freedland and Shrai Popat answer listener questions, including what language we should use to describe senior politicians, why the US sends so much money to Israel, and why Democrats haven't invoked the insurrection clause of the 14th amendmentAfter recording this episode, the New York Times reported that the Trump administration was moving to send nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "03e6a66f748ed0efa069",
+    "title": "Israel's prime minister condemns anti-government protest that turned violent",
+    "category": "U.S.",
+    "published_at": "2026-12-20T17:16:27Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Israel's prime minister condemns anti-government protest that turned violent",
+        "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T17:16:27Z",
+        "primary": false,
+        "excerpt": "Netanyahu has called the new government illegitimate and encouraged his religious and nationalist base to rally against it, including on Saturday as he addressed the protest by livestream from a nearby location."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c531a92e2f3325a6f787",
+    "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+    "category": "U.S.",
+    "published_at": "2026-12-20T14:00:07Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T14:00:07Z",
+        "primary": false,
+        "excerpt": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breachesIn 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports. These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense.In cybersecurity, maintainers play an important role reviewing an application’s code and fixing bugs reported by researchers. Companies offer “bug bounty” programs to independent security researchers, who are rewarded for finding vulnerabilities i"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4b980d43b4f397bdc992",
+    "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+    "category": "U.S.",
+    "published_at": "2026-12-20T17:02:06Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+        "url": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T17:02:06Z",
+        "primary": false,
+        "excerpt": "In a lawsuit filed Friday, the governments argue the president lacked the authority to order the change, violated federal law and ignored a legal requirement to seek input from the public, tribal governments and Canada."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "866d8e97ffcbb68f73b8",
+    "title": "US vice-president JD Vance challenges heckler during Turning Point speech – video",
+    "category": "U.S.",
+    "published_at": "2026-12-20T10:27:04Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "US vice-president JD Vance challenges heckler during Turning Point speech – video",
+        "url": "https://www.theguardian.com/us-news/video/2026/dec/20/us-vice-president-jd-vance-challenges-heckler-during-turning-point-speech-video",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-20T10:27:04Z",
+        "primary": false,
+        "excerpt": "JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday. It fuelled further speculation about the viability of a Vance presidential bid as he focused on promoting his vision for the Republican party. At one point during the vice-president’s 42-minute speech, he taunted one of the hecklers to come on stage: 'Come on, my friend,' he said. A CNN correspondent reported that hecklers were ejected from the crowd by security throughout Vance's speechVance fights through jeers and boos to give populist speech at Turning Point conven"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9dfa70216a4277fc64ee",
+    "title": "U.S. spy powers set for temporary extension as Congress gives final approval",
+    "category": "U.S.",
+    "published_at": "2026-12-20T16:41:46Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "U.S. spy powers set for temporary extension as Congress gives final approval",
+        "url": "https://www.pbs.org/newshour/politics/u-s-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T16:41:46Z",
+        "primary": false,
+        "excerpt": "Supporters say the surveillance tool is needed for national security, but critics have long sought more civil liberties protections to ensure Americans' privacy."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c814ea792f8265488e00",
+    "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+    "category": "U.S.",
+    "published_at": "2026-12-20T16:24:49Z",
+    "first_seen_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "sources": [
+      {
+        "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+        "url": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-20T16:24:49Z",
+        "primary": false,
+        "excerpt": "The group of largely noncontroversial nominees included a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission and five U.S. attorneys."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
   }
 ]
