@@ -25218,7 +25218,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a74765b3d6a21d254a2c",
@@ -25245,7 +25246,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "12532d4222e65f873e5c",
@@ -25272,7 +25274,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1bd39aeb1b5513f20d45",
@@ -25280,7 +25283,7 @@
     "category": "Science",
     "published_at": "2026-12-21T07:10:27Z",
     "first_seen_at": "2026-12-21T08:53:25.924102Z",
-    "updated_at": "2026-12-21T08:53:25.924102Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
     "sources": [
       {
         "title": "Can you solve it? A right box of crackers",
@@ -25290,6 +25293,15 @@
         "published_at": "2026-12-21T07:10:27Z",
         "primary": false,
         "excerpt": "Stocking fillers for the mindToday’s puzzles are an assortment of differently-flavoured festive treats.1. A Christmas Crackerfive 4sfive 8sfive 5ssix 1ssix 2ssix 6ssix 7s Continue reading..."
+      },
+      {
+        "title": "Did you solve it? A right box of crackers",
+        "url": "https://www.theguardian.com/science/2026/dec/21/did-you-solve-it-a-right-box-of-crackers",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-21T16:52:34Z",
+        "primary": false,
+        "excerpt": "The answers to today’s puzzlesEarlier today I set you some puzzles. Here they are again with solutions.1. A Christmas Crackerfive 4sfive 8sfive 5ssix 1ssix 2ssix 6ssix 7s(4×4)+44/48+8+88/85×5+(5+5)/5(1+1+1)(1+1+1)2+2+22+2/26×(6−(6/(6+6)))−67 + 7 + 7 + 7 − 7/7 Continue reading..."
       }
     ],
     "tier": "second",
@@ -25299,7 +25311,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "02ce1b6342c383b2d65c",
@@ -25326,7 +25339,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "14d44f306521419e2c31",
@@ -25353,7 +25367,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "98141545750262974977",
@@ -25380,7 +25395,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4115e3f99eafbdff8d5c",
@@ -25407,7 +25423,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4b03c78d1c662f3ebf9b",
@@ -25434,7 +25451,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d6fec9d6843546e17e96",
@@ -25461,7 +25479,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9925405cc58312e5021a",
@@ -25488,7 +25507,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1519f730f8d82f4963b3",
@@ -25515,7 +25535,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "461c74457bf940b740eb",
@@ -25542,7 +25563,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8995cf349b8a298cb748",
@@ -25569,7 +25591,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "45f1577bac6e7bf3c30d",
@@ -25596,7 +25619,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "89f1032cd34f335aafb4",
@@ -25623,7 +25647,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2ed893f8fd79d91ad57d",
@@ -25650,7 +25675,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8a7e49ec68a4b1b35465",
@@ -25677,7 +25703,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b5389eb1c2321d5f6e95",
@@ -25704,7 +25731,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7e02db33f5c928de2d44",
@@ -25731,7 +25759,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "276942bd8b1b7fd860f7",
@@ -25758,7 +25787,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ca1bb0eb06ce59a38f49",
@@ -25785,7 +25815,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b5c039c84769d7b21fb9",
@@ -25812,7 +25843,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1814f23a8005e42db24b",
@@ -25839,7 +25871,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2bbd72d95efc8a64ef2e",
@@ -25866,7 +25899,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ddba98ec3dc382aba739",
@@ -25893,7 +25927,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2771b46878ee2474141a",
@@ -25920,7 +25955,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f40ba3e5f2f7516219db",
@@ -25947,7 +25983,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5220b4cb415f183b34f1",
@@ -25974,7 +26011,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "03e6a66f748ed0efa069",
@@ -26001,7 +26039,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c531a92e2f3325a6f787",
@@ -26028,7 +26067,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4b980d43b4f397bdc992",
@@ -26055,7 +26095,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "866d8e97ffcbb68f73b8",
@@ -26082,7 +26123,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9dfa70216a4277fc64ee",
@@ -26109,7 +26151,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c814ea792f8265488e00",
@@ -26130,6 +26173,412 @@
       }
     ],
     "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "84b6d562d9421ff1e431",
+    "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+    "category": "Elections",
+    "published_at": "2026-12-21T10:00:00Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+        "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-21T10:00:00Z",
+        "primary": false,
+        "excerpt": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4dcec55b2edaffe11a42",
+    "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
+    "category": "Elections",
+    "published_at": "2026-12-21T13:57:40Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
+        "publisher": "Guardian",
+        "category": "Elections",
+        "published_at": "2026-12-21T13:57:40Z",
+        "primary": false,
+        "excerpt": "Hochul backs the progressive Democratic congresswoman’s 2028 bid for the upper chamber of CongressNew York’s governor, Kathy Hochul, has endorsed Alexandria Ocasio-Cortez in her run for the US Senate, throwing her weight behind the progressive Democratic congresswoman’s 2028 bid for the upper chamber.Ocasio-Cortez – one of her party’s most prominent and well-funded figures – announced last month that she would seek to replace the retiring New York senator Chuck Schumer. Speculation around her plans – and whether she would take a bigger gamble, and run for the presidency – had been mounting for"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5c6f0a11877c0542e741",
+    "title": "Israel increases security minister’s protection after violent rightwing protests",
+    "category": "World",
+    "published_at": "2026-12-21T16:50:44Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "Israel increases security minister’s protection after violent rightwing protests",
+        "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-21T16:50:44Z",
+        "primary": false,
+        "excerpt": "Yair Golan says ‘elected officials are under attack’ and warns Benjamin Netanyahu is ‘working to undermine’ governmentIsrael has increased protection for the security minister, Yair Golan, after a week of violent rightwing protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in a bid to return to power.Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arabs” and destroyed their cars, attacked journalists and police, injuring dozens, and threatened the new government of"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "92585534fdf4fbe0f6bb",
+    "title": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
+    "category": "U.S.",
+    "published_at": "2026-12-21T18:48:58Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-21T18:48:58Z",
+        "primary": false,
+        "excerpt": "Severe weather downs power lines and hampers Christmas travel, leaving crowds stranded at Seattle-Tacoma airportHeavy rain and snow in the Pacific north-west brought travel to a standstill at Seattle’s airport, left passengers on one flight stuck on the tarmac and caused more than 500,000 power outages by early Monday, with more severe weather forecast for the midwest and the east during the busy Christmas travel week.As of Monday morning, about 350,000 people were still without power in Washington state, according to PowerOutage.com. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c233741792e56fa301b5",
+    "title": "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro",
+    "category": "U.S.",
+    "published_at": "2026-12-21T18:32:22Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro",
+        "url": "https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-21T18:32:22Z",
+        "primary": false,
+        "excerpt": "Greenlandic and Danish leaders worried that the U.S. would take military action to control the Arctic island, a semiautonomous territory of Denmark. A U.S. official called Nielsen's comments absurd."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "20ec0efa236b3c905c69",
+    "title": "The moon, the sun and a Santa fun run: photos of the day – Monday",
+    "category": "U.S.",
+    "published_at": "2026-12-21T18:45:36Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "The moon, the sun and a Santa fun run: photos of the day – Monday",
+        "url": "https://www.theguardian.com/news/gallery/2026/dec/21/the-moon-the-sun-and-a-santa-fun-run-photos-of-the-day-monday",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-21T18:45:36Z",
+        "primary": false,
+        "excerpt": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7f7023426b8fbf292398",
+    "title": "Heavy snow snarls Christmas travel, knocks out power in Pacific Northwest",
+    "category": "U.S.",
+    "published_at": "2026-12-21T18:18:53Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "Heavy snow snarls Christmas travel, knocks out power in Pacific Northwest",
+        "url": "https://www.pbs.org/newshour/nation/heavy-snow-snarls-christmas-travel-knocks-out-power-in-pacific-northwest",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-21T18:18:53Z",
+        "primary": false,
+        "excerpt": "Heavy rain and snow in the Pacific Northwest brought travel to a standstill at Seattle's airport and caused more than 500,000 power outages."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8f42f558dbe77642606d",
+    "title": "Former Prince Andrew appears by video at trial of a man accused of threatening him",
+    "category": "U.S.",
+    "published_at": "2026-12-21T17:48:03Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "Former Prince Andrew appears by video at trial of a man accused of threatening him",
+        "url": "https://www.pbs.org/newshour/world/former-prince-andrew-appears-by-video-at-trial-of-a-man-accused-of-threatening-him",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-21T17:48:03Z",
+        "primary": false,
+        "excerpt": "The former Prince Andrew appeared by video in a court on Monday to give evidence in the trial of a man accused of threatening him near his home on King Charles III's Sandringham Estate."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "931eace1c50dbfb1ac0d",
+    "title": "‘Looksmaxxing’ influencer Clavicular pleads not guilty to rape charges for second time",
+    "category": "U.S.",
+    "published_at": "2026-12-21T17:43:46Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "‘Looksmaxxing’ influencer Clavicular pleads not guilty to rape charges for second time",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/clavicular-pleads-not-guilty-charges",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-21T17:43:46Z",
+        "primary": false,
+        "excerpt": "Braden Peters, who was charged with rape and giving alcohol to a minor, previously pleaded not guilty in OctoberThe “looksmaxxing” livestreamer known as Clavicular pleaded not guilty on Monday to charges that he gave a 17-year-old girl alcohol and then raped her at his family’s Cape Cod home.The influencer, whose real name is Braden Eric Peters, dressed in a blue suit, faces two counts of rape and one count of giving alcohol to a person under 21. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3ff0311fd2aa3c0522f6",
+    "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+    "category": "U.S.",
+    "published_at": "2026-12-21T17:24:27Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+        "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-21T17:24:27Z",
+        "primary": false,
+        "excerpt": "Violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record and could keep it raging at least until vaccines and treatments are ready, the head of the World Health Organization has told The Associated Press as he pressed for a series of truces."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7202a254ec3c8e2bcb00",
+    "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+    "category": "U.S.",
+    "published_at": "2026-12-21T17:20:40Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+        "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-21T17:20:40Z",
+        "primary": false,
+        "excerpt": "The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sidesBefore wading through the hand-wringing about the ambition of US Soccer’s appointment of Roberto Martínez, let’s start with the boxes he checks.He has coached national teams at previous World Cups and, on two occasions, advanced past the group stage – already more international mettle than Mauricio Pochettino brought to the role. He has also claimed continental supremacy via the Uefa Nations League, something his predecessor failed to do in the"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "afd1a542e2a8cc416b70",
+    "title": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
+    "category": "U.S.",
+    "published_at": "2026-12-21T16:53:09Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
+        "url": "https://www.pbs.org/newshour/nation/its-displayed-precision-for-centuries-winter-solstice-aligns-with-historic-angel-mounds-in-indiana",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-21T16:53:09Z",
+        "primary": false,
+        "excerpt": "Rising some four stories above the Ohio River in Indiana, this pyramid-like monument still leaves archaeologists wondering just how long it took the region's early inhabitants to build this ancient earthen structure."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e2c39bb591f65287881f",
+    "title": "Woman, 62, arrested over newborn found dead in Virginia dumpster in 1987",
+    "category": "U.S.",
+    "published_at": "2026-12-21T16:16:07Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "Woman, 62, arrested over newborn found dead in Virginia dumpster in 1987",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/woman-arrested-dead-newborn-cold-case",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-21T16:16:07Z",
+        "primary": false,
+        "excerpt": "Charlotte Mary Mitchell travelled from Texas to turn herself in after DNA testing linked her to baby girlA 62-year-old Texas woman has been arrested in Virginia nearly four decades after a newborn girl was found in a dumpster of a 7-Eleven.Charlotte Mary Mitchell, 62, turned herself in to authorities in Hanover county, Virginia, last week and is now facing a first-degree murder charge in the infant’s death. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e14f73d3e284bf7fb3f5",
+    "title": "John McEntee used to carry Trump's bags. Can he ride a social media wave into a campaign of his own?",
+    "category": "U.S.",
+    "published_at": "2026-12-21T15:59:03Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "John McEntee used to carry Trump's bags. Can he ride a social media wave into a campaign of his own?",
+        "url": "https://www.pbs.org/newshour/politics/john-mcentee-used-to-carry-trumps-bags-can-he-ride-a-social-media-wave-into-a-campaign-of-his-own",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-21T15:59:03Z",
+        "primary": false,
+        "excerpt": "Fifteen years ago, John McEntee was a college football player going viral online by throwing trick shots. Now he's trying to find out how far social media buzz can take him in Republican politics at a moment when the party is struggling to figure out its future."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a35491e2c053713626b8",
+    "title": "Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries",
+    "category": "Health",
+    "published_at": "2026-12-21T17:25:46Z",
+    "first_seen_at": "2026-12-21T18:56:38.915347Z",
+    "updated_at": "2026-12-21T18:56:38.915347Z",
+    "sources": [
+      {
+        "title": "Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries",
+        "url": "https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-21T17:25:46Z",
+        "primary": false,
+        "excerpt": "Three South Carolina health insurance leaders are suing to stop a state agency from releasing records containing their names and salaries. The public records dispute comes as insurance companies across the country face scrutiny over high premiums and frequent denials."
+      }
+    ],
+    "tier": "second",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
