@@ -26592,7 +26592,7 @@
         "excerpt": "Three South Carolina health insurance leaders are suing to stop a state agency from releasing records containing their names and salaries. The public records dispute comes as insurance companies across the country face scrutiny over high premiums and frequent denials."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -27616,7 +27616,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e327dcc84138612be25d",
@@ -27643,7 +27644,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "53a29081fee7c3a76470",
@@ -27670,7 +27672,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "58db67c5f5facf75dd9b",
@@ -27697,7 +27700,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0a1681d17dc022abb369",
@@ -27724,7 +27728,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e646ff1699b5e4bb7877",
@@ -27742,6 +27747,223 @@
         "published_at": "2026-12-22T16:38:06Z",
         "primary": false,
         "excerpt": "The memo lands as tech leaders warn AI can evolve away from human control."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "e1a3e39b2d9661d4f0ea",
+    "title": "Ohio legislative seat flips after recounts of overlooked ballots",
+    "category": "Elections",
+    "published_at": "2026-12-22T19:40:27Z",
+    "first_seen_at": "2026-12-22T21:57:43.239406Z",
+    "updated_at": "2026-12-22T21:57:43.239406Z",
+    "sources": [
+      {
+        "title": "Ohio legislative seat flips after recounts of overlooked ballots",
+        "url": "https://www.pbs.org/newshour/politics/ohio-legislative-seat-flips-after-recounts-of-overlooked-ballots",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-22T19:40:27Z",
+        "primary": false,
+        "excerpt": "Democrats have flipped an Ohio state House seat following recounts after it was discovered that more than 2,500 votes had not been included in the original election tally."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "23ad6b95889d2de19022",
+    "title": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
+    "category": "Elections",
+    "published_at": "2026-12-22T18:36:26Z",
+    "first_seen_at": "2026-12-22T21:57:43.239406Z",
+    "updated_at": "2026-12-22T21:57:43.239406Z",
+    "sources": [
+      {
+        "title": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
+        "url": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-22T18:36:26Z",
+        "primary": false,
+        "excerpt": "A federal appeals court is dismissing an effort by the Trump administration to block Democrat Mary Peltola's win in Alaska's U.S. Senate race."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cc091239ed23323e38cb",
+    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+    "category": "World",
+    "published_at": "2026-12-22T21:08:21Z",
+    "first_seen_at": "2026-12-22T21:57:43.239406Z",
+    "updated_at": "2026-12-22T21:57:43.239406Z",
+    "sources": [
+      {
+        "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-22T21:08:21Z",
+        "primary": false,
+        "excerpt": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "152eeedb7612342f292e",
+    "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+    "category": "World",
+    "published_at": "2026-12-22T20:09:51Z",
+    "first_seen_at": "2026-12-22T21:57:43.239406Z",
+    "updated_at": "2026-12-22T21:57:43.239406Z",
+    "sources": [
+      {
+        "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-22T20:09:51Z",
+        "primary": false,
+        "excerpt": "Humanitarian body seeks meeting over government’s planned sale of site to post-presidential library foundationDonald Trump has confirmed his administration had agreed to sell the American Red Cross headquarters in Washington DC to the foundation he set up to build a post-presidential library.The US president claimed the “main purpose” of the $25m deal – at a fraction of the site’s address value – would be to expand the White House, where he has already demolished the east wing and started constructing a vast ballroom. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "035807caccccfe97600b",
+    "title": "After an eligibility challenge, Georgia judge overturns victory of Democratic state House candidate",
+    "category": "U.S.",
+    "published_at": "2026-12-22T21:35:50Z",
+    "first_seen_at": "2026-12-22T21:57:43.239406Z",
+    "updated_at": "2026-12-22T21:57:43.239406Z",
+    "sources": [
+      {
+        "title": "After an eligibility challenge, Georgia judge overturns victory of Democratic state House candidate",
+        "url": "https://www.pbs.org/newshour/politics/after-an-eligibility-challenge-georgia-judge-overturns-victory-of-democratic-state-house-candidate",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-22T21:35:50Z",
+        "primary": false,
+        "excerpt": "Judge Robert S. Reeves ruled that Democrat David Dillie was ineligible to hold office under Georgia's residency requirements because Dillie had voted in Nevada's primary election in June."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a41b65dfe7f2fbaefc5e",
+    "title": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war",
+    "category": "U.S.",
+    "published_at": "2026-12-22T20:24:39Z",
+    "first_seen_at": "2026-12-22T21:57:43.239406Z",
+    "updated_at": "2026-12-22T21:57:43.239406Z",
+    "sources": [
+      {
+        "title": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war",
+        "url": "https://www.pbs.org/newshour/politics/democrats-plan-to-call-hegseth-other-pentagon-officials-to-testify-about-the-iran-war",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-22T20:24:39Z",
+        "primary": false,
+        "excerpt": "A leading Democratic senator said Tuesday that he is planning a series of oversight hearings focused on the Iran war in January, intending to summon Defense Secretary Pete Hegseth and other U.S. military officials to testify."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "167716655118de5f84f3",
+    "title": "Family of Nolan Wells calls for congressional investigation into death",
+    "category": "U.S.",
+    "published_at": "2026-12-22T20:01:46Z",
+    "first_seen_at": "2026-12-22T21:57:43.239406Z",
+    "updated_at": "2026-12-22T21:57:43.239406Z",
+    "sources": [
+      {
+        "title": "Family of Nolan Wells calls for congressional investigation into death",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-22T20:01:46Z",
+        "primary": false,
+        "excerpt": "Parents, alongside daughter of Martin Luther King Jr and NAACP, reiterate demand for federal involvementOn Tuesday, almost six months after the death of Nolan Wells, his family and others held a press conference to call on Congress to investigate the 18-year-old’s death. At the King Center in Atlanta, the family, along with Bernice King, the daughter of Martin Luther King Jr; members of the NAACP; and Shamaya Creagh Winters, an independent forensic pathologist, reiterated demands for a federal investigation. In September, a Mississippi grand jury declined to bring charges against anyone in Wel"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3c3e1f9c05119bf7b91b",
+    "title": "What we know about Ukraine's new ballistic missile",
+    "category": "World",
+    "published_at": "2026-12-22T20:04:03Z",
+    "first_seen_at": "2026-12-22T21:57:43.239406Z",
+    "updated_at": "2026-12-22T21:57:43.239406Z",
+    "sources": [
+      {
+        "title": "What we know about Ukraine's new ballistic missile",
+        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-22T20:04:03Z",
+        "primary": false,
+        "excerpt": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
       }
     ],
     "tier": "brief",
