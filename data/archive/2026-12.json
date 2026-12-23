@@ -28036,7 +28036,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bdba94081f3f52cc6704",
@@ -28063,7 +28064,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c511a092aed534bdb0b9",
@@ -28090,7 +28092,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1d61ea577d8976222fb7",
@@ -28117,7 +28120,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4c64299775a6d4f22f07",
@@ -28144,7 +28148,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d19b9b12e0acdfbd8a99",
@@ -28171,7 +28176,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fa92e49588a784e76945",
@@ -28198,7 +28204,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0671b4e3aa022d2bf94b",
@@ -28225,7 +28232,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ba70820ef1531d1efcde",
@@ -28252,7 +28260,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f14836ef89282b5e0fac",
@@ -28272,14 +28281,15 @@
         "excerpt": "Most of the money pays for a program that helps elderly and disabled people."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b938b1b8dcb25ae4dd30",
@@ -28306,7 +28316,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "89d01277b0d50edbd4f2",
@@ -28333,7 +28344,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b3a9baa9c87d05484f52",
@@ -28360,7 +28372,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "19483298b08d9bbcfb97",
@@ -28387,7 +28400,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c028a66f99a5811221f5",
@@ -28423,7 +28437,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "69b56e7dec2f9170e194",
@@ -28450,7 +28465,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "28153fedd68feab589c5",
@@ -28477,7 +28493,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "06014a6840954f1d7f4f",
@@ -28504,7 +28521,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1f93f831a08f1ad9e748",
@@ -28531,7 +28549,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "38be23a82839a1ab7339",
@@ -28558,7 +28577,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8520548704347f98f928",
@@ -28585,7 +28605,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "dfde38afbd56def3bb38",
@@ -28612,7 +28633,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "546ef9af62aeb1116726",
@@ -28639,7 +28661,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "081d6dcc11847cffc25e",
@@ -28666,7 +28689,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7ec7f063f64b20800807",
@@ -28693,7 +28717,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3901a79d3bee792b72f4",
@@ -28720,7 +28745,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0bbc50cb22279b2caa08",
@@ -28747,7 +28773,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "eb2301312137b16fae68",
@@ -28774,7 +28801,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6b13a8a472af2f37707c",
@@ -28801,7 +28829,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8d5de948e213f9048d5a",
@@ -28828,7 +28857,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "23c11af15bf8e448f08b",
@@ -28855,7 +28885,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "39f879d53a526b2a367f",
@@ -28882,7 +28913,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "815e911e67bcb4261668",
@@ -28909,7 +28941,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7a2ff42d911c67595aa3",
@@ -28936,7 +28969,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "eda3bf2a39844c24a2d0",
@@ -28954,6 +28988,196 @@
         "published_at": "2026-12-22T22:49:47Z",
         "primary": false,
         "excerpt": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "67200eeb2511344899ee",
+    "title": "Former Republican Kansas mayor pardoned for voting as a non-citizen",
+    "category": "Elections",
+    "published_at": "2026-12-23T15:13:26Z",
+    "first_seen_at": "2026-12-23T17:16:35.303165Z",
+    "updated_at": "2026-12-23T17:16:35.303165Z",
+    "sources": [
+      {
+        "title": "Former Republican Kansas mayor pardoned for voting as a non-citizen",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/republican-kansas-mayor-joe-ceballos-pardoned-non-citizen-voting",
+        "publisher": "Guardian",
+        "category": "Elections",
+        "published_at": "2026-12-23T15:13:26Z",
+        "primary": false,
+        "excerpt": "A legal permanent resident who was born in Mexico, Joe Ceballos said he didn’t realize he wasn’t supposed to voteA two-time Republican mayor of a small city in south-western Kansas has been pardoned for voting as a non-citizen after saying he cast election ballots without knowing it was illegal.Joe Ceballos, formerly mayor of Coldwater, Kansas, was pardoned on Tuesday by Laura Kelly, the outgoing Democratic governor, who said that he “is deserving of executive discretion to grant a full and unconditional pardon”. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4f3cade84c46a3b11c3d",
+    "title": "Taking Stock of the Trump Administration’s Impact on America’s Health",
+    "category": "Health",
+    "published_at": "2026-12-23T15:53:30Z",
+    "first_seen_at": "2026-12-23T17:16:35.303165Z",
+    "updated_at": "2026-12-23T17:16:35.303165Z",
+    "sources": [
+      {
+        "title": "Taking Stock of the Trump Administration’s Impact on America’s Health",
+        "url": "https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-23T15:53:30Z",
+        "primary": false,
+        "excerpt": "Rising rates of HIV, delayed cancer treatment, and a further resurgence of vaccine-preventable diseases could be on the horizon, a KFF Health News analysis shows."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a077209aa29e442760ff",
+    "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+    "category": "World",
+    "published_at": "2026-12-23T16:23:09Z",
+    "first_seen_at": "2026-12-23T17:16:35.303165Z",
+    "updated_at": "2026-12-23T17:16:35.303165Z",
+    "sources": [
+      {
+        "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+        "url": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-23T16:23:09Z",
+        "primary": false,
+        "excerpt": "James ‘Fergie’ Chambers, a donor to Palestinian causes who is fighting extradition, petitions high courtLawyers for James “Fergie” Chambers have petitioned the Irish high court to rule that last month’s raid of the US citizen’s Dublin house at the request of the Trump administration was illegal, having violated the Irish constitution and the European convention on human rights.The petition also asks that any items seized be returned to the leftwing US donor and activist. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8eaa8d12d159ed097950",
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "category": "World",
+    "published_at": "2026-12-23T16:54:36Z",
+    "first_seen_at": "2026-12-23T17:16:35.303165Z",
+    "updated_at": "2026-12-23T17:16:35.303165Z",
+    "sources": [
+      {
+        "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+        "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-23T16:54:36Z",
+        "primary": false,
+        "excerpt": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a8b2c423d0cfcf3fa18b",
+    "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+    "category": "World",
+    "published_at": "2026-12-23T16:12:28Z",
+    "first_seen_at": "2026-12-23T17:16:35.303165Z",
+    "updated_at": "2026-12-23T17:16:35.303165Z",
+    "sources": [
+      {
+        "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+        "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-23T16:12:28Z",
+        "primary": false,
+        "excerpt": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harderJosé Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping import restrictions that he says are making a desperate life there even harder.Andrés spoke to the Guardian after a visit last week, his third to Gaza since Israel’s war began. It also came as a new Israeli government under Gadi Eisenkot takes office, one that aid officials said had yet to ease the restrictions. Continue re"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "61f564cd0a186d6c41d5",
+    "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+    "category": "World",
+    "published_at": "2026-12-23T14:22:17Z",
+    "first_seen_at": "2026-12-23T17:16:35.303165Z",
+    "updated_at": "2026-12-23T17:16:35.303165Z",
+    "sources": [
+      {
+        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-23T14:22:17Z",
+        "primary": false,
+        "excerpt": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to endThe price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027.The price of Brent crude slipped by 3.6% during Wednesday morning trading to $90.51 a barrel, ending a five-day run of rising prices that had lifted it from $83.10 a week ago. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8d6ab073478e205a0ea8",
+    "title": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
+    "category": "U.S.",
+    "published_at": "2026-12-23T16:58:24Z",
+    "first_seen_at": "2026-12-23T17:16:35.303165Z",
+    "updated_at": "2026-12-23T17:16:35.303165Z",
+    "sources": [
+      {
+        "title": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
+        "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-23T16:58:24Z",
+        "primary": false,
+        "excerpt": "Ukrainian President Volodymyr Zelenskyy said on X that Russia fired a total of 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones in a sustained attack that began late Tuesday night."
       }
     ],
     "tier": "brief",
