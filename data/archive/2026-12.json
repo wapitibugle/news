@@ -26760,7 +26760,7 @@
         "excerpt": "The community-owned Knoydart Estate hopes to expand areas of its native woodland."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -26788,7 +26788,7 @@
         "excerpt": "Donations from thousands of people will help emergency responses to climate-related disasters around the worldDonate to the 2026 Guardian charity appeal hereMore than £400,000 has been raised so far by generous readers for this year’s Guardian charity appeal, which is in support of some of the world’s poorest communities devastated by climate breakdown, including severe floods, drought and fires.The Guardian has partnered with three charities for the 2026 appeal, which runs into the new year: Care International UK, the Global Greengrants Fund UK and the Gumbi Education Fund. Continue reading.."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -26844,7 +26844,7 @@
         "excerpt": "Melbourne records a high of 38.6C, 14C above the December average, while Hobart recorded a maximum of 39.7CGet our breaking news email, free app or daily news podcastEmergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania on Tuesday as almost 11,000 homes and businesses had their power cut as a precaution as firefighters battled extreme bushfire conditions.Millions of people across the three states faced a day of soaring temperatures as the third major heatwave of the summer swept across swathes of southern Australia. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -27999,6 +27999,961 @@
         "published_at": "2026-12-23T00:55:17Z",
         "primary": false,
         "excerpt": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leaveThe Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.” Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "c785dbb8ea86b3112fab",
+    "title": "Nolan Wells' family want a congressional investigation into his death",
+    "category": "U.S.",
+    "published_at": "2026-12-23T09:41:13Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Nolan Wells' family want a congressional investigation into his death",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6088782/nolan-wells-family-want-a-congressional-investigation-into-his-death",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-23T09:41:13Z",
+        "primary": false,
+        "excerpt": "Attorneys for the family of Nolan Wells, the Mississippi teenager who died after being left on an island, are asking for a congressional investigation of his death."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bdba94081f3f52cc6704",
+    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "category": "World",
+    "published_at": "2026-12-23T09:23:59Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-23T09:23:59Z",
+        "primary": false,
+        "excerpt": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c511a092aed534bdb0b9",
+    "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+    "category": "World",
+    "published_at": "2026-12-23T07:49:01Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+        "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-23T07:49:01Z",
+        "primary": false,
+        "excerpt": "Ballistic missile attacks launched hours before Moscow and Kyiv due to begin first of three holiday ceasefiresRussia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect.In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1d61ea577d8976222fb7",
+    "title": "Morning news brief",
+    "category": "U.S.",
+    "published_at": "2026-12-23T09:42:10Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Morning news brief",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-23T09:42:10Z",
+        "primary": false,
+        "excerpt": "Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4c64299775a6d4f22f07",
+    "title": "Childcare expected to be a big priority for Democrats in the new Congress",
+    "category": "U.S.",
+    "published_at": "2026-12-23T09:41:51Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Childcare expected to be a big priority for Democrats in the new Congress",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6079679/childcare-expected-to-be-a-big-priority-for-democrats-in-the-new-congress",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-23T09:41:51Z",
+        "primary": false,
+        "excerpt": "Childcare is expected to be a hot-button issue in Congress in 2027. Democrats want to make childcare more affordable, even free for the lowest-income families."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d19b9b12e0acdfbd8a99",
+    "title": "Troy Jackson on the ambitious agenda lawmakers are bringing to the new Congress",
+    "category": "U.S.",
+    "published_at": "2026-12-23T09:40:50Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Troy Jackson on the ambitious agenda lawmakers are bringing to the new Congress",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6087889/troy-jackson-on-the-ambitious-agenda-lawmakers-are-bringing-to-the-new-congress",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-23T09:40:50Z",
+        "primary": false,
+        "excerpt": "NPR's Steve Inskeep speaks with Senator-Elect Troy Jackson of Maine about the ambitious progressive agenda many newly elected lawmakers are bringing to the next Congress."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fa92e49588a784e76945",
+    "title": "Why new US chip controls will be all but impossible to enforce",
+    "category": "Technology",
+    "published_at": "2026-12-23T09:57:01Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Why new US chip controls will be all but impossible to enforce",
+        "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-23T09:57:01Z",
+        "primary": false,
+        "excerpt": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0671b4e3aa022d2bf94b",
+    "title": "Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals",
+    "category": "Outdoors",
+    "published_at": "2026-12-23T09:00:28Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals",
+        "url": "https://www.theguardian.com/environment/2026/dec/23/bardsey-ynys-enlli-wales-christmas-georgina-rannard-gwyndaf-hughes-aoe",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-23T09:00:28Z",
+        "primary": false,
+        "excerpt": "After moving to Ynys Enlli, off the north Wales coast, we are getting to grips with the isolation of our new life as farmers and custodians of a very special ecosystemTo read the piece in Welsh, please scroll to the endWhen we left our jobs to farm a tiny, windy and often inaccessible island in north Wales with no phone signal, many people asked, “Are you mad?”. Three months in, the jury is still out.On the upside, we share Ynys Enlli (or Bardsey Island) with some of the UK’s most rare and beautiful plants and wildlife, whose habitats our farming techniques are intended to help support. On the"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ba70820ef1531d1efcde",
+    "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
+    "category": "Health",
+    "published_at": "2026-12-23T09:41:55Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
+        "publisher": "NPR",
+        "category": "Health",
+        "published_at": "2026-12-23T09:41:55Z",
+        "primary": false,
+        "excerpt": "CDC announced a plan to regain measles elimination status in the U.S. Public health experts say the plan is encouraging but comes a little late in the resurgence of the virus."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f14836ef89282b5e0fac",
+    "title": "Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars",
+    "category": "Health",
+    "published_at": "2026-12-22T10:00:00Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars",
+        "url": "https://kffhealthnews.org/medicaid/listen-california-sues-trump-administration-over-billions-of-withheld-medicaid-dollars/",
+        "publisher": "KFF Health News",
+        "category": "Health",
+        "published_at": "2026-12-22T10:00:00Z",
+        "primary": false,
+        "excerpt": "Most of the money pays for a program that helps elderly and disabled people."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b938b1b8dcb25ae4dd30",
+    "title": "Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny",
+    "category": "U.S.",
+    "published_at": "2026-12-22T23:40:44Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny",
+        "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-22T23:40:44Z",
+        "primary": false,
+        "excerpt": "The Trump administration is looking to expand the White House grounds through the controversial sale of the historic American Red Cross headquarters. The building is being sold to the president's library foundation for just $25 million, a fraction of its assessed value of $111 million. Amna Nawaz discussed more with Jonathan O'Connell, who broke the story for The Washington Post."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "89d01277b0d50edbd4f2",
+    "title": "Judge orders release of woman arrested by ICE on Seattle airport jet bridge",
+    "category": "U.S.",
+    "published_at": "2026-12-22T18:55:31Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Judge orders release of woman arrested by ICE on Seattle airport jet bridge",
+        "url": "https://www.pbs.org/newshour/politics/judge-orders-release-of-woman-arrested-by-ice-on-seattle-airport-jet-bridge",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-22T18:55:31Z",
+        "primary": false,
+        "excerpt": "The chaotic scene was captured on cellphone video and shared widely on social media."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b3a9baa9c87d05484f52",
+    "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
+    "category": "U.S.",
+    "published_at": "2026-12-22T23:42:52Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-22T23:42:52Z",
+        "primary": false,
+        "excerpt": "Ruling says law requiring companies to have just cause for firings would interfere with constitutionality of contractsA federal judge has blocked a New York City law requiring app-based ⁠delivery services to have ⁠just cause to deactivate ​drivers, siding with Amazon, Uber Technologies and Instacart in a joint lawsuit.The US district judge Valerie Caproni in Manhattan said in an order issued on Monday that the ⁠law, which also requires advance notice before drivers are deactivated in some cases, would interfere with the companies’ existing contracts with drivers in violation of the US constitu"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "19483298b08d9bbcfb97",
+    "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+    "category": "U.S.",
+    "published_at": "2026-12-22T17:18:34Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+        "url": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-22T17:18:34Z",
+        "primary": false,
+        "excerpt": "Trump said in a social media post that the \"main purpose\" of the purchase is to make the Red Cross building \"a part of\" the adjoining White House complex. He said the physical structure of the White House wouldn't have to be altered \"in any way, shape, or form.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c028a66f99a5811221f5",
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "category": "World",
+    "published_at": "2026-12-23T06:15:28Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-23T06:15:28Z",
+        "primary": false,
+        "excerpt": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+      },
+      {
+        "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+        "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-23T00:57:38Z",
+        "primary": false,
+        "excerpt": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aidUS politics: live updatesDonald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank.In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, indicating they had not seriously discussed an escalation of combat operations against Tehran. Continue "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "69b56e7dec2f9170e194",
+    "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+    "category": "World",
+    "published_at": "2026-12-22T18:01:51Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-22T18:01:51Z",
+        "primary": false,
+        "excerpt": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still deniedCold weather inflicts more misery on Gaza - in picturesThe cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies.Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect t"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "28153fedd68feab589c5",
+    "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+    "category": "World",
+    "published_at": "2026-12-22T12:57:35Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-22T12:57:35Z",
+        "primary": false,
+        "excerpt": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "06014a6840954f1d7f4f",
+    "title": "Chinese spies thought to have targeted US news site reporting on national security",
+    "category": "World",
+    "published_at": "2026-12-22T13:13:07Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Chinese spies thought to have targeted US news site reporting on national security",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-22T13:13:07Z",
+        "primary": false,
+        "excerpt": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking toolsSuspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage threats to journalism.It emerged in July that an account on the encrypted messaging app Signal intended for use by confidential sources to contact the Intercept, a New York outlet, had been hijacked. It meant potentially highly sensitive messages intended for journalists could hav"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1f93f831a08f1ad9e748",
+    "title": "Iran blames US for deadly drone strike in Iraq",
+    "category": "World",
+    "published_at": "2026-12-22T12:47:13Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Iran blames US for deadly drone strike in Iraq",
+        "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-22T12:47:13Z",
+        "primary": false,
+        "excerpt": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "38be23a82839a1ab7339",
+    "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
+    "category": "World",
+    "published_at": "2026-12-22T10:56:13Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
+        "url": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-22T10:56:13Z",
+        "primary": false,
+        "excerpt": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and wentWhen Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout for a month – perhaps six weeks at most.Two metres long by two metres wide, the crude shelter was too small for them to stand up in. The nearest Russian forces were so close that Kyrylo could hear their generator. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8520548704347f98f928",
+    "title": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+    "category": "U.S.",
+    "published_at": "2026-12-22T21:55:00Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+        "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-22T21:55:00Z",
+        "primary": false,
+        "excerpt": "The post We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "dfde38afbd56def3bb38",
+    "title": "2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism",
+    "category": "U.S.",
+    "published_at": "2026-12-22T19:00:00Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism",
+        "url": "https://www.propublica.org/article/2026-newsroom-diversity-inclusion-report",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-22T19:00:00Z",
+        "primary": false,
+        "excerpt": "The post 2026 Diversity Report: Our Staff and What We’re Doing to Broaden Access to Journalism appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "546ef9af62aeb1116726",
+    "title": "Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert",
+    "category": "U.S.",
+    "published_at": "2026-12-22T18:00:00Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert",
+        "url": "https://www.propublica.org/article/illegal-trash-dumping-adobe-mountain-vandalism-charges",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-22T18:00:00Z",
+        "primary": false,
+        "excerpt": "The post Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "081d6dcc11847cffc25e",
+    "title": "What's at stake as Israel's Eisenkot meets with Trump",
+    "category": "U.S.",
+    "published_at": "2026-12-22T23:55:02Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "What's at stake as Israel's Eisenkot meets with Trump",
+        "url": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-22T23:55:02Z",
+        "primary": false,
+        "excerpt": "Israel's newly elected prime minister met with President Donald Trump for their first face-to-face talks. It comes less than two weeks after Gadi Eisenkot took office. With Iran, Gaza and military aid on the agenda, the talks come as domestic political tensions in Israel have hit a boiling point. Liz Landers discussed more with Aaron David Miller."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7ec7f063f64b20800807",
+    "title": "Congress Passes Funding to Help Protect Against SNAP Theft",
+    "category": "U.S.",
+    "published_at": "2026-12-22T17:45:00Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Congress Passes Funding to Help Protect Against SNAP Theft",
+        "url": "https://www.propublica.org/article/congress-funding-snap-benefits-theft",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-22T17:45:00Z",
+        "primary": false,
+        "excerpt": "The post Congress Passes Funding to Help Protect Against SNAP Theft appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3901a79d3bee792b72f4",
+    "title": "News Wrap: Winter weather and storms make travel treacherous",
+    "category": "U.S.",
+    "published_at": "2026-12-22T23:50:16Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "News Wrap: Winter weather and storms make travel treacherous",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-winter-weather-and-storms-make-travel-treacherous",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-22T23:50:16Z",
+        "primary": false,
+        "excerpt": "In our news wrap Tuesday, a massive winter storm stretching from Arizona to the upper Midwest is pushing east and threatening holiday travel plans for millions, a federal judge has ordered the release of a woman arrested by ICE at Seattle-Tacoma Airport last month and the NBA's board of governors voted unanimously to approve a new expansion team for Las Vegas."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0bbc50cb22279b2caa08",
+    "title": "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.",
+    "category": "U.S.",
+    "published_at": "2026-12-22T10:30:00Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.",
+        "url": "https://www.propublica.org/article/hegseth-civilian-casualties-chmr-program-explained",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-22T10:30:00Z",
+        "primary": false,
+        "excerpt": "The post Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "eb2301312137b16fae68",
+    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "category": "U.S.",
+    "published_at": "2026-12-23T06:11:14Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-23T06:11:14Z",
+        "primary": false,
+        "excerpt": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6b13a8a472af2f37707c",
+    "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+    "category": "U.S.",
+    "published_at": "2026-12-23T05:21:15Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+        "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-23T05:21:15Z",
+        "primary": false,
+        "excerpt": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8d5de948e213f9048d5a",
+    "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+    "category": "U.S.",
+    "published_at": "2026-12-22T23:45:05Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+        "url": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-22T23:45:05Z",
+        "primary": false,
+        "excerpt": "Congress passed sweeping new legislation tightening restrictions on advanced AI chips and the equipment used to make them. The new bill aims to block China's access to crucial hardware and crack down on the kind of smuggling that has engulfed U.S. chipmaker Nvidia and CEO Jensen Huang. Amna Nawaz discussed more with Chris McGuire."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "23c11af15bf8e448f08b",
+    "title": "We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Defender Says She Can Do Better.",
+    "category": "U.S.",
+    "published_at": "2026-12-22T10:00:00Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Defender Says She Can Do Better.",
+        "url": "https://www.propublica.org/article/post-conviction-legal-delays-philadelphia-pennsylvania-impact",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-22T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Defender Says She Can Do Better. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "39f879d53a526b2a367f",
+    "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+    "category": "U.S.",
+    "published_at": "2026-12-23T04:51:32Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+        "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-23T04:51:32Z",
+        "primary": false,
+        "excerpt": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "815e911e67bcb4261668",
+    "title": "Clint Eastwood – a life in pictures",
+    "category": "U.S.",
+    "published_at": "2026-12-23T02:31:13Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Clint Eastwood – a life in pictures",
+        "url": "https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-23T02:31:13Z",
+        "primary": false,
+        "excerpt": "The actor and director had a vast and varied career spanning eight decades, from classic westerns to knockabout comedy and noir thrillers. Here, we look back at his life and work‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint EastwoodClint Eastwood, colossus of American cinema over eight decades, dies aged 96Clint Eastwood – a monumental figure in movie-makingShare your tributes and memories of Clint Eastwood Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7a2ff42d911c67595aa3",
+    "title": "Wave of illnesses puts a damper on some holiday celebrations",
+    "category": "U.S.",
+    "published_at": "2026-12-22T23:35:12Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Wave of illnesses puts a damper on some holiday celebrations",
+        "url": "https://www.pbs.org/newshour/show/wave-of-illnesses-puts-a-damper-on-some-holiday-celebrations",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-22T23:35:12Z",
+        "primary": false,
+        "excerpt": "Americans across the country are traveling and gathering this holiday week. But a slew of brutal colds and viruses are putting a damper on some celebrations. Stephanie Sy discussed more with Dr. Peter Hotez."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "eda3bf2a39844c24a2d0",
+    "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+    "category": "U.S.",
+    "published_at": "2026-12-22T22:49:47Z",
+    "first_seen_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "sources": [
+      {
+        "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+        "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-22T22:49:47Z",
+        "primary": false,
+        "excerpt": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation."
       }
     ],
     "tier": "brief",
