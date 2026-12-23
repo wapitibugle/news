@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-22T21:57:43.239406Z",
+  "collected_at": "2026-12-23T02:20:00.814930Z",
   "feeds": [
     {
       "feed": "BBC World",
@@ -103,5 +103,5 @@
     "accounted_usd": 0.0,
     "monthly_limit_usd": 20
   },
-  "stories": 3318
+  "stories": 3319
 }

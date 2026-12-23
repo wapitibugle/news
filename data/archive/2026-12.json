@@ -27784,7 +27784,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "23ad6b95889d2de19022",
@@ -27811,7 +27812,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cc091239ed23323e38cb",
@@ -27838,7 +27840,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "152eeedb7612342f292e",
@@ -27865,7 +27868,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "035807caccccfe97600b",
@@ -27892,7 +27896,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a41b65dfe7f2fbaefc5e",
@@ -27919,7 +27924,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "167716655118de5f84f3",
@@ -27946,7 +27952,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3c3e1f9c05119bf7b91b",
@@ -27964,6 +27971,34 @@
         "published_at": "2026-12-22T20:04:03Z",
         "primary": false,
         "excerpt": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "d2872f76a03bdd0c3721",
+    "title": "US homeland security orders Somali refugees to leave country or be deported",
+    "category": "World",
+    "published_at": "2026-12-23T00:55:17Z",
+    "first_seen_at": "2026-12-23T02:20:00.814930Z",
+    "updated_at": "2026-12-23T02:20:00.814930Z",
+    "sources": [
+      {
+        "title": "US homeland security orders Somali refugees to leave country or be deported",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-23T00:55:17Z",
+        "primary": false,
+        "excerpt": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leaveThe Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.” Continue reading..."
       }
     ],
     "tier": "brief",
