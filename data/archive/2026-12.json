@@ -28101,7 +28101,7 @@
     "category": "U.S.",
     "published_at": "2026-12-23T09:42:10Z",
     "first_seen_at": "2026-12-23T09:58:15.686427Z",
-    "updated_at": "2026-12-23T09:58:15.686427Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
     "sources": [
       {
         "title": "Morning news brief",
@@ -28111,6 +28111,15 @@
         "published_at": "2026-12-23T09:42:10Z",
         "primary": false,
         "excerpt": "Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel."
+      },
+      {
+        "title": "Morning news brief",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T09:48:13Z",
+        "primary": false,
+        "excerpt": "Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia."
       }
     ],
     "tier": "brief",
@@ -28197,7 +28206,7 @@
         "excerpt": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -28225,7 +28234,7 @@
         "excerpt": "After moving to Ynys Enlli, off the north Wales coast, we are getting to grips with the isolation of our new life as farmers and custodians of a very special ecosystemTo read the piece in Welsh, please scroll to the endWhen we left our jobs to farm a tiny, windy and often inaccessible island in north Wales with no phone signal, many people asked, “Are you mad?”. Three months in, the jury is still out.On the upside, we share Ynys Enlli (or Bardsey Island) with some of the UK’s most rare and beautiful plants and wildlife, whose habitats our farming techniques are intended to help support. On the"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -28253,7 +28262,7 @@
         "excerpt": "CDC announced a plan to regain measles elimination status in the U.S. Public health experts say the plan is encouraging but comes a little late in the resurgence of the virus."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -29408,6 +29417,961 @@
         "published_at": "2026-12-23T23:25:45Z",
         "primary": false,
         "excerpt": "This year brought sudden shifts in power and unexpected results from the ballot box in elections around the world. Stephanie Sy looks at what voters decided and takes us through some of the biggest elections of 2026."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "815bfa1e43d1db724f66",
+    "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
+    "category": "Elections",
+    "published_at": "2026-12-24T09:48:04Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-24T09:48:04Z",
+        "primary": false,
+        "excerpt": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5e00162f60bac971d809",
+    "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
+    "category": "Science",
+    "published_at": "2026-12-24T08:00:55Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
+        "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-24T08:00:55Z",
+        "primary": false,
+        "excerpt": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chiefThe UN environment chief has called for urgent action to curb the production of chemicals that are harming fertility, causing cancer and damaging children’s brains by disrupting the balance of our hormones.Inger Andersen, the director of the UN Environment Programme (Unep), said there was clear evidence that such chemicals, which have been manufactured on a massive scale, were having disastrous effects on human and environmental health. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5dc3606738d6a903e5d3",
+    "title": "The Most Read ProPublica Stories of 2026",
+    "category": "U.S.",
+    "published_at": "2026-12-24T10:00:00Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "The Most Read ProPublica Stories of 2026",
+        "url": "https://www.propublica.org/article/propublica-most-read-stories-2026",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-24T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4f112a06f79adbf2ad1b",
+    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "category": "World",
+    "published_at": "2026-12-24T08:44:03Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+        "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-24T08:44:03Z",
+        "primary": false,
+        "excerpt": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5fc518ea4262e746ad3f",
+    "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+    "category": "World",
+    "published_at": "2026-12-24T10:10:38Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+        "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-24T10:10:38Z",
+        "primary": false,
+        "excerpt": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacksUkraine-Russia ceasefire – latest updatesThe Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks despite claims from Moscow that Kyiv broke the first 48-hour truce by launching hundreds of drone and artillery attacks.The first of the three US-brokered ceasefires came into effect at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1b78428c69923011a033",
+    "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+    "category": "U.S.",
+    "published_at": "2026-12-24T10:01:00Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T10:01:00Z",
+        "primary": false,
+        "excerpt": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3934492b9d685f5b5365",
+    "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+    "category": "U.S.",
+    "published_at": "2026-12-24T10:00:00Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T10:00:00Z",
+        "primary": false,
+        "excerpt": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys. Originally broadcast in 2007."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "aea784806939ef1151bb",
+    "title": "Russia summons former UK defence secretary Ben Wallace to military court",
+    "category": "World",
+    "published_at": "2026-12-24T09:55:17Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Russia summons former UK defence secretary Ben Wallace to military court",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-24T09:55:17Z",
+        "primary": false,
+        "excerpt": "Wallace says charge of ‘assisting terrorism’ is part of ‘rather desperate’ attempt to intimidate political opponentsUK politics live – latest updatesFormer defence secretary, Sir Ben Wallace, said he has been told he was scheduled to appear in a court in Moscow on Thursday, in what he described as a “desperate” tactic by Russia to try to intimidate its opponents.An email sent to him by a Russian lawyer informed the former Conservative MP that the court hearing was due to occur in the second western district military court, in the Russian capital. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "72dc14b8450cf07ad822",
+    "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+    "category": "U.S.",
+    "published_at": "2026-12-24T10:00:00Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T10:00:00Z",
+        "primary": false,
+        "excerpt": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "137a02031708a6fbfcbe",
+    "title": "Listen to NPR's favorite student podcasts from fourth graders",
+    "category": "U.S.",
+    "published_at": "2026-12-24T10:00:00Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Listen to NPR's favorite student podcasts from fourth graders",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T10:00:00Z",
+        "primary": false,
+        "excerpt": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ff078c6973e857728a68",
+    "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+    "category": "U.S.",
+    "published_at": "2026-12-24T10:00:00Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+        "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T10:00:00Z",
+        "primary": false,
+        "excerpt": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "09dc548e67c8caa331d9",
+    "title": "Diesel falls below $5 a gallon for the first time in months",
+    "category": "U.S.",
+    "published_at": "2026-12-24T08:43:50Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Diesel falls below $5 a gallon for the first time in months",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T08:43:50Z",
+        "primary": false,
+        "excerpt": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c2cfb0ad329376618d6f",
+    "title": "40 video games you may have missed in 2026",
+    "category": "Technology",
+    "published_at": "2026-12-24T10:00:04Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "40 video games you may have missed in 2026",
+        "url": "https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-24T10:00:04Z",
+        "primary": false,
+        "excerpt": "In the year of that big release, plenty of fantastic video games flew under the radar. Our games critics pick this year’s hidden gems• More on the best culture of 2026PC Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b354804f2b9a025ec1d7",
+    "title": "‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica",
+    "category": "Outdoors",
+    "published_at": "2026-12-24T09:00:01Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica",
+        "url": "https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-24T09:00:01Z",
+        "primary": false,
+        "excerpt": "Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approachesWhen Milan Chabin first heard the cry of a penguin chick, he knew it was a moment he would always remember. “In midwinter, the emperors huddle together so tightly against the cold that the group looks like one solid mass, and the chicks are tucked away under their parents, right in the middle.“You don’t see hatching begin; you hear it,” he says. “[It’s] a tiny, high-pitched peep from somewhere deep inside the"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ef136829e64b3476e554",
+    "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+    "category": "U.S.",
+    "published_at": "2026-12-23T22:24:08Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+        "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-23T22:24:08Z",
+        "primary": false,
+        "excerpt": "The U.S. and China will extend their trade truce by six months until July 10, 2027, the Trump administration announced Wednesday, about a week after President Donald Trump met with Chinese leader Xi Jinping on the sidelines of the Group of 20 summit in the Miami area."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2b9c4ed350deba020d23",
+    "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
+    "category": "U.S.",
+    "published_at": "2026-12-23T18:47:59Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
+        "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-23T18:47:59Z",
+        "primary": false,
+        "excerpt": "The Trump administration's sale of Red Cross headquarters to his library foundation has raised concerns."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b5260c79540a695b6997",
+    "title": "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
+    "category": "U.S.",
+    "published_at": "2026-12-23T17:30:00Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
+        "url": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-23T17:30:00Z",
+        "primary": false,
+        "excerpt": "The post California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f99aebdee47e2f3341e4",
+    "title": "US and China agree to extend trade truce by six months",
+    "category": "World",
+    "published_at": "2026-12-24T04:50:47Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "US and China agree to extend trade truce by six months",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-24T04:50:47Z",
+        "primary": false,
+        "excerpt": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+      },
+      {
+        "title": "US and China agree to extend trade truce for another six months",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-23T22:48:12Z",
+        "primary": false,
+        "excerpt": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in July 2027The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire.The Busan agreement, first struck in October 2025 following a bilateral meeting between Donald Trump and Xi Jinping in South Korea, saw Washington and Beijing agree to keep the tariff rate low and ease export restrictions, such as on China’s rare earth products. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8337105d813014d34849",
+    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "category": "World",
+    "published_at": "2026-12-23T23:54:02Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-23T23:54:02Z",
+        "primary": false,
+        "excerpt": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1c27be735308a14caec1",
+    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "category": "World",
+    "published_at": "2026-12-23T17:14:53Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-23T17:14:53Z",
+        "primary": false,
+        "excerpt": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictionsChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "eb19d556d8d921632617",
+    "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
+    "category": "U.S.",
+    "published_at": "2026-12-23T23:50:00Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
+        "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-23T23:50:00Z",
+        "primary": false,
+        "excerpt": "Russia and Ukraine appear to have begun a brief Christmas ceasefire. But not before Moscow launched waves of deadly strikes hours earlier, including in the capital. Drones and ballistic missiles thundered across the city overnight and into Wednesday. Several other cities were targeted as well. Local authorities say at least 17 people were killed across Ukraine. Jonathan Rugman of ITV News reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "92db391f9d78355ff967",
+    "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
+    "category": "U.S.",
+    "published_at": "2026-12-23T23:40:03Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
+        "url": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-23T23:40:03Z",
+        "primary": false,
+        "excerpt": "President Trump is in the middle of a planned 23-day stay at his Mar-a-Lago resort in Florida, where he opened the doors to world leaders, including the new prime minister of Israel. As White House correspondent Liz Landers explains, the president's extended travels can present unique security concerns for the Secret Service."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "90746ea8e433e5d31f4d",
+    "title": "Rep.-elect calls on Trump to unfreeze Minnesota disaster aid",
+    "category": "U.S.",
+    "published_at": "2026-12-23T23:35:19Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Rep.-elect calls on Trump to unfreeze Minnesota disaster aid",
+        "url": "https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-23T23:35:19Z",
+        "primary": false,
+        "excerpt": "Earlier this month, the Trump administration halted all federal disaster aid to Minnesota, freezing $125 million in approved funding. It came after the White House budget director alleged \"fraud runs rampant and citizens are unsafe.\" To discuss the impact and what comes next, Amna Nawaz spoke with Jake Johnson, the Democratic representative-elect from Minnesota's 1st congressional district."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "180e23ac0eb13564de17",
+    "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs",
+    "category": "U.S.",
+    "published_at": "2026-12-23T23:30:32Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs",
+        "url": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-23T23:30:32Z",
+        "primary": false,
+        "excerpt": "As Americans scramble to wrap up their last-minute holiday shopping, some consumers are worried that retailers are collecting data about them to charge higher prices. Economics correspondent Paul Solman went to Walmart for a firsthand look."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b15db69e3243a68c88ef",
+    "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
+    "category": "U.S.",
+    "published_at": "2026-12-23T21:08:04Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
+        "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-23T21:08:04Z",
+        "primary": false,
+        "excerpt": "Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b29f3e5c3a6652feac0b",
+    "title": "Remembering Clint Eastwood and his legacy in American cinema",
+    "category": "U.S.",
+    "published_at": "2026-12-23T23:20:33Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Remembering Clint Eastwood and his legacy in American cinema",
+        "url": "https://www.pbs.org/newshour/show/remembering-clint-eastwood-and-his-legacy-in-american-cinema",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-23T23:20:33Z",
+        "primary": false,
+        "excerpt": "A day after his death, tributes are pouring in for Clint Eastwood. He was cinema's toughest and most enduring icon, a man of few words, sharp looks and a rugged personality that connected with generations of audiences. Senior arts correspondent Jeffrey Brown looks back at Eastwood's iconic career."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a6e3343abf3ea896c133",
+    "title": "International graduates in US face uncertain futures amid work permit delays",
+    "category": "U.S.",
+    "published_at": "2026-12-23T21:06:20Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "International graduates in US face uncertain futures amid work permit delays",
+        "url": "https://www.bbc.co.uk/news/articles/cw23j3mplzm8o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-23T21:06:20Z",
+        "primary": false,
+        "excerpt": "Many have spent half or more of the one-year work authorisation period waiting for their applications to be processed."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0749c65ec0f1a7e173ff",
+    "title": "Venezuelan man shot by ICE in Texas released from federal custody",
+    "category": "U.S.",
+    "published_at": "2026-12-24T00:56:48Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Venezuelan man shot by ICE in Texas released from federal custody",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-24T00:56:48Z",
+        "primary": false,
+        "excerpt": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debateFederal authorities have released a Venezuelan man who was shot by an ICE agent during a September traffic stop in north Austin, Texas.“Wilber Rafael Garces Perez has finally been released and is free in time for Christmas,” his lawyer Kate Lincoln-Goldfinch wrote Wednesday on social media. “He is looking forward to being home and spending the holidays with his loved ones.” Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8744d0983bfab767e5e2",
+    "title": "Russ Levenson and Sam Waterston join Amna Nawaz on 'Settle In'",
+    "category": "U.S.",
+    "published_at": "2026-12-23T23:15:36Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Russ Levenson and Sam Waterston join Amna Nawaz on 'Settle In'",
+        "url": "https://www.pbs.org/newshour/show/russ-levenson-and-sam-waterston-join-amna-nawaz-on-settle-in",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-23T23:15:36Z",
+        "primary": false,
+        "excerpt": "Retired Episcopal priest Russ Levenson and actor Sam Waterston have spent much of their lives thinking about faith and what it means to live it. On \"Settle In,\" Amna Nawaz spoke with the two about their own spiritual journeys, the role of doubt and where they see evidence of God in their everyday lives."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0b592b51e6e64fd42f70",
+    "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+    "category": "U.S.",
+    "published_at": "2026-12-23T15:16:52Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+        "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-23T15:16:52Z",
+        "primary": false,
+        "excerpt": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "820c6c021674915bc6d2",
+    "title": "U.S. and China agree to extend their trade truce for 6 months",
+    "category": "U.S.",
+    "published_at": "2026-12-24T06:33:05Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "U.S. and China agree to extend their trade truce for 6 months",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T06:33:05Z",
+        "primary": false,
+        "excerpt": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b25efb73da4e2ac22139",
+    "title": "Three people killed after warehouse under construction in Texas collapses",
+    "category": "U.S.",
+    "published_at": "2026-12-23T23:56:22Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Three people killed after warehouse under construction in Texas collapses",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-23T23:56:22Z",
+        "primary": false,
+        "excerpt": "Collapse happened near Laredo, on the border with Mexico, and three additional people were injuredA warehouse under construction in Texas collapsed on Wednesday, killing three people and injuring three others, authorities said.The collapse happened near Laredo, on the border with Mexico, shortly before 11am, the Webb county sheriff’s office said in a news release. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e0666579d4166cce7a21",
+    "title": "WATCH: Love it or hate it, spotted lanternfly honey is spreading. Here's what to know",
+    "category": "U.S.",
+    "published_at": "2026-12-23T22:55:22Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "WATCH: Love it or hate it, spotted lanternfly honey is spreading. Here's what to know",
+        "url": "https://www.pbs.org/newshour/science/watch-love-it-or-hate-it-spotted-lanternfly-honey-is-spreading-heres-what-to-know",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-23T22:55:22Z",
+        "primary": false,
+        "excerpt": "There's a new type of honey emerging in the United States: spotted lanternfly honey. Made by bees who have come in contact with invasive lanternflies spreading across the Northeast and Mid-Atlantic, the variety is becoming known for its unique, somewhat controversial flavor and potential medical uses. Watch the video in the player above. Native to China, the spotted lanternfly was first detected in eastern Pennsylvania in 2014. The pests are voracious eaters who feed on..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2c7d9ef3239776b6c9d8",
+    "title": "Why are tensions high between the US and Cuba right now?",
+    "category": "U.S.",
+    "published_at": "2026-12-23T14:58:02Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-23T14:58:02Z",
+        "primary": false,
+        "excerpt": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9b28ad19a0ad17a097bf",
+    "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+    "category": "U.S.",
+    "published_at": "2026-12-23T23:36:02Z",
+    "first_seen_at": "2026-12-24T10:22:00.959819Z",
+    "updated_at": "2026-12-24T10:22:00.959819Z",
+    "sources": [
+      {
+        "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-23T23:36:02Z",
+        "primary": false,
+        "excerpt": "Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for answers."
       }
     ],
     "tier": "brief",
