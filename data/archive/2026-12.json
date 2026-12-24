@@ -30443,7 +30443,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d417dff7b56f6ded4453",
@@ -30470,7 +30471,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7de0c7b9cb4f4e5f2dc8",
@@ -30497,7 +30499,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b1d8eef9fb9d13b251c6",
@@ -30515,6 +30518,115 @@
         "published_at": "2026-12-24T17:14:05Z",
         "primary": false,
         "excerpt": "Under a soaring Christmas tree decorated in red and gold, many Palestinians say they feel a renewed sense of hope that the worst fighting in Gaza is over."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "3d45f3c11fa86af2f02f",
+    "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
+    "category": "U.S.",
+    "published_at": "2026-12-24T22:00:47Z",
+    "first_seen_at": "2026-12-24T22:54:24.181933Z",
+    "updated_at": "2026-12-24T22:54:24.181933Z",
+    "sources": [
+      {
+        "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
+        "url": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T22:00:47Z",
+        "primary": false,
+        "excerpt": "The judge ordered the government to halt the policy change while the lawsuit proceeds."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8289c125fa57de902e02",
+    "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+    "category": "U.S.",
+    "published_at": "2026-12-24T21:14:30Z",
+    "first_seen_at": "2026-12-24T22:54:24.181933Z",
+    "updated_at": "2026-12-24T22:54:24.181933Z",
+    "sources": [
+      {
+        "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+        "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T21:14:30Z",
+        "primary": false,
+        "excerpt": "The agreement follows a deal made in September in which the Pentagon approved the use of up to 5,000 National Guard troops to provide administrative and processing support at Immigration and Customs Enforcement facilities."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "03d0ef558e8e466f0ad1",
+    "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated",
+    "category": "U.S.",
+    "published_at": "2026-12-24T21:04:50Z",
+    "first_seen_at": "2026-12-24T22:54:24.181933Z",
+    "updated_at": "2026-12-24T22:54:24.181933Z",
+    "sources": [
+      {
+        "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated",
+        "url": "https://www.pbs.org/newshour/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T21:04:50Z",
+        "primary": false,
+        "excerpt": "The judge stated that the government violated Mendoza's rights by not providing notice and a hearing before detaining him."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b7f51a0ae53a44132149",
+    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+    "category": "World",
+    "published_at": "2026-12-24T21:41:34Z",
+    "first_seen_at": "2026-12-24T22:54:24.181933Z",
+    "updated_at": "2026-12-24T22:54:24.181933Z",
+    "sources": [
+      {
+        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-24T21:41:34Z",
+        "primary": false,
+        "excerpt": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeksDonald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment.The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading..."
       }
     ],
     "tier": "brief",
