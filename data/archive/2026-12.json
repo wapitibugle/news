@@ -29221,7 +29221,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a79ac44ef2441b996b04",
@@ -29248,7 +29249,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "86d6eafa32cd4e023a5f",
@@ -29275,7 +29277,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3bbccb90d12761bc87cf",
@@ -29302,7 +29305,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0d63290a428821fb94dd",
@@ -29329,7 +29333,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6c7f851d6398335a0cb8",
@@ -29356,7 +29361,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8ed3715ce73eb002f2be",
@@ -29374,6 +29380,34 @@
         "published_at": "2026-12-23T19:18:42Z",
         "primary": false,
         "excerpt": "The package won strong bipartisan support in Congress, though some Republicans opposed delaying a requirement for states to start paying some of the costs of Supplemental Nutrition Assistance Program benefits unless they keep their error rates down."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "53cf482aef61f41104cc",
+    "title": "How elections around the globe in 2026 brought shifts in power",
+    "category": "Elections",
+    "published_at": "2026-12-23T23:25:45Z",
+    "first_seen_at": "2026-12-24T02:38:03.702139Z",
+    "updated_at": "2026-12-24T02:38:03.702139Z",
+    "sources": [
+      {
+        "title": "How elections around the globe in 2026 brought shifts in power",
+        "url": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-23T23:25:45Z",
+        "primary": false,
+        "excerpt": "This year brought sudden shifts in power and unexpected results from the ballot box in elections around the world. Stephanie Sy looks at what voters decided and takes us through some of the biggest elections of 2026."
       }
     ],
     "tier": "brief",
