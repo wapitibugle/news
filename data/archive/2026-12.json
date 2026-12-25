@@ -31852,7 +31852,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "953a47d455f0b672edac",
@@ -31879,7 +31880,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "59a668fe52aa3d0f63ef",
@@ -31906,7 +31908,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4054ed467357b65768bd",
@@ -31933,7 +31936,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e9e9fd645e8e54f8120a",
@@ -31960,7 +31964,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2041cfe71c8b1fa6c4ac",
@@ -31987,7 +31992,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cdcdf21b346b040c0365",
@@ -32014,7 +32020,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8dbac0496103aa13dfd4",
@@ -32041,7 +32048,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "53663582504b363c9be7",
@@ -32068,7 +32076,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e8798151830f2f1b1be8",
@@ -32095,7 +32104,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ca6d4edb351d319031c7",
@@ -32122,7 +32132,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8a6d7fe4c83ab98448b9",
@@ -32140,6 +32151,88 @@
         "published_at": "2026-12-25T15:00:48Z",
         "primary": false,
         "excerpt": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern USMore than 230,000 homes and businesses were without power in the American north-east on Christmas morning, and more than 1,200 flights are delayed and 320 cancelled across the country, after a potent winter storm swept across the central and eastern US.In the aftermath of the storm, weather forecasters warned of below-average temperatures for 170m Americans, as intense rain clears out of the north-east, leaving residual flooding and cresting rivers, and a freeze-up to follow. Con"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "04dbb16c90e8cf45bccc",
+    "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "category": "World",
+    "published_at": "2026-12-25T22:23:34Z",
+    "first_seen_at": "2026-12-25T22:54:19.455020Z",
+    "updated_at": "2026-12-25T22:54:19.455020Z",
+    "sources": [
+      {
+        "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-25T22:23:34Z",
+        "primary": false,
+        "excerpt": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c8248402922eebc8b6bc",
+    "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+    "category": "World",
+    "published_at": "2026-12-25T21:54:32Z",
+    "first_seen_at": "2026-12-25T22:54:19.455020Z",
+    "updated_at": "2026-12-25T22:54:19.455020Z",
+    "sources": [
+      {
+        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-25T21:54:32Z",
+        "primary": false,
+        "excerpt": "First of three truces over holiday period largely holds but Moscow rejects calls for extensionA truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire.Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f5fa2aa9b96c82e1d574",
+    "title": "Faith leaders warn AI personhood would harm society",
+    "category": "U.S.",
+    "published_at": "2026-12-25T22:23:20Z",
+    "first_seen_at": "2026-12-25T22:54:19.455020Z",
+    "updated_at": "2026-12-25T22:54:19.455020Z",
+    "sources": [
+      {
+        "title": "Faith leaders warn AI personhood would harm society",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-25T22:23:20Z",
+        "primary": false,
+        "excerpt": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter."
       }
     ],
     "tier": "brief",
