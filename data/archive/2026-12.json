@@ -29475,7 +29475,7 @@
         "excerpt": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chiefThe UN environment chief has called for urgent action to curb the production of chemicals that are harming fertility, causing cancer and damaging children’s brains by disrupting the balance of our hormones.Inger Andersen, the director of the UN Environment Programme (Unep), said there was clear evidence that such chemicals, which have been manufactured on a massive scale, were having disastrous effects on human and environmental health. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -29783,7 +29783,7 @@
         "excerpt": "In the year of that big release, plenty of fantastic video games flew under the radar. Our games critics pick this year’s hidden gems• More on the best culture of 2026PC Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -29811,7 +29811,7 @@
         "excerpt": "Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approachesWhen Milan Chabin first heard the cry of a penguin chick, he knew it was a moment he would always remember. “In midwinter, the emperors huddle together so tightly against the cold that the group looks like one solid mass, and the chicks are tucked away under their parents, right in the middle.“You don’t see hatching begin; you hear it,” he says. “[It’s] a tiny, high-pitched peep from somewhere deep inside the"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -30667,7 +30667,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "462817c5d096a11222b1",
@@ -30694,7 +30695,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "243f9e09c556cfc05ef7",
@@ -30721,7 +30723,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ac09e840ac40826f9c3b",
@@ -30748,7 +30751,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "96d78e59d71cb62238f2",
@@ -30775,7 +30779,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "34b22b25c83ab06b51dd",
@@ -30802,7 +30807,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "dbe3c8464a0b75a4298c",
@@ -30820,6 +30826,961 @@
         "published_at": "2026-12-25T00:02:41Z",
         "primary": false,
         "excerpt": "Agency, in an unannounced move, had stopped reporting in September where it was holding those in custodyUS Immigration and Customs Enforcement (ICE) must disclose where it is holding thousands of detainees who are subject to final deportation orders, a judge ruled Thursday, after the federal agency abruptly stopped reporting where the immigrants were being held in September.Allison D Burroughs, a federal judge in Massachusetts, ordered the federal government to halt the unannounced move that has made it more difficult for lawyers and relatives to find people who have been detained. Continue re"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "8df139e138551d28c5a6",
+    "title": "How 'love thy neighbor' became a political rallying cry",
+    "category": "U.S.",
+    "published_at": "2026-12-25T10:00:00Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "How 'love thy neighbor' became a political rallying cry",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-25T10:00:00Z",
+        "primary": false,
+        "excerpt": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3003b924eadf550b0a27",
+    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "category": "World",
+    "published_at": "2026-12-25T09:57:25Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-25T09:57:25Z",
+        "primary": false,
+        "excerpt": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d9695ff70073076f9d88",
+    "title": "Morning news brief",
+    "category": "U.S.",
+    "published_at": "2026-12-25T09:47:36Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Morning news brief",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-25T09:47:36Z",
+        "primary": false,
+        "excerpt": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "17a417d04bf253c44a9d",
+    "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+    "category": "Technology",
+    "published_at": "2026-12-25T10:00:49Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+        "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-25T10:00:49Z",
+        "primary": false,
+        "excerpt": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapseIt’s been strange writing this year’s Diamond Family Review of the Year. For much of 2026 I have felt like we’re teetering on the edge of a gaming abyss, with AI poised to ruin everything that EA, shouty YouTubers and microtransactions hadn’t ruined already. I can foresee the emergence of two-tier gaming, split between those dedicated to supporting human creativity in the world’s most popular art and entertainment medium, and witless sh"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0dfd4acb8dc8d8c59d02",
+    "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+    "category": "Science",
+    "published_at": "2026-12-25T09:14:22Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+        "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-25T09:14:22Z",
+        "primary": false,
+        "excerpt": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
+      },
+      {
+        "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+        "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-24T22:02:12Z",
+        "primary": false,
+        "excerpt": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9119c0f4c97844bc43e9",
+    "title": "Cases of flu, COVID and RSV are rising. What you need to know",
+    "category": "Health",
+    "published_at": "2026-12-25T09:46:26Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Cases of flu, COVID and RSV are rising. What you need to know",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+        "publisher": "NPR",
+        "category": "Health",
+        "published_at": "2026-12-25T09:46:26Z",
+        "primary": false,
+        "excerpt": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f72ad4469bceb86ffd9e",
+    "title": "How the West's new animal arrivals are settling in",
+    "category": "Science",
+    "published_at": "2026-12-25T08:32:25Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "How the West's new animal arrivals are settling in",
+        "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-25T08:32:25Z",
+        "primary": false,
+        "excerpt": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5aa02122160d6b91c8e4",
+    "title": "Trump administration to scrap rules around preventing methane emissions",
+    "category": "Outdoors",
+    "published_at": "2026-12-24T13:00:25Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Trump administration to scrap rules around preventing methane emissions",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-24T13:00:25Z",
+        "primary": false,
+        "excerpt": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small number of oil and gas operators.Trump’s Environmental Protection Agency (EPA) has proposed abolishing the methane super emitter program, put in place under Joe Biden’s administration as a way for third parties to identify methane leaks and for oil and gas companies to investigate these leaks within fiv"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1ed5138446e48263a622",
+    "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+    "category": "World",
+    "published_at": "2026-12-25T05:00:46Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+        "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-25T05:00:46Z",
+        "primary": false,
+        "excerpt": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur.It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to su"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7eb3b62c98d39a003efb",
+    "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+    "category": "U.S.",
+    "published_at": "2026-12-24T23:50:41Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+        "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T23:50:41Z",
+        "primary": false,
+        "excerpt": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding. But Russian President Putin and Ukrainian President Zelenskyy have also accused each other of violating the truce. To discuss the fragile ceasefire, William Brangham spoke with retired Rear Adm. Mark Montgomery. He had a 32-year career in the Navy and then went on to work on the National Security Council staff."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "eaca27952e151f98b90d",
+    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "category": "World",
+    "published_at": "2026-12-24T20:56:02Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-24T20:56:02Z",
+        "primary": false,
+        "excerpt": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "52a1759bdf348a61b05f",
+    "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+    "category": "U.S.",
+    "published_at": "2026-12-24T19:15:00Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+        "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-24T19:15:00Z",
+        "primary": false,
+        "excerpt": "The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f627d8d6b8f07d144701",
+    "title": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
+    "category": "U.S.",
+    "published_at": "2026-12-24T23:45:20Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
+        "url": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T23:45:20Z",
+        "primary": false,
+        "excerpt": "Since the war in Gaza began over three years ago, Israel has detained over 400 Gaza health workers. Dozens are still in Israeli custody, including at least 14 doctors held without charge. One of the best-known is Dr. Hussam Abu Safiya, who was taken two years ago. His lawyer warns his health has sharply deteriorated. Amna Nawaz reports. A warning: some images in this story are disturbing."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2307349eedb482bf18b0",
+    "title": "Federal hemp THC ban puts popular products and businesses at risk",
+    "category": "U.S.",
+    "published_at": "2026-12-24T23:40:51Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Federal hemp THC ban puts popular products and businesses at risk",
+        "url": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T23:40:51Z",
+        "primary": false,
+        "excerpt": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, which could lead to shutdowns for many businesses in that space."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9d38f29053405769af05",
+    "title": "California encourages Colorado River states to follow its lead",
+    "category": "U.S.",
+    "published_at": "2026-12-25T05:01:00Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "California encourages Colorado River states to follow its lead",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-25T05:01:00Z",
+        "primary": false,
+        "excerpt": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "54aa7c18b8001edfb094",
+    "title": "New book explores why 'Joy Is a Risk Worth Taking,' even in difficult times",
+    "category": "U.S.",
+    "published_at": "2026-12-24T23:35:20Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "New book explores why 'Joy Is a Risk Worth Taking,' even in difficult times",
+        "url": "https://www.pbs.org/newshour/show/new-book-explores-why-joy-is-a-risk-worth-taking-even-in-difficult-times",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T23:35:20Z",
+        "primary": false,
+        "excerpt": "During challenging times, how can we find and create moments of joy? Psychologist and Stanford lecturer Kelly McGonigal joined Amna Nawaz to discuss her book, \"Joy Is a Risk Worth Taking,\" on the science of emotion and how we can share it with others."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a71c3ee4ea5a547a06f0",
+    "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+    "category": "U.S.",
+    "published_at": "2026-12-24T23:25:20Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-24T23:25:20Z",
+        "primary": false,
+        "excerpt": "YouTuber-turned-boxer knocked out cold in sixthAnthony Joshua, Yamine Lamal watch from ringsideBritain’s Cameron beats Mayer again to retain titleIn pictures: Jake Paul’s Christmas knockout nightmareJake Paul’s second career as a prizefighter was left at a crossroads after the YouTuber-turned-boxer was brutally knocked out by former kickboxing world champion Cédric Doumbé in the small hours of Christmas Day in Dubai.With one second left in the sixth round of their scheduled eight-round cruiserweight bout at Coca-Cola Arena, Doumbé sparked out an exhausted Paul with a left hand the American nev"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9f8b879648e29bbcc4b6",
+    "title": "Spotted lanternfly honey stirs up strong reactions",
+    "category": "U.S.",
+    "published_at": "2026-12-24T23:30:03Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Spotted lanternfly honey stirs up strong reactions",
+        "url": "https://www.pbs.org/newshour/show/spotted-lanternfly-honey-stirs-up-strong-reactions",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T23:30:03Z",
+        "primary": false,
+        "excerpt": "Many people on the East Coast might have noticed the colorful spotted lanternflies invading trees and buildings. One sweet side effect of this otherwise unpleasant takeover is the creation of spotted lanternfly honey. Digital producer Tim McPhillips explores this new delicacy and the stark reactions it elicits."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f361be3d2753d0445037",
+    "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+    "category": "U.S.",
+    "published_at": "2026-12-24T21:27:24Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+        "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T21:27:24Z",
+        "primary": false,
+        "excerpt": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "94646b45f2aca9009755",
+    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+    "category": "U.S.",
+    "published_at": "2026-12-24T20:54:43Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+        "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-24T20:54:43Z",
+        "primary": false,
+        "excerpt": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "58c1e28a8f75012a8e61",
+    "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+    "category": "U.S.",
+    "published_at": "2026-12-24T18:55:21Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-24T18:55:21Z",
+        "primary": false,
+        "excerpt": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas.His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. C"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "70f2ce78fa2394e2e5a2",
+    "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+    "category": "U.S.",
+    "published_at": "2026-12-24T19:51:30Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+        "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T19:51:30Z",
+        "primary": false,
+        "excerpt": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "db27a34b7d21fe4f4de8",
+    "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+    "category": "U.S.",
+    "published_at": "2026-12-24T19:39:49Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+        "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T19:39:49Z",
+        "primary": false,
+        "excerpt": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "644ab58fc3d58d17c35d",
+    "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+    "category": "U.S.",
+    "published_at": "2026-12-24T16:49:27Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-24T16:49:27Z",
+        "primary": false,
+        "excerpt": "Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challengeDonald Trump’s plan to buy the historic headquarters of the American Red Cross for his presidential library foundation has been branded “patently illegal” by watchdogs – and brought his son Eric Trump into focus.The proposed $25m sale of the Washington buildings, valued at more than $111m by the District of Columbia, hinges on the question of whether the General Services Administration (GSA) has the legal authority to dispose of the property "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1fee593813a424b6139e",
+    "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+    "category": "U.S.",
+    "published_at": "2026-12-24T14:53:43Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-24T14:53:43Z",
+        "primary": false,
+        "excerpt": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cd6f004cbc8e297b72c5",
+    "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+    "category": "U.S.",
+    "published_at": "2026-12-24T18:23:43Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+        "url": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T18:23:43Z",
+        "primary": false,
+        "excerpt": "Catherine Pollard, a Guyanese diplomat, will be the first woman to lead the U.N. in its 81-year history, however briefly."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1fab5b5192ddb85b5294",
+    "title": "The quaint California enclave where Clint Eastwood served as mayor",
+    "category": "U.S.",
+    "published_at": "2026-12-24T15:30:27Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "The quaint California enclave where Clint Eastwood served as mayor",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-24T15:30:27Z",
+        "primary": false,
+        "excerpt": "Residents of bohemian Carmel-by-the-Sea remember ‘straight-up’ mayor who was common sight around townIt was only fitting that the fairytale village of California’s central coast would have a Hollywood mayor.The actor and director Clint Eastwood died at his Carmel, California ranch on Tuesday night. Globally, Eastwood was a cinematic titan; locally, Eastwood was known as an owner of the historic Mission Ranch inn, a part-owner of the Pebble Beach golf course, founder of the Hog’s Breath Restaurant and one-time mayor, serving from 1986 to 1988. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "319263160f178b3ed1ff",
+    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "category": "U.S.",
+    "published_at": "2026-12-24T14:40:34Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T14:40:34Z",
+        "primary": false,
+        "excerpt": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b52dc5e7fc009627fdc5",
+    "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+    "category": "U.S.",
+    "published_at": "2026-12-24T16:45:08Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+        "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T16:45:08Z",
+        "primary": false,
+        "excerpt": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b11a7895da3e9558bc78",
+    "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+    "category": "U.S.",
+    "published_at": "2026-12-24T15:00:27Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-24T15:00:27Z",
+        "primary": false,
+        "excerpt": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasyFor millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and a fresh blanket of snow. Nestled in the eastern foothills of Washington’s Cascade Mountains, Leavenworth has built its entire identity, and its economy, around delivering that exact winter fantasy.Walk down Front Street in December, and the town looks like a holiday movie set come to life. Carolers stroll past half-timbered buildings draped in more than half a million lights. Insi"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c236d288fe96209ae5f7",
+    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+    "category": "U.S.",
+    "published_at": "2026-12-24T11:30:18Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+        "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-24T11:30:18Z",
+        "primary": false,
+        "excerpt": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8a35d851d8ed15f85a10",
+    "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+    "category": "U.S.",
+    "published_at": "2026-12-24T15:51:20Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+        "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T15:51:20Z",
+        "primary": false,
+        "excerpt": "Flight delays also were expected to persist across the eastern U.S. after thousands of delays Wednesday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fd5e2b8abce1d55c1611",
+    "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+    "category": "U.S.",
+    "published_at": "2026-12-24T13:49:53Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-24T13:49:53Z",
+        "primary": false,
+        "excerpt": "President hails legislation that aims to shore up federal safety net for farmers and low-income familiesDonald Trump has signed a five-year farm bill that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for farmers and low-income families by delaying changes to food-assistance payments.He celebrated the new law during an event on the lawn of his Mar-a-Lago estate in front of some farmers, as well as members of his cabinet and other Republican officials. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "73980fe996bd0f13fea6",
+    "title": "What is a Santa rally and why does it happen?",
+    "category": "U.S.",
+    "published_at": "2026-12-24T13:09:06Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "What is a Santa rally and why does it happen?",
+        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-24T13:09:06Z",
+        "primary": false,
+        "excerpt": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve A “Santa rally” drove the UK’s stock market towards a record high on Christmas Eve, the last trading day before Christmas.The FTSE 100 share index – which tracks the biggest listed companies in the UK – rose by more than 0.3% on Thursday to a two-week closing high and towards its record high of 11,025 points set earlier this month. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "aed6f572207edc20cf76",
+    "title": "They were promised student loan forgiveness. Then nothing happened",
+    "category": "U.S.",
+    "published_at": "2026-12-24T13:00:25Z",
+    "first_seen_at": "2026-12-25T10:30:53.018649Z",
+    "updated_at": "2026-12-25T10:30:53.018649Z",
+    "sources": [
+      {
+        "title": "They were promised student loan forgiveness. Then nothing happened",
+        "url": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-24T13:00:25Z",
+        "primary": false,
+        "excerpt": "Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep payingTeachers, nurses, social workers and other public service workers across the country who believed they qualified for student loan forgiveness say they are in limbo, forced to continue paying off their loans with no end in sight.Under the Public Service Loan Forgiveness (PSLF) program, public service and non-profit workers can have their student loans erased after 120 qualifying monthly payments, or at least 10 years. Continue reading..."
       }
     ],
     "tier": "brief",
