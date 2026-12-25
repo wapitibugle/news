@@ -30555,7 +30555,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8289c125fa57de902e02",
@@ -30582,7 +30583,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "03d0ef558e8e466f0ad1",
@@ -30609,7 +30611,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b7f51a0ae53a44132149",
@@ -30627,6 +30630,196 @@
         "published_at": "2026-12-24T21:41:34Z",
         "primary": false,
         "excerpt": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeksDonald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment.The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "4dd670bae576be89a49a",
+    "title": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks",
+    "category": "U.S.",
+    "published_at": "2026-12-25T02:25:18Z",
+    "first_seen_at": "2026-12-25T03:06:06.583970Z",
+    "updated_at": "2026-12-25T03:06:06.583970Z",
+    "sources": [
+      {
+        "title": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-25T02:25:18Z",
+        "primary": false,
+        "excerpt": "Six-time All-Star takes $56m less than maximum salaryFour-year extension keeps center in New York until 2031Defending NBA champions off to disappointing 15-15 startKarl-Anthony Towns has agreed to a four-year, $220m contract with the New York Knicks, a person with knowledge of the details said on Thursday.The struggling defending NBA champions settled one of the issues surrounding the team on the eve of their NBA finals rematch with the San Antonio Spurs, rewarding Towns for his strong play in what has otherwise been a disappointing season. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "462817c5d096a11222b1",
+    "title": "Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures",
+    "category": "U.S.",
+    "published_at": "2026-12-25T01:48:16Z",
+    "first_seen_at": "2026-12-25T03:06:06.583970Z",
+    "updated_at": "2026-12-25T03:06:06.583970Z",
+    "sources": [
+      {
+        "title": "Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures",
+        "url": "https://www.theguardian.com/sport/gallery/2026/dec/24/jake-paul-cedric-doumbe-christmas-day-knockout-dubai-boxing-in-pictures",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-25T01:48:16Z",
+        "primary": false,
+        "excerpt": "France’s Cédric Doumbé knocked out Jake Paul in the sixth round in the small hours of Christmas Day in Dubai, where the YouTuber-turned-boxer’s second career was left at a crossroads Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "243f9e09c556cfc05ef7",
+    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "category": "World",
+    "published_at": "2026-12-25T01:21:15Z",
+    "first_seen_at": "2026-12-25T03:06:06.583970Z",
+    "updated_at": "2026-12-25T03:06:06.583970Z",
+    "sources": [
+      {
+        "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-25T01:21:15Z",
+        "primary": false,
+        "excerpt": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ac09e840ac40826f9c3b",
+    "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+    "category": "Technology",
+    "published_at": "2026-12-24T14:01:14Z",
+    "first_seen_at": "2026-12-25T03:06:06.583970Z",
+    "updated_at": "2026-12-25T03:06:06.583970Z",
+    "sources": [
+      {
+        "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-24T14:01:14Z",
+        "primary": false,
+        "excerpt": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year. Meta also makes smart glasses "
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "96d78e59d71cb62238f2",
+    "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+    "category": "World",
+    "published_at": "2026-12-24T22:56:45Z",
+    "first_seen_at": "2026-12-25T03:06:06.583970Z",
+    "updated_at": "2026-12-25T03:06:06.583970Z",
+    "sources": [
+      {
+        "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-24T22:56:45Z",
+        "primary": false,
+        "excerpt": "Internal memo said military brass had approved 800 flight mission hours for support for next yearPete Hegseth, the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement (ICE) deportation flights from the US next year, according to reports on Thursday.An internal Pentagon memo issued on Monday, obtained by the Hill and the Associated Press, said military brass had approved 800 flight mission hours for aviation transportation support in a controversial departmental crossover. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "34b22b25c83ab06b51dd",
+    "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+    "category": "U.S.",
+    "published_at": "2026-12-24T19:21:07Z",
+    "first_seen_at": "2026-12-25T03:06:06.583970Z",
+    "updated_at": "2026-12-25T03:06:06.583970Z",
+    "sources": [
+      {
+        "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+        "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-24T19:21:07Z",
+        "primary": false,
+        "excerpt": "The court also prohibits Meta from using recordings of Dutch residents to train AI models."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "dbe3c8464a0b75a4298c",
+    "title": "ICE must disclose location of detainees subject to final removal, judge rules",
+    "category": "U.S.",
+    "published_at": "2026-12-25T00:02:41Z",
+    "first_seen_at": "2026-12-25T03:06:06.583970Z",
+    "updated_at": "2026-12-25T03:06:06.583970Z",
+    "sources": [
+      {
+        "title": "ICE must disclose location of detainees subject to final removal, judge rules",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-25T00:02:41Z",
+        "primary": false,
+        "excerpt": "Agency, in an unannounced move, had stopped reporting in September where it was holding those in custodyUS Immigration and Customs Enforcement (ICE) must disclose where it is holding thousands of detainees who are subject to final deportation orders, a judge ruled Thursday, after the federal agency abruptly stopped reporting where the immigrants were being held in September.Allison D Burroughs, a federal judge in Massachusetts, ordered the federal government to halt the unannounced move that has made it more difficult for lawyers and relatives to find people who have been detained. Continue re"
       }
     ],
     "tier": "brief",
