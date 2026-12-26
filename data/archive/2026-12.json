@@ -30940,7 +30940,7 @@
         "excerpt": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapseIt’s been strange writing this year’s Diamond Family Review of the Year. For much of 2026 I have felt like we’re teetering on the edge of a gaming abyss, with AI poised to ruin everything that EA, shouty YouTubers and microtransactions hadn’t ruined already. I can foresee the emergence of two-tier gaming, split between those dedicated to supporting human creativity in the world’s most popular art and entertainment medium, and witless sh"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -30977,7 +30977,7 @@
         "excerpt": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -31005,7 +31005,7 @@
         "excerpt": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -31033,7 +31033,7 @@
         "excerpt": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -32246,5 +32246,959 @@
     "context": "",
     "scientific_assessment": "",
     "editorial_excluded": false
+  },
+  {
+    "id": "562ca3a03a8d79188a24",
+    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+    "category": "U.S.",
+    "published_at": "2026-12-26T09:09:57Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-26T09:09:57Z",
+        "primary": false,
+        "excerpt": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bbca304173468f5f31e2",
+    "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+    "category": "U.S.",
+    "published_at": "2026-12-26T08:00:16Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-26T08:00:16Z",
+        "primary": false,
+        "excerpt": "The world showed more resilience than expected in 2026, but a range of forces could upset its stabilityThe global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d2cf81e061b086dbb135",
+    "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+    "category": "Outdoors",
+    "published_at": "2026-12-26T08:00:17Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+        "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-26T08:00:17Z",
+        "primary": false,
+        "excerpt": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the CaribbeanDonate to the charity appeal hereJust yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness at the mercy of the howling storm.Shane, a 37-year-old fisher, was left badly injured. His hip bone was knocked out of place and he now struggles to walk. He is one of many victims of Melissa, which demolished parts of Jamaica"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "554d9fdd530d37304f62",
+    "title": "Year in wildlife – in pictures",
+    "category": "Outdoors",
+    "published_at": "2026-12-26T08:00:16Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Year in wildlife – in pictures",
+        "url": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-26T08:00:16Z",
+        "primary": false,
+        "excerpt": "We look back over the year’s wildlife photographs, and hand out some much-deserved gongs to brilliant and beautiful creatures around the world Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ee52321c5865f01db37a",
+    "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+    "category": "Outdoors",
+    "published_at": "2026-12-26T07:27:33Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-26T07:27:33Z",
+        "primary": false,
+        "excerpt": "El Niño-related weather disasters have caused havoc in Latin AmericaAt least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73.The climate phenomenon – in which the eastern Pacific warms every few years – occurs naturally, but this year El Niño is at its strongest in decades and possibly centuries, causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "997b4981fa7807c0544d",
+    "title": "China warns of global economic chaos over US chip law",
+    "category": "World",
+    "published_at": "2026-12-25T14:01:20Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "China warns of global economic chaos over US chip law",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-25T14:01:20Z",
+        "primary": false,
+        "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0ffde5abb8a7c6d6aeec",
+    "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+    "category": "World",
+    "published_at": "2026-12-26T02:14:08Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-26T02:14:08Z",
+        "primary": false,
+        "excerpt": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorismThe Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism.In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9e4fa04aa7b4af50b93a",
+    "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+    "category": "U.S.",
+    "published_at": "2026-12-25T23:57:42Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+        "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T23:57:42Z",
+        "primary": false,
+        "excerpt": "According to the announcement on Thursday night, the downgrade in relations was effective immediately."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ec23cea6c004c10bd7c2",
+    "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+    "category": "World",
+    "published_at": "2026-12-25T22:54:57Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-25T22:54:57Z",
+        "primary": false,
+        "excerpt": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursionNato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile.“While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a0f3bb6279008b7a8bcc",
+    "title": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
+    "category": "U.S.",
+    "published_at": "2026-12-25T23:40:04Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
+        "url": "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T23:40:04Z",
+        "primary": false,
+        "excerpt": "In Bethlehem, thousands of people gathered in Manger Square this week to celebrate the place where Christians believe Jesus was born. But for the small Christian community that lives on the West Bank, the past few years have been marked by attacks by Jewish settlers. Deema Zein and producer Karl Bostic report."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5f9b014054bcb1ff219e",
+    "title": "Bruce Willis' wife calls for US dementia registry",
+    "category": "U.S.",
+    "published_at": "2026-12-25T21:01:04Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Bruce Willis' wife calls for US dementia registry",
+        "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-25T21:01:04Z",
+        "primary": false,
+        "excerpt": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "528e6321fbd2add0c164",
+    "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+    "category": "U.S.",
+    "published_at": "2026-12-25T18:50:32Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-25T18:50:32Z",
+        "primary": false,
+        "excerpt": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fafce223f93c71a9a1d1",
+    "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+    "category": "U.S.",
+    "published_at": "2026-12-25T23:35:53Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+        "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T23:35:53Z",
+        "primary": false,
+        "excerpt": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including what the 119th Congress accomplished, what to expect from the incoming Democratic majority, President Trump's focus on foreign policy and the threat of AI in 2027."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "68a51cc41a0f62683617",
+    "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+    "category": "U.S.",
+    "published_at": "2026-12-25T19:25:43Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+        "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-25T19:25:43Z",
+        "primary": false,
+        "excerpt": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4891297a2df8cabb7888",
+    "title": "How AI companies can avoid paying their fair share",
+    "category": "U.S.",
+    "published_at": "2026-12-25T12:00:00Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "How AI companies can avoid paying their fair share",
+        "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-25T12:00:00Z",
+        "primary": false,
+        "excerpt": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c4085e54f7ea0435fd71",
+    "title": "Why \"It's a Wonderful Life\" still resonates after 80 years",
+    "category": "U.S.",
+    "published_at": "2026-12-25T23:25:13Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Why \"It's a Wonderful Life\" still resonates after 80 years",
+        "url": "https://www.pbs.org/newshour/show/why-its-a-wonderful-life-still-resonates-after-80-years",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T23:25:13Z",
+        "primary": false,
+        "excerpt": "The Christmas classic \"It's a Wonderful Life\" is celebrating its 80th anniversary this year. The iconic Frank Capra film was re-released in theaters this month and continues to reach new audiences. Senior arts correspondent Jeffrey Brown has that story for our arts and culture series, CANVAS."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c5ca58721e9138735704",
+    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "category": "U.S.",
+    "published_at": "2026-12-25T10:56:42Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+        "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-25T10:56:42Z",
+        "primary": false,
+        "excerpt": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5dc448b959e0579f9934",
+    "title": "How a Christmas tree sale connects firefighters with their community",
+    "category": "U.S.",
+    "published_at": "2026-12-25T23:20:45Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "How a Christmas tree sale connects firefighters with their community",
+        "url": "https://www.pbs.org/newshour/show/how-a-christmas-tree-sale-connects-firefighters-with-their-community",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T23:20:45Z",
+        "primary": false,
+        "excerpt": "As millions of Americans celebrate the holiday, we have a look at a Christmas tree sale with a mission. A Maryland firehouse connects the local community with its firefighters while also raising vital funds for the station. Santiago Campos of PBS News Student Reporting Labs, our journalism training program, has the story."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9e5d43d33ad487159725",
+    "title": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
+    "category": "U.S.",
+    "published_at": "2026-12-25T23:00:45Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T23:00:45Z",
+        "primary": false,
+        "excerpt": "In our news wrap Friday, Finland says a projectile shot down over its airspace earlier this week appears to have been a Russian cruise missile, days of flooding in the Democratic Republic of the Congo have killed at least 115 people and Pope Leo invoked the suffering of children in war zones, including Gaza, in his Christmas message from the Vatican."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "eb90ae8f074961420ad5",
+    "title": "Cowboys deny college team found their game plan for Sunday’s clash with Jaguars",
+    "category": "U.S.",
+    "published_at": "2026-12-26T05:33:57Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Cowboys deny college team found their game plan for Sunday’s clash with Jaguars",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/dallas-cowboys-game-plan-new-mexico-frisco-bowl-jaguars",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-26T05:33:57Z",
+        "primary": false,
+        "excerpt": "College staff reportedly found plays at NFL facilitySchottenheimer says documents were ‘scout team cards’‘It clearly should not happen,’ Cowboys coach saysNew Mexico defeated Liberty in the Frisco Bowl at Ford Center, the practice facility of the Dallas Cowboys.However, things took an interesting turn when the Santa Fe New Mexican reported that New Mexico staff members found the Cowboys’ game plan for Sunday’s matchup against the Jacksonville Jaguars. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "84abae1f6e6b9e0f2603",
+    "title": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
+    "category": "U.S.",
+    "published_at": "2026-12-25T22:09:10Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
+        "url": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T22:09:10Z",
+        "primary": false,
+        "excerpt": "The change has since been finalized and could benefit land developers, oil and gas companies and other industries by disrupting enforcement of the 1973 species act."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c80772cff9c0f9cea842",
+    "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+    "category": "U.S.",
+    "published_at": "2026-12-26T04:34:41Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-26T04:34:41Z",
+        "primary": false,
+        "excerpt": "Paul says he is in concussion protocol after defeatAmerican suffered second straight knockout lossLongtime rival KSI challenges YouTuber in ringIn pictures: Paul’s Christmas knockout nightmareIt didn’t take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cédric Doumbé in their Christmas Eve fight.The day after Doumbé knocked him out with a left hook in the sixth round of their bout in Dubai, Paul shared an update on Instagram on Friday. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1d5b6ca06bd57e495e76",
+    "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity at all levels U.S. politics",
+    "category": "U.S.",
+    "published_at": "2026-12-25T21:56:44Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity at all levels U.S. politics",
+        "url": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T21:56:44Z",
+        "primary": false,
+        "excerpt": "Elected representatives from diverse faiths say their beliefs will guide their policies and governance."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "655cac30d17c422b7d4b",
+    "title": "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
+    "category": "U.S.",
+    "published_at": "2026-12-25T20:50:05Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
+        "url": "https://www.pbs.org/newshour/world/despite-a-tough-crackdown-on-defectors-these-north-koreans-risked-it-all-to-reach-the-south",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T20:50:05Z",
+        "primary": false,
+        "excerpt": "The Associated Press spoke with the two defectors about why they chose such perilous routes to start new lives in South Korea."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3518549ecd76129f7407",
+    "title": "New York governor extends moratorium on datacenters until end of 2027",
+    "category": "U.S.",
+    "published_at": "2026-12-25T20:12:36Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "New York governor extends moratorium on datacenters until end of 2027",
+        "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-25T20:12:36Z",
+        "primary": false,
+        "excerpt": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enoughNew York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027.In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory benefits for host communities of any developments after the ban is lifted. Continue r"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a00bd7e54e838c4c19f3",
+    "title": "It's a time of collective career anxiety. Some employees are turning to 'loud working'",
+    "category": "U.S.",
+    "published_at": "2026-12-25T20:35:27Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "It's a time of collective career anxiety. Some employees are turning to 'loud working'",
+        "url": "https://www.pbs.org/newshour/nation/its-a-time-of-collective-career-anxiety-some-employees-are-turning-to-loud-working",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T20:35:27Z",
+        "primary": false,
+        "excerpt": "The trend involves actions like sending emails late at night and highlighting personal achievements in meetings."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "21789916de850cf0d4c6",
+    "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+    "category": "U.S.",
+    "published_at": "2026-12-25T19:15:56Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+        "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-25T19:15:56Z",
+        "primary": false,
+        "excerpt": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided few details in the week since the shooting took place.Katherine Timmerman, who went by Katie, was killed by a police officer on 15 December following a “confrontation” in the parking lot of Reid’s Country Store in Burns, Oregon, according to a police statement released shortly after the shooting. Contin"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9cddf8d6fb14ffb9ef38",
+    "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+    "category": "U.S.",
+    "published_at": "2026-12-25T19:47:31Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+        "url": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T19:47:31Z",
+        "primary": false,
+        "excerpt": "Cubans are ending one of their most difficult years in decades, burdened by a sweeping U.S. energy blockade affecting every aspect of their lives and facing mounting questions over a possible U.S. military intervention."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c5d4c5f2a68e16d62ffc",
+    "title": "Why every US presidential candidate rolls up their sleeves and writes a bland book",
+    "category": "U.S.",
+    "published_at": "2026-12-25T11:00:52Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Why every US presidential candidate rolls up their sleeves and writes a bland book",
+        "url": "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-25T11:00:52Z",
+        "primary": false,
+        "excerpt": "Campaign books are a bipartisan must-have. Gavin Newsom, Kamala Harris, Ted Cruz and Ron DeSantis have produced them – and there are many more to comeThis month, Crown Publishing Group announced that Abdul El-Sayed, the Michigan Democratic senator-elect widely expected to run for president in 2028, had signed to write a book. El-Sayed, the publisher said, will “draw on his experiences in medicine, public service, and politics to examine the ideas and values that have guided his work and that he believes can help address the challenges facing Americans today”.What form El-Sayed’s book will take"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5219cc71c8cd36f302b8",
+    "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+    "category": "U.S.",
+    "published_at": "2026-12-25T19:20:03Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+        "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T19:20:03Z",
+        "primary": false,
+        "excerpt": "Japan plans to spend 66.3 trillion yen over the next five years to bolster military capabilities against China's growing naval activity."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1843ff891422df8f8910",
+    "title": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
+    "category": "U.S.",
+    "published_at": "2026-12-25T19:08:50Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
+        "url": "https://www.pbs.org/newshour/world/un-renews-african-union-peacekeeping-mission-in-somalia-as-funding-doubts-linger",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T19:08:50Z",
+        "primary": false,
+        "excerpt": "The decision Wednesday comes amid funding uncertainty and planned troop withdrawals that have raised concerns about Somalia's ability to sustain its fight against al-Qaida-linked militants."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0cfc8af153f0818f090f",
+    "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+    "category": "U.S.",
+    "published_at": "2026-12-25T18:53:46Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+        "url": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T18:53:46Z",
+        "primary": false,
+        "excerpt": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3ed8bed9602754841916",
+    "title": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
+    "category": "U.S.",
+    "published_at": "2026-12-25T18:31:16Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
+        "url": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T18:31:16Z",
+        "primary": false,
+        "excerpt": "While he did not directly refer to artificial intelligence in his speech, Charles has made regulating AI one of his priority interests this year."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "66319d769b4e2c593410",
+    "title": "Pope Leo XIV's Christmas message decries suffering of children in Ukraine, Gaza and Sudan",
+    "category": "U.S.",
+    "published_at": "2026-12-25T17:40:50Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "Pope Leo XIV's Christmas message decries suffering of children in Ukraine, Gaza and Sudan",
+        "url": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-25T17:40:50Z",
+        "primary": false,
+        "excerpt": "The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short."
+      },
+      {
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+        "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-25T12:21:37Z",
+        "primary": false,
+        "excerpt": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1fb99adda7bc9f8b99b6",
+    "title": "German voice actors who fear being dubbed out of existence by AI",
+    "category": "Technology",
+    "published_at": "2026-12-26T00:15:05Z",
+    "first_seen_at": "2026-12-26T09:57:41.553279Z",
+    "updated_at": "2026-12-26T09:57:41.553279Z",
+    "sources": [
+      {
+        "title": "German voice actors who fear being dubbed out of existence by AI",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-26T00:15:05Z",
+        "primary": false,
+        "excerpt": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
   }
 ]
