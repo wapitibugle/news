@@ -33261,7 +33261,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5b8c5e3ec85f077c79e7",
@@ -33288,7 +33289,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "847b9fa40f06325c16c4",
@@ -33315,7 +33317,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "295f802d5145df4af77a",
@@ -33333,6 +33336,304 @@
         "published_at": "2026-12-26T15:00:25Z",
         "primary": false,
         "excerpt": "Trump is furious with Orange county for stripping the western actor’s name for an airport. We’ve been here beforeDonald Trump is furious at the Orange county board of supervisors for taking John Wayne’s name off a California regional airport. Decades earlier, another famous Hollywood actor was at the center of an airport-naming controversy, when Republicans in Congress passed legislation renaming Washington National airport for their hero, former president Ronald Reagan.The Orange county supervisors recently cited racist comments that Wayne made in a 1971 Playboy interview, including an especi"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "885947f0bafbe37dd1cd",
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "category": "World",
+    "published_at": "2026-12-26T19:03:59Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-26T19:03:59Z",
+        "primary": false,
+        "excerpt": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d307b798284401115697",
+    "title": "AP sources: European security body breaks leadership stalemate that threatened its monitoring role in Ukraine",
+    "category": "U.S.",
+    "published_at": "2026-12-26T20:25:00Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "AP sources: European security body breaks leadership stalemate that threatened its monitoring role in Ukraine",
+        "url": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-26T20:25:00Z",
+        "primary": false,
+        "excerpt": "The governing council of the Organization for Security and Cooperation in Europe unanimously agreed on the countries to chair the security body for the next four years, diplomats said Saturday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "73ce8d4feaac0eed0819",
+    "title": "Israeli leader warns against 'immediate threat' as latest anti-government protest begins",
+    "category": "U.S.",
+    "published_at": "2026-12-26T20:01:29Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "Israeli leader warns against 'immediate threat' as latest anti-government protest begins",
+        "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-26T20:01:29Z",
+        "primary": false,
+        "excerpt": "The sometimes violent demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Palestinian citizens as an internal threat."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "87a85563c61d8931b543",
+    "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+    "category": "U.S.",
+    "published_at": "2026-12-26T19:14:07Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+        "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-26T19:14:07Z",
+        "primary": false,
+        "excerpt": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e9b1de62ef2e90e9f2b2",
+    "title": "Why your electric bills have gone up so much in recent years",
+    "category": "U.S.",
+    "published_at": "2026-12-26T18:22:32Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "Why your electric bills have gone up so much in recent years",
+        "url": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-26T18:22:32Z",
+        "primary": false,
+        "excerpt": "Average national retail residential electricity prices rose 10.9% from 2024 to 2026, according to the U.S. Energy Information Administration."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cc2d5732fbbe0d6a3af3",
+    "title": "China hopes boosting childcare will address looming demographic crisis",
+    "category": "World",
+    "published_at": "2026-12-26T10:00:18Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "China hopes boosting childcare will address looming demographic crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-26T10:00:18Z",
+        "primary": false,
+        "excerpt": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at riskOn a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on.The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of the type of support China’s government hopes will persuade would-be parents to boost a plummeting birthrate, though such institutions are still fairly rare. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "195039d58c2c27f961c3",
+    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+    "category": "U.S.",
+    "published_at": "2026-12-26T17:13:16Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-26T17:13:16Z",
+        "primary": false,
+        "excerpt": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f352404ccbc806a4cb19",
+    "title": "Perspective: Another year, another chat with the man in the big red suit",
+    "category": "U.S.",
+    "published_at": "2026-12-26T13:00:00Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "Perspective: Another year, another chat with the man in the big red suit",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-26T13:00:00Z",
+        "primary": false,
+        "excerpt": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "740e57f85b99dd1bded1",
+    "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+    "category": "U.S.",
+    "published_at": "2026-12-26T12:38:18Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-26T12:38:18Z",
+        "primary": false,
+        "excerpt": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.)."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f98fbbff60837ffc8593",
+    "title": "Boko Haram attack kills dozens of Chadian soldiers",
+    "category": "U.S.",
+    "published_at": "2026-12-26T11:32:03Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "Boko Haram attack kills dozens of Chadian soldiers",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-26T11:32:03Z",
+        "primary": false,
+        "excerpt": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e31c16d9199527e89ff0",
+    "title": "How one family went from auto shop owners to environmental campaigners",
+    "category": "U.S.",
+    "published_at": "2026-12-26T10:00:00Z",
+    "first_seen_at": "2026-12-26T20:53:16.790782Z",
+    "updated_at": "2026-12-26T20:53:16.790782Z",
+    "sources": [
+      {
+        "title": "How one family went from auto shop owners to environmental campaigners",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-26T10:00:00Z",
+        "primary": false,
+        "excerpt": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law."
       }
     ],
     "tier": "brief",
