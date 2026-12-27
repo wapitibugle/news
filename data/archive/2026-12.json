@@ -34458,7 +34458,7 @@
         "excerpt": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulateThe tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its laissez-faire view on regulation. Plans to carpet the US with trillions of dollars of datacenters were in full swing.“This is the single largest infrastructure buildout in human history. Get involved,” Jensen"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -34486,7 +34486,7 @@
         "excerpt": "From 2026’s future classics such as GTA VI and 007: First Light to family fun with Mario and Rayman – plus some epic quests – here’s all the gaming guaranteed to keep you going till reality bites● The best film and TV to slob out with007 First Light PS5, Xbox Series X/S, PC, Nintendo Switch 2 The first genuinely good Bond game in a long while (and the best since GoldenEye 007 on the N64, for my money), First Light introduces us to a young, rough-around-the-edges Bond, who is plucked from the military to serve in MI6. This thrill-packed action story goes down very easily and really looks the pa"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -34661,7 +34661,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3a769b41a85dc35c5661",
@@ -34688,7 +34689,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5a79da01a20254c4ac8a",
@@ -34715,7 +34717,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2487a6ddc7ef64053bc1",
@@ -34723,11 +34726,20 @@
     "category": "U.S.",
     "published_at": "2026-12-27T13:01:26Z",
     "first_seen_at": "2026-12-27T14:36:36.636186Z",
-    "updated_at": "2026-12-27T14:36:36.636186Z",
+    "updated_at": "2026-12-27T19:46:17.185645Z",
     "sources": [
       {
         "title": "Rep. Jim Hines discusses the possibility of a U.S. invasion of Cuba",
         "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-hines-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-27T13:01:26Z",
+        "primary": false,
+        "excerpt": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion."
+      },
+      {
+        "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
+        "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
         "publisher": "NPR",
         "category": "U.S.",
         "published_at": "2026-12-27T13:01:26Z",
@@ -34742,7 +34754,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f13ba08c5b0f92221fc1",
@@ -34769,7 +34782,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "157cc4da037e5c4cf8cb",
@@ -34796,7 +34810,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7a0470ef2c70e3968b66",
@@ -34814,6 +34829,232 @@
         "published_at": "2026-12-27T13:00:51Z",
         "primary": false,
         "excerpt": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique pathAbout 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively termed by Green-Wood Cemetery as “natural return”.Four years after the practice was legalized by the state of New York, the majestic, neo-gothic, gated, 193-hectare (478-acre) Brooklyn cemetery, resting place to 580,000 people since it was laid in 1838 on rolling hills overlooking New York harbor, announced it was starting wha"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "451b01a7be82b7aa8cd3",
+    "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
+    "category": "Elections",
+    "published_at": "2026-12-27T16:10:01Z",
+    "first_seen_at": "2026-12-27T19:46:17.185645Z",
+    "updated_at": "2026-12-27T19:46:17.185645Z",
+    "sources": [
+      {
+        "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
+        "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-27T16:10:01Z",
+        "primary": false,
+        "excerpt": "Radomir Saicic, a 65-year-old chemistry academic running for the Students List, is seen as the front-runner in the presidential race."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a9d160bfcb3088cddf4d",
+    "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+    "category": "World",
+    "published_at": "2026-12-27T18:18:58Z",
+    "first_seen_at": "2026-12-27T19:46:17.185645Z",
+    "updated_at": "2026-12-27T19:46:17.185645Z",
+    "sources": [
+      {
+        "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+        "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-27T18:18:58Z",
+        "primary": false,
+        "excerpt": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commanderIsrael has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month.Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah faciliti"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "adf6847b87998d6fa53d",
+    "title": "US northeast braces for another powerful winter storm",
+    "category": "U.S.",
+    "published_at": "2026-12-27T17:48:06Z",
+    "first_seen_at": "2026-12-27T19:46:17.185645Z",
+    "updated_at": "2026-12-27T19:46:17.185645Z",
+    "sources": [
+      {
+        "title": "US northeast braces for another powerful winter storm",
+        "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-27T17:48:06Z",
+        "primary": false,
+        "excerpt": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2cf5927b6a4f2af00ec3",
+    "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+    "category": "U.S.",
+    "published_at": "2026-12-27T19:29:30Z",
+    "first_seen_at": "2026-12-27T19:46:17.185645Z",
+    "updated_at": "2026-12-27T19:46:17.185645Z",
+    "sources": [
+      {
+        "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+        "url": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-27T19:29:30Z",
+        "primary": false,
+        "excerpt": "Here is the latest news from the Middle East on Sunday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7f62e23cfc760ea3e353",
+    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "category": "U.S.",
+    "published_at": "2026-12-27T19:08:05Z",
+    "first_seen_at": "2026-12-27T19:46:17.185645Z",
+    "updated_at": "2026-12-27T19:46:17.185645Z",
+    "sources": [
+      {
+        "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+        "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-27T19:08:05Z",
+        "primary": false,
+        "excerpt": "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway."
+      },
+      {
+        "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+        "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-27T19:07:38Z",
+        "primary": false,
+        "excerpt": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4772f168e5160dd2ff00",
+    "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+    "category": "U.S.",
+    "published_at": "2026-12-27T18:20:57Z",
+    "first_seen_at": "2026-12-27T19:46:17.185645Z",
+    "updated_at": "2026-12-27T19:46:17.185645Z",
+    "sources": [
+      {
+        "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+        "url": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-27T18:20:57Z",
+        "primary": false,
+        "excerpt": "The nor'easter, named for its powerful winds that blow from the northeast, was projected Sunday to blanket a region composed of about 60 million people in at least 14 states and Washington D.C., stretching from North Carolina to Maine."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3b4ba5e2e49e0eb174c0",
+    "title": "2026 in environment and climate",
+    "category": "U.S.",
+    "published_at": "2026-12-27T17:47:22Z",
+    "first_seen_at": "2026-12-27T19:46:17.185645Z",
+    "updated_at": "2026-12-27T19:46:17.185645Z",
+    "sources": [
+      {
+        "title": "2026 in environment and climate",
+        "url": "https://www.pbs.org/newshour/science/2026-in-environment-and-climate",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-27T17:47:22Z",
+        "primary": false,
+        "excerpt": "Despite record warming and its consequences, growing renewable energy use and various conservation efforts brought reasons for optimism."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8ecfbf4f318498618264",
+    "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+    "category": "U.S.",
+    "published_at": "2026-12-27T17:19:05Z",
+    "first_seen_at": "2026-12-27T19:46:17.185645Z",
+    "updated_at": "2026-12-27T19:46:17.185645Z",
+    "sources": [
+      {
+        "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+        "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-27T17:19:05Z",
+        "primary": false,
+        "excerpt": "In a statement, the trade bloc known as CARICOM said its leadership was willing to act as an \"interlocutor\" to facilitate a \"constructive diplomatic process\" that would seek to de-escalate tensions."
       }
     ],
     "tier": "brief",
