@@ -35099,7 +35099,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "205ba10eaacf0b55d890",
@@ -35126,7 +35127,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1a2262f520ec1bd47c22",
@@ -35153,7 +35155,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6a01f589085040708813",
@@ -35180,7 +35183,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bb7cea3277bea4edafdb",
@@ -35207,7 +35211,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f8048ff1b94098f9f179",
@@ -35234,7 +35239,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b1e7b7427f5514cfc64c",
@@ -35261,7 +35267,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "66abf089fa6ed3b408c0",
@@ -35288,7 +35295,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1c81e064af9441099ccf",
@@ -35315,7 +35323,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ed3f1ce7a4aef5754a6a",
@@ -35342,7 +35351,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6e458947da2ce73541cd",
@@ -35369,7 +35379,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "46216ceac0217e378216",
@@ -35396,7 +35407,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1d70fb8290ec47cfb936",
@@ -35423,7 +35435,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e716bd5172c31721319a",
@@ -35450,7 +35463,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "53b93c01c722a777cffe",
@@ -35477,7 +35491,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "bb3617bd39618a7ed77d",
@@ -35504,7 +35519,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c0160d355459163f200d",
@@ -35531,7 +35547,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ada8bdaca974608fcd99",
@@ -35558,7 +35575,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "535954eb599b03cc261a",
@@ -35585,7 +35603,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "00702e9545253f6b34c6",
@@ -35612,7 +35631,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3b819f86ca57a760dbce",
@@ -35639,7 +35659,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0ecc45c12bb5cc94491f",
@@ -35668,14 +35689,15 @@
         "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "61679764d5eedca642d1",
@@ -35695,14 +35717,15 @@
         "excerpt": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3d21e879295541939e9a",
@@ -35729,7 +35752,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "35a878c44e46aab3189c",
@@ -35756,7 +35780,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "23003ecea81166bcca0f",
@@ -35783,7 +35808,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "594c9c136cbbc684f7a3",
@@ -35810,7 +35836,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5e07d0f88956196e6caf",
@@ -35837,7 +35864,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "12e891210bd7d62a0b9a",
@@ -35864,7 +35892,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "87b6cf9e6d0fd45c5ed8",
@@ -35891,7 +35920,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3389f4b1f16adbeb4562",
@@ -35918,7 +35948,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5024ca53ba23847d1ff4",
@@ -35945,7 +35976,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4565354e3770e4cc1828",
@@ -35972,7 +36004,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "834e0721c92180515a67",
@@ -35993,6 +36026,412 @@
       }
     ],
     "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "791e19611c71e66771ce",
+    "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+    "category": "World",
+    "published_at": "2026-12-28T17:16:46Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+        "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-28T17:16:46Z",
+        "primary": false,
+        "excerpt": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of forceUS attacks Cuba – live updatesThe leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday.The briefing to US media claimed Vance and Bessent had on 5 December written a letter to the Iranian leadership, delivered through what the US described as multipl"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f3f0041f31ed04c5a671",
+    "title": "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next",
+    "category": "U.S.",
+    "published_at": "2026-12-28T17:27:49Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next",
+        "url": "https://www.pbs.org/newshour/world/awoken-by-the-sounds-of-explosions-of-u-s-attack-cubans-fear-what-will-come-next",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T17:27:49Z",
+        "primary": false,
+        "excerpt": "Some Cubans were defiant in the face of the attacks, while others hoped they might lead to change."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "642d554d55c45daa5ebb",
+    "title": "6 people are hospitalized after a shooting at a Northern California Sikh temple",
+    "category": "U.S.",
+    "published_at": "2026-12-28T17:04:47Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "6 people are hospitalized after a shooting at a Northern California Sikh temple",
+        "url": "https://www.pbs.org/newshour/nation/6-people-are-hospitalized-after-a-shooting-at-a-northern-california-sikh-temple",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T17:04:47Z",
+        "primary": false,
+        "excerpt": "The sheriff's office says hundreds of people were present at the time of the shooting and investigators believe it was a targeted incident."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "492e3f8a1d03a784b7d4",
+    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "category": "U.S.",
+    "published_at": "2026-12-28T16:42:44Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+        "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-28T16:42:44Z",
+        "primary": false,
+        "excerpt": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "453c7d03300e855eb8cb",
+    "title": "Here's why experts say the U.S. attack on Cuba violates international law",
+    "category": "U.S.",
+    "published_at": "2026-12-28T15:51:17Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Here's why experts say the U.S. attack on Cuba violates international law",
+        "url": "https://www.pbs.org/newshour/world/heres-why-experts-say-the-u-s-attack-on-cuba-violates-international-law",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T15:51:17Z",
+        "primary": false,
+        "excerpt": "Critics argue the attack lacks legal justification, as international law permits force only with U.N. approval or in self-defense."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e07e5e39dd24c905ac52",
+    "title": "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
+    "category": "U.S.",
+    "published_at": "2026-12-28T15:15:45Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
+        "url": "https://www.pbs.org/newshour/nation/revelers-flood-miamis-little-havana-neighborhood-to-celebrate-u-s-strikes-on-cuba",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T15:15:45Z",
+        "primary": false,
+        "excerpt": "Many of those celebrating effusively in the Miami streets expressed hope that this U.S. military intervention might mark the beginning of regime change on the island."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "94b08bbc75d367c87831",
+    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+    "category": "U.S.",
+    "published_at": "2026-12-28T15:00:24Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-28T15:00:24Z",
+        "primary": false,
+        "excerpt": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "85d393b0f9c6afeb3938",
+    "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+    "category": "U.S.",
+    "published_at": "2026-12-28T17:17:59Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-28T17:17:59Z",
+        "primary": false,
+        "excerpt": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0b72ca71b14efd8f7443",
+    "title": "Jones has never ‘felt stronger’ about making changes amid wreckage of Cowboys’ season",
+    "category": "U.S.",
+    "published_at": "2026-12-28T17:03:04Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Jones has never ‘felt stronger’ about making changes amid wreckage of Cowboys’ season",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/jones-has-never-felt-stronger-about-making-changes-amid-wreckage-of-cowboys-season",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-28T17:03:04Z",
+        "primary": false,
+        "excerpt": "Dallas owner says changes are coming in offseasonTeam last reached conference championship in 1996Dallas Cowboys owner Jerry Jones vowed that changes are coming to the organization after his team ⁠took a fourth straight loss on Sunday night, falling 30-24 to the Jacksonville Jaguars.The specifics on what those changes could be aren’t ⁠expected to be ⁠announced until after the ​season concludes said Jones, who is also the Cowboys’ general manager. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d44090acad60ca95c564",
+    "title": "Nancy Guthrie’s daughter and son-in-law speaks on missing case for first time: ‘There’s no end in sight’",
+    "category": "U.S.",
+    "published_at": "2026-12-28T16:51:46Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Nancy Guthrie’s daughter and son-in-law speaks on missing case for first time: ‘There’s no end in sight’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-28T16:51:46Z",
+        "primary": false,
+        "excerpt": "Annie Guthrie, 56, and husband Tommaso Cioni, 51, says they’re considering leaving Tuscon due to harassmentThe sister and brother-in-law of TV host Savannah Guthrie have spoken out about their hurt and frustration at being subject to speculation and rumor around the unsolved abduction of Nancy Guthrie, the 84-year-old family matriarch, from her home in Tucson, Arizona, last year.Annie Guthrie, 56, and her husband, Tommaso Cioni, 51, told the New York Times on Sunday that they are considering leaving Tucson because of harassment they have received since Guthrie went missing in February. Continu"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c578ada5450d053c4b75",
+    "title": "Trump claims Cuba posed 'direct threat' to US to justify attacks – video",
+    "category": "U.S.",
+    "published_at": "2026-12-28T16:32:40Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Trump claims Cuba posed 'direct threat' to US to justify attacks – video",
+        "url": "https://www.theguardian.com/world/video/2026/dec/28/trump-claims-cuba-posed-direct-threat-to-us-to-justify-attacks-video",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-28T16:32:40Z",
+        "primary": false,
+        "excerpt": "Donald Trump held a press conference at Mar-a-Lago on 28 December after the US struck military facilities and destroyed offensive drones in Havana. Trump said Cuba posed 'direct threat' to US and threatened Cuba with an 'overwhelming attack' if it retaliates Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7c945e3ea1190f6278ad",
+    "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+    "category": "U.S.",
+    "published_at": "2026-12-28T15:54:02Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-28T15:54:02Z",
+        "primary": false,
+        "excerpt": "People familiar tell the Guardian senior leaders in Congress weren’t notified despite White House claiming they wereUS attacks Cuba – live updatesMultiple Democratic members of the “gang of eight”, the senior leaders in Congress who are typically briefed on the most sensitive intelligence and military operations, say they were not briefed or consulted before Donald Trump’s strikes on Cuba, despite the White House claiming the group had been notified.An administration official told the Wall Street Journal that the “gang of eight” had been notified before the early morning strikes. At a press co"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5debf2668a815a4de748",
+    "title": "Is St Louis a test case for federal oversight of municipal police departments?",
+    "category": "U.S.",
+    "published_at": "2026-12-28T15:00:23Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Is St Louis a test case for federal oversight of municipal police departments?",
+        "url": "https://www.theguardian.com/us-news/2026/dec/28/st-louis-policing-model-cities-initiative",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-28T15:00:23Z",
+        "primary": false,
+        "excerpt": "The city is getting $68m it didn’t ask for from the federal government, to fight crime under terms it didn’t agree toSt Louis is getting $68m it didn’t ask for from the federal government, to fight crime using equipment it doesn’t want, under terms it didn’t agree to.The Department of Justice under the Trump administration launched a contest for cities to split a $300m prize to pay for upscaled enforcement, drones, automated cameras and raises for local cops. The Model Cities Initiative would be inspired, it said, by the surges of federal law enforcement operations in Washington DC and Memphis"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fc5f60069a0b17ff5fb5",
+    "title": "In 2026, AI agents got better at doing tasks? What comes next?",
+    "category": "Science",
+    "published_at": "2026-12-28T16:00:00Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "In 2026, AI agents got better at doing tasks? What comes next?",
+        "url": "https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction",
+        "publisher": "Science News",
+        "category": "Science",
+        "published_at": "2026-12-28T16:00:00Z",
+        "primary": false,
+        "excerpt": "AI agents got better at tackling tasks in 2026, with results ranging from the brilliant to the downright bizarre."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b65df558d79b42ee2db0",
+    "title": "Starry stories to steer by | Letter",
+    "category": "Science",
+    "published_at": "2026-12-28T17:03:45Z",
+    "first_seen_at": "2026-12-28T17:48:03.793392Z",
+    "updated_at": "2026-12-28T17:48:03.793392Z",
+    "sources": [
+      {
+        "title": "Starry stories to steer by | Letter",
+        "url": "https://www.theguardian.com/science/2026/dec/28/starry-stories-to-steer-by",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-28T17:03:45Z",
+        "primary": false,
+        "excerpt": "Dr Aaron Adair writes that we read them best when we ask what their authors were trying to tell usYour editorial on the star of Bethlehem (23 December) is a generous reading of my study, and I’m glad to see Virgil and Matthew in the same paragraph. One clarification: AI did not work out where the star could or could not go. It helped me write computer code, which I checked; the orbits follow the same mechanics that Kepler and Newton gave us. No machine was asked for its opinion of the magi.Those who were hoping for a comet or a conjunction can take heart from history. For most of the past 2,00"
+      }
+    ],
+    "tier": "second",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
