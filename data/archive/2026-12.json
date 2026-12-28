@@ -33758,7 +33758,7 @@
         "excerpt": "Egrets, waxwings and spoonbills have been seen in the North East this year."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -33786,7 +33786,7 @@
         "excerpt": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s westGet our breaking news email, free app or daily news podcastQueenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for next week.Meteorologist Jonathan How said a tropical low developing off the Cape York peninsula was expected to form a tropical cyclone later on Sunday. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -33814,7 +33814,7 @@
         "excerpt": "Many UK adults spend more than four hours online a day - should we do something else with that time?"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -35073,5 +35073,932 @@
     "context": "",
     "scientific_assessment": "",
     "editorial_excluded": false
+  },
+  {
+    "id": "af8fc51a66e73f7a7509",
+    "title": "Starwatch: Jupiter and Mars flank bright star Regulus",
+    "category": "Science",
+    "published_at": "2026-12-28T06:00:14Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Starwatch: Jupiter and Mars flank bright star Regulus",
+        "url": "https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-28T06:00:14Z",
+        "primary": false,
+        "excerpt": "star in Leo constellation offers useful reference point for tracking movements of the two planetsTrack down two bright planets with a brilliant star in between this week. The planets are Jupiter and Mars, and the star is Regulus in Leo, the lion. The chart shows the view looking south from London at 4am local time on 29 December, but the view will be largely unchanged all week.Start with Jupiter, the brightest of the trio. Look to its left for Regulus, then continue in the same direction to find Mars. The planet’s orange tint is easy to pick out against the blue-white light of Regulus. The sta"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "205ba10eaacf0b55d890",
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "category": "World",
+    "published_at": "2026-12-28T04:52:41Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-28T04:52:41Z",
+        "primary": false,
+        "excerpt": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1a2262f520ec1bd47c22",
+    "title": "The 10 most anticipated video games of 2027",
+    "category": "Technology",
+    "published_at": "2026-12-28T06:00:12Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "The 10 most anticipated video games of 2027",
+        "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-28T06:00:12Z",
+        "primary": false,
+        "excerpt": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon• More from the 2027 culture previewFrom the makers of the Yakuza/Like a Dragon series of beautifully produced crime-drama games, Stranger Than Heaven follows a Japanese-American orphan across 50 years and five Japanese cities, beginning in 1915. A lavish depiction of a life of crime in a long-gone era – featuring a somewhat uncomfortable posthumous cameo from Tupac Shakur. • 15 January Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6a01f589085040708813",
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "category": "Technology",
+    "published_at": "2026-12-28T03:37:58Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-28T03:37:58Z",
+        "primary": false,
+        "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bb7cea3277bea4edafdb",
+    "title": "What are the Trump administration's goals with Cuba?",
+    "category": "U.S.",
+    "published_at": "2026-12-27T22:01:22Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "What are the Trump administration's goals with Cuba?",
+        "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-27T22:01:22Z",
+        "primary": false,
+        "excerpt": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f8048ff1b94098f9f179",
+    "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+    "category": "U.S.",
+    "published_at": "2026-12-27T22:11:32Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+        "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-27T22:11:32Z",
+        "primary": false,
+        "excerpt": "The measure had passed Congress unanimously, spurred by bipartisan anger over the Nvidia scandal and the Trump administration's handling of the chipmaker's technology making its way into China."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b1e7b7427f5514cfc64c",
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "category": "World",
+    "published_at": "2026-12-27T23:05:52Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-27T23:05:52Z",
+        "primary": false,
+        "excerpt": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "66abf089fa6ed3b408c0",
+    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "category": "U.S.",
+    "published_at": "2026-12-27T21:12:10Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+        "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-27T21:12:10Z",
+        "primary": false,
+        "excerpt": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1c81e064af9441099ccf",
+    "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
+    "category": "U.S.",
+    "published_at": "2026-12-27T21:07:27Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
+        "url": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-27T21:07:27Z",
+        "primary": false,
+        "excerpt": "The El Niño weather pattern has unleashed heavy rains in Ecuador and Peru in December that have led to landslides and floods in several cities."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ed3f1ce7a4aef5754a6a",
+    "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+    "category": "U.S.",
+    "published_at": "2026-12-28T00:39:46Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-28T00:39:46Z",
+        "primary": false,
+        "excerpt": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for USDonald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become law.“I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,” the US president wrote in a lengthy statement on his social media platform. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6e458947da2ce73541cd",
+    "title": "Trump targets Somali remittances in new national security move",
+    "category": "U.S.",
+    "published_at": "2026-12-27T20:01:16Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Trump targets Somali remittances in new national security move",
+        "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-27T20:01:16Z",
+        "primary": false,
+        "excerpt": "Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily halted by a judge."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "46216ceac0217e378216",
+    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "category": "U.S.",
+    "published_at": "2026-12-27T14:56:47Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+        "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-27T14:56:47Z",
+        "primary": false,
+        "excerpt": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1d70fb8290ec47cfb936",
+    "title": "Trump says he plans to ban US cash transfers to Somalia",
+    "category": "U.S.",
+    "published_at": "2026-12-27T21:44:15Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Trump says he plans to ban US cash transfers to Somalia",
+        "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-27T21:44:15Z",
+        "primary": false,
+        "excerpt": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e716bd5172c31721319a",
+    "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+    "category": "U.S.",
+    "published_at": "2026-12-27T19:29:13Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-27T19:29:13Z",
+        "primary": false,
+        "excerpt": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid policeMinnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man during a road rage confrontation days before Christmas – along with the suspect’s mother, who is accused of illicitly helping him avoid authorities for a time.Richard Earl Leary faces a count of second-degree murder in the killing of Oliver Veiths, which – as authorities say – is another case in the US highlighting a trend in which someone is wounded or killed in a road-rage shooti"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "53b93c01c722a777cffe",
+    "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+    "category": "U.S.",
+    "published_at": "2026-12-27T16:42:46Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+        "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-27T16:42:46Z",
+        "primary": false,
+        "excerpt": "Both Russia and Ukraine have increasingly relied on long-range aerial strikes as movement along the front line has stagnated."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bb3617bd39618a7ed77d",
+    "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+    "category": "U.S.",
+    "published_at": "2026-12-27T10:01:00Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+        "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-27T10:01:00Z",
+        "primary": false,
+        "excerpt": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c0160d355459163f200d",
+    "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+    "category": "U.S.",
+    "published_at": "2026-12-27T18:46:12Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-27T18:46:12Z",
+        "primary": false,
+        "excerpt": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her bodyColorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a 75-year-old man as the suspect in the case two days before Christmas, according to authorities.William Lewis was arrested in the slaying of Marilee Burt, 15, after his DNA purportedly matched evidence recovered from her body – a technique that for years has been gaining prominence among law enforcement officials seeking to identify suspects in decades-old cases which could not imme"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ada8bdaca974608fcd99",
+    "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+    "category": "U.S.",
+    "published_at": "2026-12-27T10:00:00Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+        "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-27T10:00:00Z",
+        "primary": false,
+        "excerpt": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "535954eb599b03cc261a",
+    "title": "Gunshots at one of the biggest US malls prompts large police response",
+    "category": "U.S.",
+    "published_at": "2026-12-27T17:14:56Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Gunshots at one of the biggest US malls prompts large police response",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-27T17:14:56Z",
+        "primary": false,
+        "excerpt": "No injuries were reported after shots were fired at the American Dream Mall in New Jersey on SaturdayVisitors to one of the US’s largest and most unusual malls got a scare when shots fired over the weekend prompted a large police response that by Sunday morning had not resulted in arrests.The sound of gunshots late on Saturday sent customers scurrying and seeking cover at the American Dream Mall in East Rutherford, New Jersey, which boasts on its website of having “North America’s largest indoor water park” and is one of several malls nationwide to have become tourist attractions. Continue rea"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "00702e9545253f6b34c6",
+    "title": "The president is now in charge of picking the head of the Copyright Office",
+    "category": "U.S.",
+    "published_at": "2026-12-27T10:00:00Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "The president is now in charge of picking the head of the Copyright Office",
+        "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-27T10:00:00Z",
+        "primary": false,
+        "excerpt": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3b819f86ca57a760dbce",
+    "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
+    "category": "U.S.",
+    "published_at": "2026-12-27T16:55:38Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-27T16:55:38Z",
+        "primary": false,
+        "excerpt": "‘I want to understand what’s going on,’ Gretchen Whitmer said in an interview when talking about 2020 kidnap plotGretchen Whitmer, Michigan’s outgoing governor, said she would like meet the men who plotted to kidnap her in 2020 – but the Democrat has been advised not to do so until the appeals process of the rightwing militia members convicted at trial is completed.“Eventually I would,” Whitmer told CNN in an interview on Sunday. “I’m interested in understanding the state of the country where a dozen people came together and plotted a kidnapping and murder. I want to understand what’s going on"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0ecc45c12bb5cc94491f",
+    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+    "category": "Science",
+    "published_at": "2026-12-27T21:44:10Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+        "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-27T21:44:10Z",
+        "primary": false,
+        "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
+      },
+      {
+        "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+        "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-27T19:07:14Z",
+        "primary": false,
+        "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "61679764d5eedca642d1",
+    "title": "Indian courts have more than 50 million pending cases - can AI help?",
+    "category": "Technology",
+    "published_at": "2026-12-28T00:20:31Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Indian courts have more than 50 million pending cases - can AI help?",
+        "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-28T00:20:31Z",
+        "primary": false,
+        "excerpt": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3d21e879295541939e9a",
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "category": "Science",
+    "published_at": "2026-12-27T13:34:38Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+        "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-27T13:34:38Z",
+        "primary": false,
+        "excerpt": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "35a878c44e46aab3189c",
+    "title": "US family killed in crash while driving wrongfully accused son home from jail",
+    "category": "World",
+    "published_at": "2026-12-27T22:50:23Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "US family killed in crash while driving wrongfully accused son home from jail",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-27T22:50:23Z",
+        "primary": false,
+        "excerpt": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their carA community in Brooklyn, New York, is mourning the loss of four family members who were killed in car crash after picking up a son who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New York detention center.Jordy Lopez, 26, had been arrested by US marshals at his Brooklyn home last week on allegations he had raped an underage girl in Lewis county, New York, which is about 300 miles (480km) north of his home. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "23003ecea81166bcca0f",
+    "title": "The sky's the limit - what can you do with a school that cost £1?",
+    "category": "Science",
+    "published_at": "2026-12-27T09:22:35Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "The sky's the limit - what can you do with a school that cost £1?",
+        "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-27T09:22:35Z",
+        "primary": false,
+        "excerpt": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "594c9c136cbbc684f7a3",
+    "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+    "category": "World",
+    "published_at": "2026-12-27T21:47:29Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+        "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-27T21:47:29Z",
+        "primary": false,
+        "excerpt": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with FoxDonald Trump reportedly cast Cuba’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.”Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US president alleged, during a 20-minute conversation, that Cuba is building more drones and missiles and said that he is not happy about it. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5e07d0f88956196e6caf",
+    "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+    "category": "Technology",
+    "published_at": "2026-12-27T14:00:53Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+        "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-27T14:00:53Z",
+        "primary": false,
+        "excerpt": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternativeFor years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it.The forward march of technology is unstoppable, we have long understood, as though the cotton gin and silicon chips and Pokémon Go were formed spontaneously according to the laws of nature. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "12e891210bd7d62a0b9a",
+    "title": "New Manx scheme could pay landowners to help nature",
+    "category": "Science",
+    "published_at": "2026-12-27T07:17:44Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "New Manx scheme could pay landowners to help nature",
+        "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-27T07:17:44Z",
+        "primary": false,
+        "excerpt": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "87b6cf9e6d0fd45c5ed8",
+    "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+    "category": "World",
+    "published_at": "2026-12-27T20:55:45Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-27T20:55:45Z",
+        "primary": false,
+        "excerpt": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the yearA ferocious US east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or commuting in the year’s final week, marking another milestone in a month that spilled heavy rain on to many coastal communities in the nation’s eastern and western perimeters.The nor’easter, named for its powerful winds that blow from the north-east, was projected on Sunday to blanket a region composed of about 60 million people in at least 14 states and Washington DC, "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3389f4b1f16adbeb4562",
+    "title": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
+    "category": "Technology",
+    "published_at": "2026-12-27T10:00:49Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
+        "url": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-27T10:00:49Z",
+        "primary": false,
+        "excerpt": "An affordable, compact and capable model that’s the perfect first step towards manual espresso obsession• The best espresso machines for your home, testedStilosa is Italian for stylish or elegant – so it’s strange that looks are the De’Longhi Stilosa’s weakest aspect. Instead, this unassuming coffee machine is more focused on brewing a delightful espresso, flat white or cappuccino. Costing about £100 at the time of writing – and frequently available at sale prices – it’s by far the best budget espresso machine I’ve reviewed.A note for those shopping around: there are different versions of the "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5024ca53ba23847d1ff4",
+    "title": "Beavers and their baby create new wetland habitat",
+    "category": "Science",
+    "published_at": "2026-12-27T07:14:48Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Beavers and their baby create new wetland habitat",
+        "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-27T07:14:48Z",
+        "primary": false,
+        "excerpt": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4565354e3770e4cc1828",
+    "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+    "category": "World",
+    "published_at": "2026-12-27T20:34:30Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-27T20:34:30Z",
+        "primary": false,
+        "excerpt": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midtermsDonald Trump’s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility while suggesting the power of the president’s political endorsement no longer carries the weight it once did.Speaking with perhaps unexpected candor about his father on the Charlie Kirk Show podcast, named after the Trump ally who was assassinated in September 2025, Donald Trump Jr offered a candid assessm"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "834e0721c92180515a67",
+    "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+    "category": "Technology",
+    "published_at": "2026-12-27T10:00:48Z",
+    "first_seen_at": "2026-12-28T06:30:53.860186Z",
+    "updated_at": "2026-12-28T06:30:53.860186Z",
+    "sources": [
+      {
+        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-27T10:00:48Z",
+        "primary": false,
+        "excerpt": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to dateIn some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There have been heaps of masterful, under-seen examples of the genre in the 2020s alone: I’ve loved Paul B Preciado’s bewitching documentary-essay Orlando, A Political Biography, the cruisey and poetic A Prince and the Québécois drag romance Solo. Occasionally a bigger distributor will pick up an arthouse gem and help it to find the audience it deserves, "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
   }
 ]
