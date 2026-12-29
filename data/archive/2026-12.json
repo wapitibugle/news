@@ -36060,7 +36060,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f3f0041f31ed04c5a671",
@@ -36087,7 +36088,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "642d554d55c45daa5ebb",
@@ -36114,7 +36116,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "492e3f8a1d03a784b7d4",
@@ -36141,7 +36144,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "453c7d03300e855eb8cb",
@@ -36168,7 +36172,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e07e5e39dd24c905ac52",
@@ -36195,7 +36200,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "94b08bbc75d367c87831",
@@ -36222,7 +36228,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "85d393b0f9c6afeb3938",
@@ -36249,7 +36256,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0b72ca71b14efd8f7443",
@@ -36276,7 +36284,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d44090acad60ca95c564",
@@ -36303,7 +36312,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c578ada5450d053c4b75",
@@ -36330,7 +36340,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7c945e3ea1190f6278ad",
@@ -36357,7 +36368,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5debf2668a815a4de748",
@@ -36384,7 +36396,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fc5f60069a0b17ff5fb5",
@@ -36411,7 +36424,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b65df558d79b42ee2db0",
@@ -36432,6 +36446,34 @@
       }
     ],
     "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "3d24e874e0afed8ee1d4",
+    "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+    "category": "Elections",
+    "published_at": "2026-12-28T20:36:21Z",
+    "first_seen_at": "2026-12-29T01:53:36.490630Z",
+    "updated_at": "2026-12-29T01:53:36.490630Z",
+    "sources": [
+      {
+        "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+        "url": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-28T20:36:21Z",
+        "primary": false,
+        "excerpt": "Early official results on Monday confirmed a sweeping victory of chemistry academic Radomir Saicic in a weekend presidential election in Serbia, reasserting the dominance of a student movement, two months after it toppled the government of former strongman Aleksandar Vucic."
+      }
+    ],
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
