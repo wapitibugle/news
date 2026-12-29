@@ -35092,7 +35092,7 @@
         "excerpt": "star in Leo constellation offers useful reference point for tracking movements of the two planetsTrack down two bright planets with a brilliant star in between this week. The planets are Jupiter and Mars, and the star is Regulus in Leo, the lion. The chart shows the view looking south from London at 4am local time on 29 December, but the view will be largely unchanged all week.Start with Jupiter, the brightest of the trio. Look to its left for Regulus, then continue in the same direction to find Mars. The planet’s orange tint is easy to pick out against the blue-white light of Regulus. The sta"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -35148,7 +35148,7 @@
         "excerpt": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon• More from the 2027 culture previewFrom the makers of the Yakuza/Like a Dragon series of beautifully produced crime-drama games, Stranger Than Heaven follows a Japanese-American orphan across 50 years and five Japanese cities, beginning in 1915. A lavish depiction of a life of crime in a long-gone era – featuring a somewhat uncomfortable posthumous cameo from Tupac Shakur. • 15 January Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -35176,7 +35176,7 @@
         "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -36471,6 +36471,961 @@
         "published_at": "2026-12-28T20:36:21Z",
         "primary": false,
         "excerpt": "Early official results on Monday confirmed a sweeping victory of chemistry academic Radomir Saicic in a weekend presidential election in Serbia, reasserting the dominance of a student movement, two months after it toppled the government of former strongman Aleksandar Vucic."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "de467ce0e5db0dbcc1b9",
+    "title": "CCTV captures moment of US strike on Cuban shipyard – video",
+    "category": "U.S.",
+    "published_at": "2026-12-29T09:29:57Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "CCTV captures moment of US strike on Cuban shipyard – video",
+        "url": "https://www.theguardian.com/world/video/2026/dec/29/cctv-captures-moment-of-us-strike-on-cuban-shipyard-video",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-29T09:29:57Z",
+        "primary": false,
+        "excerpt": "CCTV footage from a gym near the port of Havana captured the sound of explosions and flashing light on Monday. Shortly before 3am, Washington launched a series of strikes on the Cuban port, claiming the country's communist government had begun developing weapons that threatened the US. The Cuban president, Miguel Díaz-Canel, vowed to never surrender despite the prospect of more US attacksCuba says ‘nobody here surrenders’ as Trump threatens further attacks – liveWhat next for Cuba’s government and could Trump’s attack backfire? What you need to know Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fed5cbc3fe3df33d524c",
+    "title": "Watch: People elated and dancing in Miami's Little Havana",
+    "category": "U.S.",
+    "published_at": "2026-12-29T08:06:39Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Watch: People elated and dancing in Miami's Little Havana",
+        "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-29T08:06:39Z",
+        "primary": false,
+        "excerpt": "BBC correspondent Samira Hussain reported from Miami's Little Havana as people celebrated the US launching strikes on Cuba."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "360a32cc8057b5fbdeec",
+    "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+    "category": "U.S.",
+    "published_at": "2026-12-29T06:57:28Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-29T06:57:28Z",
+        "primary": false,
+        "excerpt": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b34702655012ac917121",
+    "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+    "category": "World",
+    "published_at": "2026-12-29T09:05:45Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-29T09:05:45Z",
+        "primary": false,
+        "excerpt": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’US attacks Cuba – live updatesEd Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen evidence to “justify this military action in terms of international law”.The foreign secretary’s statement is far stronger than the UK’s previous position, which expressed “concern” and said it was “vital to uphold international law”. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "32a4f6a9d927370f277f",
+    "title": "Wildlife shelter to honour farmer",
+    "category": "Science",
+    "published_at": "2026-12-29T08:11:52Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Wildlife shelter to honour farmer",
+        "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-29T08:11:52Z",
+        "primary": false,
+        "excerpt": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a82cf93f6ce7d77421af",
+    "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+    "category": "World",
+    "published_at": "2026-12-29T08:19:45Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-29T08:19:45Z",
+        "primary": false,
+        "excerpt": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US actionGet our breaking news email, free app or daily news podcastAs in cities around the globe, Australia hosted rallies across the country in support of Cuba after the US launched military strikes against the Caribbean nation.More than 200 people gathered outside Sydney town hall on Tuesday evening for a snap rally calling for an end to US military action and its long-running economic blockade against Cuba. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9aab87ae12fc35d83376",
+    "title": "'Fireball' meteor shower to end the year and start 2027",
+    "category": "Science",
+    "published_at": "2026-12-29T07:06:39Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "'Fireball' meteor shower to end the year and start 2027",
+        "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-29T07:06:39Z",
+        "primary": false,
+        "excerpt": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January."
+      },
+      {
+        "title": "'Fireball' meteor shower to end the year and start 2027",
+        "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-28T14:16:14Z",
+        "primary": false,
+        "excerpt": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f46717614e4e8b893d1e",
+    "title": "Cushendun teenager joins project to save hometown coastline",
+    "category": "Science",
+    "published_at": "2026-12-29T06:58:34Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Cushendun teenager joins project to save hometown coastline",
+        "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-29T06:58:34Z",
+        "primary": false,
+        "excerpt": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "72247caf1e3a43a12e33",
+    "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
+    "category": "U.S.",
+    "published_at": "2026-12-28T10:00:00Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
+        "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-28T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "370de22105cdd8566a38",
+    "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+    "category": "World",
+    "published_at": "2026-12-28T09:49:18Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-28T09:49:18Z",
+        "primary": false,
+        "excerpt": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "dbfd5a5f54ff35d4f68a",
+    "title": "Ukraine on track to connect most renewable energy in almost five years",
+    "category": "World",
+    "published_at": "2026-12-29T06:00:42Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Ukraine on track to connect most renewable energy in almost five years",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-29T06:00:42Z",
+        "primary": false,
+        "excerpt": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homesUkraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures.The war-torn country is expected to add enough new wind and solar projects to power the equivalent of almost 2m Ukrainian homes this year as it races to replace the energy infrastructure destroyed by Russian strikes. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "84267903f0b37d2fd4b1",
+    "title": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+    "category": "U.S.",
+    "published_at": "2026-12-28T23:55:12Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+        "url": "https://www.pbs.org/newshour/show/trump-defends-cuba-strikes-but-critics-question-evidence-of-weapons-threat",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T23:55:12Z",
+        "primary": false,
+        "excerpt": "President Trump ordered airstrikes on military facilities in Cuba to destroy what he called a \"direct threat\" to U.S. national security. The president said the Cuban government was stockpiling offensive drones and torpedoes, but offered little evidence of the alleged threat. Special correspondent John Yang reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cced1adc806819f810c7",
+    "title": "Putin admits Russian cruise missile entered Finnish airspace",
+    "category": "World",
+    "published_at": "2026-12-28T20:03:17Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Putin admits Russian cruise missile entered Finnish airspace",
+        "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-28T20:03:17Z",
+        "primary": false,
+        "excerpt": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "936a110b6a92c8c0b3e8",
+    "title": "Cuba experts weigh in on U.S. strikes and island's future",
+    "category": "U.S.",
+    "published_at": "2026-12-28T23:50:27Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Cuba experts weigh in on U.S. strikes and island's future",
+        "url": "https://www.pbs.org/newshour/show/cuba-experts-weigh-in-on-u-s-strikes-and-islands-future",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T23:50:27Z",
+        "primary": false,
+        "excerpt": "To discuss America's strike on Cuba, William Brangham spoke with Ricardo Zúñiga and Orlando Gutiérrez-Boronat. Zúñiga had a 30-year career in the State Department and is a founding partner at Dinámica Americas. Gutiérrez-Boronat was born in Cuba and is co-founder and spokesperson for the Cuban Democratic Directorate, a nonprofit that supports civic resistance, human rights and democracy in Cuba."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2d575578001f50ec28e8",
+    "title": "London has had biggest exodus of residents among global capitals, says OECD",
+    "category": "World",
+    "published_at": "2026-12-28T19:39:02Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-28T19:39:02Z",
+        "primary": false,
+        "excerpt": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UKLondon has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found.There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s housing costs outweighed the benefits of its higher average income. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d32ad69be17a0e6c7e4c",
+    "title": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions",
+    "category": "U.S.",
+    "published_at": "2026-12-28T11:00:00Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions",
+        "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-28T11:00:00Z",
+        "primary": false,
+        "excerpt": "The post David Ortiz Claims He Was a Victim in Partnership That Made Him Millions appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "08b730c832cbd6346d33",
+    "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+    "category": "U.S.",
+    "published_at": "2026-12-29T06:29:50Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+        "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-29T06:29:50Z",
+        "primary": false,
+        "excerpt": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9a178e5a8d31a8c83316",
+    "title": "News Wrap: Powerful nor'easter batters East Coast",
+    "category": "U.S.",
+    "published_at": "2026-12-28T23:45:12Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "News Wrap: Powerful nor'easter batters East Coast",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-powerful-noreaster-batters-east-coast",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T23:45:12Z",
+        "primary": false,
+        "excerpt": "In our news wrap Monday, a powerful nor'easter is dumping heavy rain across the East Coast and blanketing parts of the Appalachians in snow, one person has died following a weekend shooting at a Sikh temple in Northern California and Prime Minister Gadi Eisenkot says his government will respond with a \"firm hand\" following a third consecutive weekend of violent protests in Israel."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "733edbdbdaa712d7c294",
+    "title": "Several dead as powerful storm hits East Coast with rain and snow",
+    "category": "U.S.",
+    "published_at": "2026-12-29T06:16:19Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Several dead as powerful storm hits East Coast with rain and snow",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-29T06:16:19Z",
+        "primary": false,
+        "excerpt": "At least three people were killed Monday in a powerful storm that barreled through the East Coast, knocking down trees and power lines. Meanwhile, the next potent storm system was forecast to arrive Tuesday in Northern California."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "de26bd77f8c1cf48c90e",
+    "title": "Two years after Assad's fall, the push to rebuild Syria and bring people home",
+    "category": "U.S.",
+    "published_at": "2026-12-28T23:40:54Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Two years after Assad's fall, the push to rebuild Syria and bring people home",
+        "url": "https://www.pbs.org/newshour/show/two-years-after-assads-fall-the-push-to-rebuild-syria-and-bring-people-home",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T23:40:54Z",
+        "primary": false,
+        "excerpt": "Two years after his ouster, Syrian dictator Bashar al-Assad now lives in exile in Russia. Millions of Syrians have also returned home after the nearly decade-and-a-half-long civil war. Amna Nawaz spoke recently with Kevin Allen, a top UN official there who's trying to help their return."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "76c367c5b06b202083b7",
+    "title": "Meet the first Hmong American elected to statewide office in the U.S.",
+    "category": "U.S.",
+    "published_at": "2026-12-29T00:45:06Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Meet the first Hmong American elected to statewide office in the U.S.",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-29T00:45:06Z",
+        "primary": false,
+        "excerpt": "Wisconsin's new state treasurer is the children of Hmong refugees who has quickly risen to manage billions of dollars in the state's trust funds."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d2ef20c5df5fa044f1af",
+    "title": "Meet the new class of military veterans bringing their experience to Congress",
+    "category": "U.S.",
+    "published_at": "2026-12-28T23:35:40Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Meet the new class of military veterans bringing their experience to Congress",
+        "url": "https://www.pbs.org/newshour/show/meet-the-new-class-of-military-veterans-bringing-their-experience-to-congress",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T23:35:40Z",
+        "primary": false,
+        "excerpt": "Congress left Washington last week, and for the first time in 65 years, they did so without passing the annual defense policy bill known as the National Defense Authorization Act. The unfinished business falls to the next Congress, where a new class of military veterans will report for duty. Lisa Desjardins explores how their prior service will shape the way they legislate."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "19ebd83096c49dd6a266",
+    "title": "The world reacts to US strikes on Cuba – video",
+    "category": "U.S.",
+    "published_at": "2026-12-29T05:35:03Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "The world reacts to US strikes on Cuba – video",
+        "url": "https://www.theguardian.com/world/video/2026/dec/29/the-world-reacts-to-us-strikes-on-cuba-video",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-29T05:35:03Z",
+        "primary": false,
+        "excerpt": "In Havana, thousands of Cubans took to the streets to denounce Monday's US strike on a military facility and vow to resist any further military action by Washington. Demonstrators rallied behind Cuban president Miguel Díaz-Canel, who led the march and told a crowd outside the US embassy that Cuba would not submit to 'coercion or intimidation'. Protests also took place across several European cities, while celebrations erupted in Miami, where Cuban exiles and other demonstrators waved Cuban and US flags, calling for freedom on the island following the US military strikesUS 'may go all the way',"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5abdb1fab87c3a1fce29",
+    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+    "category": "U.S.",
+    "published_at": "2026-12-29T02:51:30Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+        "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-29T02:51:30Z",
+        "primary": false,
+        "excerpt": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d4fa2080e25bf3ed060a",
+    "title": "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
+    "category": "U.S.",
+    "published_at": "2026-12-28T23:30:39Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
+        "url": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-cuba-strikes-and-trumps-foreign-policy-focus",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T23:30:39Z",
+        "primary": false,
+        "excerpt": "NPR's Tamara Keith and Amy Walter of the Cook Political Report with Amy Walter join William Brangham to discuss the latest political news, including President Trump's strikes on Cuba, Trump's focus on foreign affairs as voters are worried about domestic issues and Democrats preparing to take control of Congress."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "59e62c57aa9c7e12199e",
+    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+    "category": "U.S.",
+    "published_at": "2026-12-28T23:12:47Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-28T23:12:47Z",
+        "primary": false,
+        "excerpt": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1cf43c937134b375155d",
+    "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+    "category": "U.S.",
+    "published_at": "2026-12-29T05:00:40Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-29T05:00:40Z",
+        "primary": false,
+        "excerpt": "There were plenty of brilliant moments in sports this year. But there were also signs of a nation that increasingly sees other nations as puppets, or the enemyNothing over the previous 12 months dispelled the fact that professional sports takes place in the century of the billionaire. After a three-decade absence, the World Cup made its return to North America suffocated by complaints of unaffordability, and allegations of Fifa corruption. Major League Baseball owners shut the game down over a still unresolved ultimatum – a salary cap or no Opening Day. The multibillion-dollar sports betting c"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "30cc53c70f52e6722f81",
+    "title": "Wheelchair users fight for the right to repair their devices",
+    "category": "U.S.",
+    "published_at": "2026-12-28T23:25:56Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Wheelchair users fight for the right to repair their devices",
+        "url": "https://www.pbs.org/newshour/show/wheelchair-users-fight-for-the-right-to-repair-their-devices",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T23:25:56Z",
+        "primary": false,
+        "excerpt": "Rapid advances in technology have changed our lives in many ways, but the increased use of microchips and software is making repairs more difficult and expensive. That's especially true for critical devices like powered wheelchairs. For our Disability Reframed series, Judy Woodruff reports on how users are pushing back."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3801572174e887b5eb8f",
+    "title": "Trump made his case for Cuba strikes in press conference",
+    "category": "U.S.",
+    "published_at": "2026-12-28T22:23:02Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Trump made his case for Cuba strikes in press conference",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-28T22:23:02Z",
+        "primary": false,
+        "excerpt": "In a press conference on Monday, President Trump said that Cuba's weapons arsenal made it an imminent threat, despite lawmakers' arguments to the contrary."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9e075c7680161972ba98",
+    "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
+    "category": "U.S.",
+    "published_at": "2026-12-28T14:45:48Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
+        "url": "https://www.bbc.co.uk/news/videos/cjg44596rw00o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-28T14:45:48Z",
+        "primary": false,
+        "excerpt": "Crowds gathered overnight in Miami's Little Havana neighbourhood."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c6f7ae53ea2289772cd7",
+    "title": "Jahmyr Gibbs scores twice as Lions hold off Giants to book NFC North showdown",
+    "category": "U.S.",
+    "published_at": "2026-12-29T04:43:08Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Jahmyr Gibbs scores twice as Lions hold off Giants to book NFC North showdown",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-29T04:43:08Z",
+        "primary": false,
+        "excerpt": "Detroit win 17-10 at home for fourth straight victoryLions face Bears on Sunday with first place at stakeGiants’ division lead cut to one game over WashingtonJahmyr Gibbs ran for 94 yards and scored two touchdowns, helping the Detroit Lions build a lead that was large enough for them to hold on for a 17-10 win over the New York Giants on Monday night.The Giants trailed 14-0 at half-time and gave themselves a chance to come back, forcing Detroit to punt late in the game. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "930b2e9d3b21ca5a11df",
+    "title": "Why electric ferries could be the next wave of clean transportation",
+    "category": "U.S.",
+    "published_at": "2026-12-28T23:20:57Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Why electric ferries could be the next wave of clean transportation",
+        "url": "https://www.pbs.org/newshour/show/why-electric-ferries-could-be-the-next-wave-of-clean-transportation",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T23:20:57Z",
+        "primary": false,
+        "excerpt": "Electric vehicles are now a familiar sight on America's roads. But on the water, most boats still run on diesel. But now, advances in battery technology are opening the door to all kinds of electric boats that help cut down on planet-warming pollution. Special correspondent Ben Tracy with Climate Central takes us aboard this new wave of clean transit."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5b65c79ba1e52264b9ae",
+    "title": "Cuba vows defiance after U.S. military strikes",
+    "category": "U.S.",
+    "published_at": "2026-12-28T21:59:07Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "Cuba vows defiance after U.S. military strikes",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-28T21:59:07Z",
+        "primary": false,
+        "excerpt": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "731b90088ed5efc4b047",
+    "title": "One person killed and others injured in California Sikh temple shooting",
+    "category": "U.S.",
+    "published_at": "2026-12-29T00:34:30Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "One person killed and others injured in California Sikh temple shooting",
+        "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-29T00:34:30Z",
+        "primary": false,
+        "excerpt": "Police say one suspect arrested after shooting at busy temple in French Camp on SundayA shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities said.The shooting was reported at the temple, also known as a gurdwara, in French Camp, an incorporated community 25 miles north of Modesto, shortly after 5pm on Sunday, the San Joaquin county sheriff’s office said. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "afe0df369208dc7af631",
+    "title": "What to know about how new U.S. chip export controls may affect China and the world",
+    "category": "U.S.",
+    "published_at": "2026-12-28T22:56:48Z",
+    "first_seen_at": "2026-12-29T09:35:12.009510Z",
+    "updated_at": "2026-12-29T09:35:12.009510Z",
+    "sources": [
+      {
+        "title": "What to know about how new U.S. chip export controls may affect China and the world",
+        "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-28T22:56:48Z",
+        "primary": false,
+        "excerpt": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though President Donald Trump did not sign the legislation."
       }
     ],
     "tier": "brief",
