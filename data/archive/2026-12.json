@@ -37497,7 +37497,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9c8baa8f583964d3e378",
@@ -37524,7 +37525,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5cedb7b65d82018bf32c",
@@ -37551,7 +37553,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "71febc303c41dad98c00",
@@ -37569,6 +37572,277 @@
         "published_at": "2026-12-29T16:58:14Z",
         "primary": false,
         "excerpt": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 DecemberMore than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December.The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "aabe90a8dc036798681c",
+    "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+    "category": "World",
+    "published_at": "2026-12-29T21:59:52Z",
+    "first_seen_at": "2026-12-29T23:37:38.355676Z",
+    "updated_at": "2026-12-29T23:37:38.355676Z",
+    "sources": [
+      {
+        "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-29T21:59:52Z",
+        "primary": false,
+        "excerpt": "President rebuked over service giving firms access to market-moving information sooner than general publicDonald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said Tuesday.In a written ruling, Judge J Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the “evils inherent in allowing government to create a monopoly over the dissemination of public information in any form”. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b9ab2c5517a78d5e4909",
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "category": "World",
+    "published_at": "2026-12-29T20:40:58Z",
+    "first_seen_at": "2026-12-29T23:37:38.355676Z",
+    "updated_at": "2026-12-29T23:37:38.355676Z",
+    "sources": [
+      {
+        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-29T20:40:58Z",
+        "primary": false,
+        "excerpt": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f020a096acfb7d11d026",
+    "title": "An overloaded truck crashes in Nigeria, killing at least 41",
+    "category": "U.S.",
+    "published_at": "2026-12-29T22:20:31Z",
+    "first_seen_at": "2026-12-29T23:37:38.355676Z",
+    "updated_at": "2026-12-29T23:37:38.355676Z",
+    "sources": [
+      {
+        "title": "An overloaded truck crashes in Nigeria, killing at least 41",
+        "url": "https://www.pbs.org/newshour/world/an-overloaded-truck-crashes-in-nigeria-killing-at-least-41",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T22:20:31Z",
+        "primary": false,
+        "excerpt": "The accident happened Monday morning when a truck carrying 112 passengers lost control."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "420f568bc54a3fd36c28",
+    "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
+    "category": "U.S.",
+    "published_at": "2026-12-29T22:10:55Z",
+    "first_seen_at": "2026-12-29T23:37:38.355676Z",
+    "updated_at": "2026-12-29T23:37:38.355676Z",
+    "sources": [
+      {
+        "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-29T22:10:55Z",
+        "primary": false,
+        "excerpt": "Scholars say President Trump is unique among leaders of superpowers in undermining the sources of his nation's global strength."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b626f515475c64f67e3e",
+    "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+    "category": "U.S.",
+    "published_at": "2026-12-29T22:08:49Z",
+    "first_seen_at": "2026-12-29T23:37:38.355676Z",
+    "updated_at": "2026-12-29T23:37:38.355676Z",
+    "sources": [
+      {
+        "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-29T22:08:49Z",
+        "primary": false,
+        "excerpt": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9b68fa3e330bca1781d9",
+    "title": "In Havana neighborhood, doors are pocked by shrapnel after U.S. strike",
+    "category": "U.S.",
+    "published_at": "2026-12-29T22:04:05Z",
+    "first_seen_at": "2026-12-29T23:37:38.355676Z",
+    "updated_at": "2026-12-29T23:37:38.355676Z",
+    "sources": [
+      {
+        "title": "In Havana neighborhood, doors are pocked by shrapnel after U.S. strike",
+        "url": "https://www.pbs.org/newshour/world/in-havana-neighborhood-doors-are-pocked-by-shrapnel-after-u-s-strike",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T22:04:05Z",
+        "primary": false,
+        "excerpt": "In this seaside community of some 6,000 people, eyes and ears are sharpened and nerves are frayed after the U.S. military attacked a naval shipyard around the corner from them."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b4f2ee5c840d1be7c2da",
+    "title": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes",
+    "category": "U.S.",
+    "published_at": "2026-12-29T21:48:13Z",
+    "first_seen_at": "2026-12-29T23:37:38.355676Z",
+    "updated_at": "2026-12-29T23:37:38.355676Z",
+    "sources": [
+      {
+        "title": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes",
+        "url": "https://www.pbs.org/newshour/science/beetles-spiders-and-flies-oh-my-scientists-find-2000-critter-species-sharing-our-homes",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T21:48:13Z",
+        "primary": false,
+        "excerpt": "You may not notice them, or try not to notice them, but there are more than 2,000 noninvited species that have been found living indoors in the United States and Canada, according to a new study."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "615b7e99e93ef8fb5941",
+    "title": "Life goes on in Havana the day after",
+    "category": "U.S.",
+    "published_at": "2026-12-29T21:41:24Z",
+    "first_seen_at": "2026-12-29T23:37:38.355676Z",
+    "updated_at": "2026-12-29T23:37:38.355676Z",
+    "sources": [
+      {
+        "title": "Life goes on in Havana the day after",
+        "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-29T21:41:24Z",
+        "primary": false,
+        "excerpt": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "aed8ade179f930a03dcc",
+    "title": "Has Trump provided enough evidence of 'direct threat' from Cuba to US? – video explainer",
+    "category": "U.S.",
+    "published_at": "2026-12-29T21:53:54Z",
+    "first_seen_at": "2026-12-29T23:37:38.355676Z",
+    "updated_at": "2026-12-29T23:37:38.355676Z",
+    "sources": [
+      {
+        "title": "Has Trump provided enough evidence of 'direct threat' from Cuba to US? – video explainer",
+        "url": "https://www.theguardian.com/us-news/video/2026/dec/29/has-trump-provided-enough-evidence-of-direct-threat-from-cuba-to-us-video-explainer",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-29T21:53:54Z",
+        "primary": false,
+        "excerpt": "Donald Trump announced a series of strikes on a naval shipyard in Havana and posted several pictures on Truth Social as evidence of what he called 'direct threats' from Cuba to US. The Guardian's Dan Sabbagh examines these photos and explains if they show enough proof that Cuba was planning to attack the US Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5f6965e2d6ebbcdd5ec5",
+    "title": "Top AI leaders are set to testify before Congress as security fears grow",
+    "category": "U.S.",
+    "published_at": "2026-12-29T21:26:15Z",
+    "first_seen_at": "2026-12-29T23:37:38.355676Z",
+    "updated_at": "2026-12-29T23:37:38.355676Z",
+    "sources": [
+      {
+        "title": "Top AI leaders are set to testify before Congress as security fears grow",
+        "url": "https://www.pbs.org/newshour/nation/top-ai-leaders-are-set-to-testify-before-congress-as-security-fears-grow",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T21:26:15Z",
+        "primary": false,
+        "excerpt": "The chief executives of the leading artificial intelligence companies will testify before a Democratic-led congressional panel in February."
       }
     ],
     "tier": "brief",
