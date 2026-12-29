@@ -36417,7 +36417,7 @@
         "excerpt": "AI agents got better at tackling tasks in 2026, with results ranging from the brilliant to the downright bizarre."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -36445,7 +36445,7 @@
         "excerpt": "Dr Aaron Adair writes that we read them best when we ask what their authors were trying to tell usYour editorial on the star of Bethlehem (23 December) is a generous reading of my study, and I’m glad to see Virgil and Matthew in the same paragraph. One clarification: AI did not work out where the star could or could not go. It helped me write computer code, which I checked; the orbits follow the same mechanics that Kepler and Newton gave us. No machine was asked for its opinion of the magi.Those who were hoping for a comet or a conjunction can take heart from history. For most of the past 2,00"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -36508,7 +36508,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fed5cbc3fe3df33d524c",
@@ -36535,7 +36536,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "360a32cc8057b5fbdeec",
@@ -36562,7 +36564,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b34702655012ac917121",
@@ -36589,7 +36592,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "32a4f6a9d927370f277f",
@@ -36616,7 +36620,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a82cf93f6ce7d77421af",
@@ -36643,7 +36648,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9aab87ae12fc35d83376",
@@ -36679,7 +36685,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f46717614e4e8b893d1e",
@@ -36706,7 +36713,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "72247caf1e3a43a12e33",
@@ -36733,7 +36741,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "370de22105cdd8566a38",
@@ -36760,7 +36769,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "dbfd5a5f54ff35d4f68a",
@@ -36787,7 +36797,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "84267903f0b37d2fd4b1",
@@ -36814,7 +36825,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cced1adc806819f810c7",
@@ -36841,7 +36853,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "936a110b6a92c8c0b3e8",
@@ -36868,7 +36881,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2d575578001f50ec28e8",
@@ -36895,7 +36909,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d32ad69be17a0e6c7e4c",
@@ -36922,7 +36937,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "08b730c832cbd6346d33",
@@ -36949,7 +36965,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9a178e5a8d31a8c83316",
@@ -36976,7 +36993,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "733edbdbdaa712d7c294",
@@ -37003,7 +37021,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "de26bd77f8c1cf48c90e",
@@ -37030,7 +37049,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "76c367c5b06b202083b7",
@@ -37057,7 +37077,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d2ef20c5df5fa044f1af",
@@ -37084,7 +37105,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "19ebd83096c49dd6a266",
@@ -37111,7 +37133,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5abdb1fab87c3a1fce29",
@@ -37138,7 +37161,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d4fa2080e25bf3ed060a",
@@ -37165,7 +37189,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "59e62c57aa9c7e12199e",
@@ -37192,7 +37217,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1cf43c937134b375155d",
@@ -37219,7 +37245,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "30cc53c70f52e6722f81",
@@ -37246,7 +37273,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3801572174e887b5eb8f",
@@ -37273,7 +37301,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9e075c7680161972ba98",
@@ -37300,7 +37329,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c6f7ae53ea2289772cd7",
@@ -37327,7 +37357,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "930b2e9d3b21ca5a11df",
@@ -37354,7 +37385,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5b65c79ba1e52264b9ae",
@@ -37381,7 +37413,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "731b90088ed5efc4b047",
@@ -37408,7 +37441,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "afe0df369208dc7af631",
@@ -37426,6 +37460,115 @@
         "published_at": "2026-12-28T22:56:48Z",
         "primary": false,
         "excerpt": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though President Donald Trump did not sign the legislation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "66c871d91ed58128f8e6",
+    "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+    "category": "Elections",
+    "published_at": "2026-12-29T15:52:49Z",
+    "first_seen_at": "2026-12-29T17:59:52.045869Z",
+    "updated_at": "2026-12-29T17:59:52.045869Z",
+    "sources": [
+      {
+        "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+        "publisher": "NPR",
+        "category": "Elections",
+        "published_at": "2026-12-29T15:52:49Z",
+        "primary": false,
+        "excerpt": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9c8baa8f583964d3e378",
+    "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+    "category": "World",
+    "published_at": "2026-12-29T16:59:41Z",
+    "first_seen_at": "2026-12-29T17:59:52.045869Z",
+    "updated_at": "2026-12-29T17:59:52.045869Z",
+    "sources": [
+      {
+        "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-29T16:59:41Z",
+        "primary": false,
+        "excerpt": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ programThe Trump administration is asking the supreme court for permission to overhaul a more than $4bn program to combat homelessness after a lower court ruled that it could not.At issue is the Department of Housing and Urban Development’s (HUD) attempt to reallocate roughly $1.3bn within the “Continuum of Care” program, which provides grants to non-profits, states, local governments, and tribes to provide housing and mental health services to unhoused people. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5cedb7b65d82018bf32c",
+    "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+    "category": "World",
+    "published_at": "2026-12-29T16:44:33Z",
+    "first_seen_at": "2026-12-29T17:59:52.045869Z",
+    "updated_at": "2026-12-29T17:59:52.045869Z",
+    "sources": [
+      {
+        "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+        "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-29T16:44:33Z",
+        "primary": false,
+        "excerpt": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "71febc303c41dad98c00",
+    "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+    "category": "World",
+    "published_at": "2026-12-29T16:58:14Z",
+    "first_seen_at": "2026-12-29T17:59:52.045869Z",
+    "updated_at": "2026-12-29T17:59:52.045869Z",
+    "sources": [
+      {
+        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-29T16:58:14Z",
+        "primary": false,
+        "excerpt": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 DecemberMore than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December.The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday. Continue reading..."
       }
     ],
     "tier": "brief",
