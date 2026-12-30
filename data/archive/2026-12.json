@@ -36613,7 +36613,7 @@
         "excerpt": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -36678,7 +36678,7 @@
         "excerpt": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -36706,7 +36706,7 @@
         "excerpt": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -37609,7 +37609,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b9ab2c5517a78d5e4909",
@@ -37636,7 +37637,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f020a096acfb7d11d026",
@@ -37663,7 +37665,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "420f568bc54a3fd36c28",
@@ -37690,7 +37693,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b626f515475c64f67e3e",
@@ -37717,7 +37721,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9b68fa3e330bca1781d9",
@@ -37744,7 +37749,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b4f2ee5c840d1be7c2da",
@@ -37771,7 +37777,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "615b7e99e93ef8fb5941",
@@ -37798,7 +37805,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "aed8ade179f930a03dcc",
@@ -37825,7 +37833,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5f6965e2d6ebbcdd5ec5",
@@ -37843,6 +37852,961 @@
         "published_at": "2026-12-29T21:26:15Z",
         "primary": false,
         "excerpt": "The chief executives of the leading artificial intelligence companies will testify before a Democratic-led congressional panel in February."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "61f3c4e1c29537f2c03b",
+    "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+    "category": "U.S.",
+    "published_at": "2026-12-30T06:06:05Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+        "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-30T06:06:05Z",
+        "primary": false,
+        "excerpt": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter."
+      },
+      {
+        "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+        "url": "https://www.pbs.org/newshour/nation/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T21:06:34Z",
+        "primary": false,
+        "excerpt": "A series of monster storms is forecast to bring several days of soaking rains and extraordinary amounts of snow to California."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "82597549ff4ccaef8a3f",
+    "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+    "category": "World",
+    "published_at": "2026-12-30T05:40:44Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+        "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-30T05:40:44Z",
+        "primary": false,
+        "excerpt": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée ChalametScreenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama.Earlier this month, the film’s costume designer was quoted as saying that a robe worn by lead actor Timothée Chalamet, who plays Paul Atreides, was inspired by a garment worn by the Tibetan spiritual leader. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "892db5d79067c4f79d37",
+    "title": "China nearing completion of new military runway in disputed South China Sea",
+    "category": "World",
+    "published_at": "2026-12-30T04:00:10Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "China nearing completion of new military runway in disputed South China Sea",
+        "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-30T04:00:10Z",
+        "primary": false,
+        "excerpt": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts sayChina is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing cements control over one of the world’s most strategic waterways and projects power across south-east Asia.Recent satellite images show steady construction of a Chinese base on Antelope Reef, less than 200 miles from Vietnam’s coast, which analysts say would strengthen its footprint in an area filled with military bases and outposts. Continue readin"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "603442259ca5d0a9a896",
+    "title": "What is the state of wildlife and nature in the West?",
+    "category": "Science",
+    "published_at": "2026-12-30T06:20:43Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "What is the state of wildlife and nature in the West?",
+        "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-30T06:20:43Z",
+        "primary": false,
+        "excerpt": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9c32e781adf6d1724730",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "category": "Technology",
+    "published_at": "2026-12-30T03:43:45Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+        "publisher": "BBC",
+        "category": "Technology",
+        "published_at": "2026-12-30T03:43:45Z",
+        "primary": false,
+        "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f8d4a6f604fcb387e134",
+    "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+    "category": "Outdoors",
+    "published_at": "2026-12-30T04:36:50Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2026-12-30T04:36:50Z",
+        "primary": false,
+        "excerpt": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on WednesdayGet our Change by Degrees email, free app or daily news podcastResidents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample energy needed for thunderstorms”.A cool change arrived in Sydney’s CBD about midday on Wednesday after temperatures had soared into the 30s. In far northern New South Wales, temperatures topped 40C, while they reached the mid-40s across much of Queensland. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ec9bf80875df6dbd64b6",
+    "title": "Counting Down to 2027: Two",
+    "category": "Science",
+    "published_at": "2026-12-30T05:00:00Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Counting Down to 2027: Two",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-30T05:00:00Z",
+        "primary": true,
+        "excerpt": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fcc63fc064844b24da71",
+    "title": "Lebanon’s video game developers on a quest to remake their country",
+    "category": "Technology",
+    "published_at": "2026-12-30T05:00:11Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Lebanon’s video game developers on a quest to remake their country",
+        "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-30T05:00:11Z",
+        "primary": false,
+        "excerpt": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nationA fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut.In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets. The sun is shining as crowds of protesters face off with the police. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1d2b363a61d232b5c4ff",
+    "title": "'The space mission that's kept me awake at night'",
+    "category": "Science",
+    "published_at": "2026-12-30T06:05:25Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "'The space mission that's kept me awake at night'",
+        "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-30T06:05:25Z",
+        "primary": false,
+        "excerpt": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a7ba407d7aabfd020870",
+    "title": "US isolated as UN security council members condemn attack on Cuba",
+    "category": "World",
+    "published_at": "2026-12-30T06:05:02Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "US isolated as UN security council members condemn attack on Cuba",
+        "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-30T06:05:02Z",
+        "primary": false,
+        "excerpt": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international lawThe United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing.An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d089e45fc994db6e2814",
+    "title": "Country diary: Our midwinter trees are inching into the light once more | Paul Evans",
+    "category": "Science",
+    "published_at": "2026-12-30T05:30:11Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Country diary: Our midwinter trees are inching into the light once more | Paul Evans",
+        "url": "https://www.theguardian.com/environment/2026/dec/30/country-diary-our-midwinter-trees-are-inching-into-the-light-once-more",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-30T05:30:11Z",
+        "primary": false,
+        "excerpt": "The Marches, Shropshire: Some groups of trees are not as accidental as they look, planted by those who knew they would not live to see them matureMidwinter trees have withdrawn into the unknowable. They reveal their darker side behind the pastoral green and picturesque scenery that we are familiar with in spring, summer and autumn. On fields that were once 17th- and 18th-century parkland of country houses (now derelict or gone) there are huge trees that grew from an aspiration and a privileged vision of the future. “Plant as if you’ll live for ever,” is what I was taught as a gardener, and I a"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bc5f509e946c55343780",
+    "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+    "category": "Science",
+    "published_at": "2026-12-30T05:05:00Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2026-12-30T05:05:00Z",
+        "primary": true,
+        "excerpt": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c343a2ac0e7ff6e6985e",
+    "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+    "category": "Business",
+    "published_at": "2026-12-29T10:00:00Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+        "publisher": "NPR",
+        "category": "Business",
+        "published_at": "2026-12-29T10:00:00Z",
+        "primary": false,
+        "excerpt": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9a72cd6d6f8d4cfe42b9",
+    "title": "How deportees from U.S. overpowered guards and escaped plane in Ecuador",
+    "category": "U.S.",
+    "published_at": "2026-12-29T23:35:39Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "How deportees from U.S. overpowered guards and escaped plane in Ecuador",
+        "url": "https://www.pbs.org/newshour/show/how-deportees-from-u-s-overpowered-guards-and-escaped-plane-in-ecuador",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T23:35:39Z",
+        "primary": false,
+        "excerpt": "In the past year, the Department of Homeland Security says it oversaw a record number of deportations. The agency does this using a variety of methods, including mass deportation flights flown by private contractors. Some of those flights are now under scrutiny from members of Congress and human rights groups for both mechanical problems and inhumane conditions. Lisa Desjardins reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c92e810daf66628f6b8a",
+    "title": "Texas Landowners push back against the Trump administration's border wall plans",
+    "category": "U.S.",
+    "published_at": "2026-12-29T21:46:38Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Texas Landowners push back against the Trump administration's border wall plans",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-29T21:46:38Z",
+        "primary": false,
+        "excerpt": "The Trump administration wants to build border wall through these landowners' property in south Texas."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ce527113c4a16177e2fb",
+    "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+    "category": "World",
+    "published_at": "2026-12-29T20:16:21Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-29T20:16:21Z",
+        "primary": false,
+        "excerpt": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of CongressThe Trump administration’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking control of both chambers of Congress on 3 January.During a House Democratic caucus call on Monday, held by party leaders – including the incoming speaker, Hakeem Jeffries – members were “resolute” that they would “need a strong response” moving forward, according to one House Democrat on the call, who spoke on the condition of"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2f007b496ffa970389b1",
+    "title": "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free.",
+    "category": "U.S.",
+    "published_at": "2026-12-29T11:00:00Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free.",
+        "url": "https://www.propublica.org/article/life-after-dilley-ariana-velasquez",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-29T11:00:00Z",
+        "primary": false,
+        "excerpt": "The post Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8356ae3357e8c9bbdbe5",
+    "title": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
+    "category": "U.S.",
+    "published_at": "2026-12-29T23:55:49Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
+        "url": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T23:55:49Z",
+        "primary": false,
+        "excerpt": "The U.S. found itself playing defense at the United Nations, facing withering criticism for its attack on military facilities in Havana. The Cubans led the denunciations, which also came from allies and foes alike. Meanwhile, Cuba's president says he spoke with one of his nation's chief allies, Russian President Vladimir Putin. Special correspondent John Yang reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "954a5b136864d7386bf0",
+    "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+    "category": "World",
+    "published_at": "2026-12-29T10:00:00Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-29T10:00:00Z",
+        "primary": false,
+        "excerpt": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "969c19368dd47cfa8d49",
+    "title": "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.",
+    "category": "U.S.",
+    "published_at": "2026-12-29T10:30:00Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.",
+        "url": "https://www.propublica.org/article/vitamin-k-drops-testing",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-29T10:30:00Z",
+        "primary": false,
+        "excerpt": "The post Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0ce6e8db7a6efb187fda",
+    "title": "U.S. strike on Cuba draws global criticism",
+    "category": "World",
+    "published_at": "2026-12-29T09:44:45Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "U.S. strike on Cuba draws global criticism",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+        "publisher": "NPR",
+        "category": "World",
+        "published_at": "2026-12-29T09:44:45Z",
+        "primary": false,
+        "excerpt": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e78c1588bdf4447e0ede",
+    "title": "Experts assess fallout and stakes of U.S. strikes on Cuba",
+    "category": "U.S.",
+    "published_at": "2026-12-29T23:50:48Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Experts assess fallout and stakes of U.S. strikes on Cuba",
+        "url": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T23:50:48Z",
+        "primary": false,
+        "excerpt": "For more perspective on the U.S. strikes in Cuba and the reaction at the United Nations, William Brangham spoke with Frank Mora and Michael Bustamante. Mora served as deputy assistant secretary of defense for the Western Hemisphere during the Obama administration. Bustamante is an associate professor of history and chair in Cuban and Cuban-American Studies at the University of Miami."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2c8b2207caf02893cd2b",
+    "title": "10 Stories Behind Our Journalism This Year",
+    "category": "U.S.",
+    "published_at": "2026-12-29T10:00:00Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "10 Stories Behind Our Journalism This Year",
+        "url": "https://www.propublica.org/article/propublica-saturday-story-newsletter-round-up",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-29T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post 10 Stories Behind Our Journalism This Year appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "12184aa584aa9c39669f",
+    "title": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
+    "category": "U.S.",
+    "published_at": "2026-12-29T23:50:08Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
+        "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T23:50:08Z",
+        "primary": false,
+        "excerpt": "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and \"permanently cement\" the country as a nuclear weapons state."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a6452aba971e1774a4af",
+    "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+    "category": "U.S.",
+    "published_at": "2026-12-29T19:03:56Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+        "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-29T19:03:56Z",
+        "primary": false,
+        "excerpt": "From Los Angeles to New York and Washington DC, Americans protested the strikes on Cuba."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "16fb09f26b060529bb71",
+    "title": "What the U.S. demanded from Cuba before launching military attack",
+    "category": "U.S.",
+    "published_at": "2026-12-29T23:45:23Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "What the U.S. demanded from Cuba before launching military attack",
+        "url": "https://www.pbs.org/newshour/show/what-the-u-s-demanded-from-cuba-before-launching-military-attack",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T23:45:23Z",
+        "primary": false,
+        "excerpt": "Before Monday's strikes, the U.S. had been engaged in talks with Cuban officials about economic and political reforms. According to an investigation by USA TODAY, a key part was the U.S. pressuring Cuba to relinquish control of major state-owned industries and privatize them. William Brangham discussed more with Francesca Chambers, part of the USA TODAY investigative team."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5ac89f110f1683b5fcf8",
+    "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+    "category": "U.S.",
+    "published_at": "2026-12-29T17:48:33Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+        "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-29T17:48:33Z",
+        "primary": false,
+        "excerpt": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bf386f83640afc4c2114",
+    "title": "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
+    "category": "U.S.",
+    "published_at": "2026-12-29T23:40:59Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T23:40:59Z",
+        "primary": false,
+        "excerpt": "In our news wrap Tuesday, Russia intensified attacks on Ukraine's Zaporizhzhia region ahead of a second holiday ceasefire, California is bracing for an onslaught of rain and snow that threatens to swamp New Year's plans and an 11-year-old boy has been recognized as Mongolia's newest spiritual leader."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b47b6dbd95f2633f5200",
+    "title": "UN Condemns U.S. Strikes while Miami cheers",
+    "category": "U.S.",
+    "published_at": "2026-12-29T22:11:00Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "UN Condemns U.S. Strikes while Miami cheers",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-29T22:11:00Z",
+        "primary": false,
+        "excerpt": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "26a9fc8453bfa0f93b3b",
+    "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+    "category": "U.S.",
+    "published_at": "2026-12-29T15:03:20Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+        "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-29T15:03:20Z",
+        "primary": false,
+        "excerpt": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b8c553286e17f776ef25",
+    "title": "How to keep your New Year's resolution to get healthy without spending a ton of money",
+    "category": "U.S.",
+    "published_at": "2026-12-29T23:37:52Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "How to keep your New Year's resolution to get healthy without spending a ton of money",
+        "url": "https://www.pbs.org/newshour/health/how-to-keep-your-new-years-resolution-to-get-healthy-without-spending-a-ton-of-money",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T23:37:52Z",
+        "primary": false,
+        "excerpt": "Gym memberships, a meal-kit subscription, a gadget to track your sleep cycles — trying to keep a New Year's resolution to get healthy can be expensive. But it doesn't have to be."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1009e123a254a2ffd9db",
+    "title": "The last working day for Link, the hospital dog",
+    "category": "U.S.",
+    "published_at": "2026-12-29T21:46:35Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "The last working day for Link, the hospital dog",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-29T21:46:35Z",
+        "primary": false,
+        "excerpt": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "436b29b81e5bffcd7bed",
+    "title": "One dead and five injured after California Sikh temple shooting",
+    "category": "U.S.",
+    "published_at": "2026-12-29T14:27:41Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "One dead and five injured after California Sikh temple shooting",
+        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-29T14:27:41Z",
+        "primary": false,
+        "excerpt": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e92b714002162685b4e4",
+    "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN – video",
+    "category": "U.S.",
+    "published_at": "2026-12-30T00:03:19Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN – video",
+        "url": "https://www.theguardian.com/world/video/2026/dec/29/video-mike-waltz-un-cuba-attack-trump",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-30T00:03:19Z",
+        "primary": false,
+        "excerpt": "At an emergency meeting of the UN security council, the US ambassador to the UN, Mike Waltz, said Donald Trump 'did his duty as commander in chief' and 'acted to protect the American homeland' in ordering the strike. Waltz claimed Cuba was stockpiling dangerous technology and said the US president was 'damn right to give that order'US isolated as UN security council members condemn attack on Cuba‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1a76ad24f5f136b2c52f",
+    "title": "New York doctor accused of giving risky medicines to pregnant women without full consent",
+    "category": "U.S.",
+    "published_at": "2026-12-29T23:30:57Z",
+    "first_seen_at": "2026-12-30T06:24:30.721465Z",
+    "updated_at": "2026-12-30T06:24:30.721465Z",
+    "sources": [
+      {
+        "title": "New York doctor accused of giving risky medicines to pregnant women without full consent",
+        "url": "https://www.pbs.org/newshour/show/new-york-doctor-accused-of-giving-risky-medicines-to-pregnant-women-without-full-consent",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-29T23:30:57Z",
+        "primary": false,
+        "excerpt": "A New York doctor is accused of giving potentially dangerous medicines to pregnant women without their full consent, and not telling them about the risks. St. John's Episcopal Hospital fired Dr. Daniel Martingano, but questions remain about whether it points to a larger pattern. William Brangham spoke with Dr. Uché Blackstock, author of \"Legacy: A Black Physician Reckons with Racism in Medicine.\""
       }
     ],
     "tier": "brief",
