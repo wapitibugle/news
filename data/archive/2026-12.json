@@ -38878,7 +38878,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "89ca2caeccf7225f8219",
@@ -38905,7 +38906,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "78efc010cb1f4d57ba12",
@@ -38932,7 +38934,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "41e0c7fdb66c9b31189f",
@@ -38959,7 +38962,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "49cb353b9f75acc16232",
@@ -38986,7 +38990,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "7ed110e99073b983e5c7",
@@ -39013,7 +39018,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2585d960b38c867e4a3f",
@@ -39040,7 +39046,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "670d60b1ce4a2d5e9e74",
@@ -39058,6 +39065,88 @@
         "published_at": "2026-12-30T12:46:19Z",
         "primary": false,
         "excerpt": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "bb21cba0aeb0a338ab57",
+    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "category": "Elections",
+    "published_at": "2026-12-30T18:49:24Z",
+    "first_seen_at": "2026-12-30T21:23:17.346936Z",
+    "updated_at": "2026-12-30T21:23:17.346936Z",
+    "sources": [
+      {
+        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+        "publisher": "BBC",
+        "category": "Elections",
+        "published_at": "2026-12-30T18:49:24Z",
+        "primary": false,
+        "excerpt": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8461b37ecb1d77052269",
+    "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
+    "category": "Elections",
+    "published_at": "2026-12-30T20:07:28Z",
+    "first_seen_at": "2026-12-30T21:23:17.346936Z",
+    "updated_at": "2026-12-30T21:23:17.346936Z",
+    "sources": [
+      {
+        "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
+        "url": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2026-12-30T20:07:28Z",
+        "primary": false,
+        "excerpt": "Open government advocates have long pointed out that Massachusetts is the only state in the country where the governor's office, Legislature and judiciary are all largely exempt from public records requirements."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5c515dc86c5fbf6be46b",
+    "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
+    "category": "U.S.",
+    "published_at": "2026-12-30T21:04:48Z",
+    "first_seen_at": "2026-12-30T21:23:17.346936Z",
+    "updated_at": "2026-12-30T21:23:17.346936Z",
+    "sources": [
+      {
+        "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
+        "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-30T21:04:48Z",
+        "primary": false,
+        "excerpt": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court."
       }
     ],
     "tier": "brief",
