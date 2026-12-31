@@ -37975,7 +37975,7 @@
         "excerpt": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -38059,7 +38059,7 @@
         "excerpt": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -38087,7 +38087,7 @@
         "excerpt": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nationA fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut.In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets. The sun is shining as crowds of protesters face off with the police. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -38115,7 +38115,7 @@
         "excerpt": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -38171,7 +38171,7 @@
         "excerpt": "The Marches, Shropshire: Some groups of trees are not as accidental as they look, planted by those who knew they would not live to see them matureMidwinter trees have withdrawn into the unknowable. They reveal their darker side behind the pastoral green and picturesque scenery that we are familiar with in spring, summer and autumn. On fields that were once 17th- and 18th-century parkland of country houses (now derelict or gone) there are huge trees that grew from an aspiration and a privileged vision of the future. “Plant as if you’ll live for ever,” is what I was taught as a gardener, and I a"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -39186,7 +39186,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2f4eed8274e40be083f3",
@@ -39213,7 +39214,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2683f407a23943c2ed49",
@@ -39240,7 +39242,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e84b230b2cc1f6da49e5",
@@ -39258,6 +39261,952 @@
         "published_at": "2026-12-31T00:47:30Z",
         "primary": false,
         "excerpt": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "2f2cffde3e4f1c7a84e1",
+    "title": "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.",
+    "category": "U.S.",
+    "published_at": "2026-12-31T10:00:00Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.",
+        "url": "https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-31T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "aab87a9478a559b3bdd2",
+    "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+    "category": "World",
+    "published_at": "2026-12-31T10:27:05Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-31T10:27:05Z",
+        "primary": false,
+        "excerpt": "Lawmakers and automotive firms had sounded ​alarm over national security and job concernsBusiness live – latest updatesDonald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns.The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automotive parts and software linked to China, Russia, Iran or North Korea. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5255f37535a95a4d494d",
+    "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+    "category": "U.S.",
+    "published_at": "2026-12-31T10:00:00Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-31T10:00:00Z",
+        "primary": false,
+        "excerpt": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "370513645f1920685fa8",
+    "title": "4 tiny tweaks to help you get back into an old hobby",
+    "category": "U.S.",
+    "published_at": "2026-12-31T10:00:00Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "4 tiny tweaks to help you get back into an old hobby",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-31T10:00:00Z",
+        "primary": false,
+        "excerpt": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b3d1abb0f4f39d28f739",
+    "title": "The best, worst and weirdest of American sports in 2026",
+    "category": "U.S.",
+    "published_at": "2026-12-31T09:00:45Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "The best, worst and weirdest of American sports in 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-31T09:00:45Z",
+        "primary": false,
+        "excerpt": "From the heroes to the haters to the hopelessly delusional, Guardian US contributors dole out 66 yearbook superlatives for another unforgettable 12 months in American sportsFor every moment of triumph and disaster on the field of play in 2026, there was something equally memorable happening in the stands, behind a microphone, in the boardroom or across the liminal spaces of the internet. With the more conventional end-of-year honors largely accounted for, we’ve taken a somewhat broader view, recognizing everything from cathartic comebacks, improbable love stories and acts of sporting decency t"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "656201c909004f1de4b6",
+    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+    "category": "U.S.",
+    "published_at": "2026-12-31T09:56:52Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+        "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-31T09:56:52Z",
+        "primary": false,
+        "excerpt": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "96e938e9157c9609580d",
+    "title": "Morning news brief",
+    "category": "U.S.",
+    "published_at": "2026-12-31T09:48:34Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Morning news brief",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-31T09:48:34Z",
+        "primary": false,
+        "excerpt": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a08fc77b25e88c197e35",
+    "title": "Dozens feared dead after avalanche buries Kashmir village",
+    "category": "Science",
+    "published_at": "2026-12-31T10:33:42Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Dozens feared dead after avalanche buries Kashmir village",
+        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2026-12-31T10:33:42Z",
+        "primary": false,
+        "excerpt": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "380b569218ae60f6857b",
+    "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+    "category": "Technology",
+    "published_at": "2026-12-31T10:00:48Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+        "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-31T10:00:48Z",
+        "primary": false,
+        "excerpt": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world warThe Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm. The crew and scientists onboard are preparing to study chemical weapons dumped at sea after the second world war and their long-term impact on the ecosystem. A probe stands ready to be submerged, as does a sediment tray swaying from a crane.Then someone spots two white contrails cutting across the sky. “Jamming is under way,” a distorted voice announces from th"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "da08ee6e448bd1d3e582",
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "category": "World",
+    "published_at": "2026-12-31T08:35:33Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-31T08:35:33Z",
+        "primary": false,
+        "excerpt": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3bae4be3ae6baf71f749",
+    "title": "Scientists taking ingenious steps in search for aliens",
+    "category": "Science",
+    "published_at": "2026-12-31T08:00:45Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Scientists taking ingenious steps in search for aliens",
+        "url": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
+        "publisher": "Guardian",
+        "category": "Science",
+        "published_at": "2026-12-31T08:00:45Z",
+        "primary": false,
+        "excerpt": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual eventsStaring at a tree stump surrounded by litter, a small boy and his stuffed tiger contemplate the possibility of alien beings.“Sometimes I think the surest sign that intelligent life exists elsewhere in the universe is that none of it has tried to contact us,” the boy says. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "87ca1822494f9f48e0b7",
+    "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
+    "category": "Technology",
+    "published_at": "2026-12-30T15:00:24Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
+        "url": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2026-12-30T15:00:24Z",
+        "primary": false,
+        "excerpt": "​The gaming stories that captured your imagination in 2026 were often as surprising as the games themselves• Don’t get Pushing Buttons delivered to your inbox? Sign up hereHappy new year, Pushing Buttons readers! As is tradition, we’re rounding out the year by rounding up the Guardian’s most-read gaming stories of 2026. Before I joined the Guardian in 2018, I edited the UK arm of a couple of specialist games websites (IGN and Kotaku), and it was always pretty easy to predict which stories would do well: big games, big controversies, and guides. By contrast, even after many years, I still can’t"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a0922d12180f622ce974",
+    "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+    "category": "World",
+    "published_at": "2026-12-31T06:00:43Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+        "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-31T06:00:43Z",
+        "primary": false,
+        "excerpt": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heardGreece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections.Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially harmful to Greece’s interests and national security. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e9b3b73856587bc93f98",
+    "title": "As Democrats vow to investigate Trump, here's what Congress can and can't do",
+    "category": "U.S.",
+    "published_at": "2026-12-30T17:32:52Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "As Democrats vow to investigate Trump, here's what Congress can and can't do",
+        "url": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-30T17:32:52Z",
+        "primary": false,
+        "excerpt": "Starting in January 2027, the new Democratic majority in Congress will be able to use its oversight powers."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "df427dac5497ee30d308",
+    "title": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+    "category": "U.S.",
+    "published_at": "2026-12-30T17:15:06Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+        "url": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-30T17:15:06Z",
+        "primary": false,
+        "excerpt": "Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this yearA judge on Wednesday refused a prosecution request to sequester the jury in the retrial next year of Lindsay Clancy, the Massachusetts mother accused of killing her three children in 2023, and ruled she will not have to undergo another psychiatric examination.Prosecutors had asked a court to sequester the jury, bar live courtroom video streaming and prohibit Clancy’s supporters from wearing pink to the courtroom. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "45d8dcee1d33def2b563",
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "category": "World",
+    "published_at": "2026-12-31T07:20:23Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-31T07:20:23Z",
+        "primary": false,
+        "excerpt": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8d4cb6eb53c99c892452",
+    "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+    "category": "World",
+    "published_at": "2026-12-31T06:49:42Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-31T06:49:42Z",
+        "primary": false,
+        "excerpt": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d22976a4af099e5eaa15",
+    "title": "Chinese engines are powering new wave of Russian drones, experts say",
+    "category": "World",
+    "published_at": "2026-12-31T05:00:43Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Chinese engines are powering new wave of Russian drones, experts say",
+        "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-31T05:00:43Z",
+        "primary": false,
+        "excerpt": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologiesA new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2e8e16fd2bfadbdb0539",
+    "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+    "category": "World",
+    "published_at": "2026-12-31T05:00:40Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-31T05:00:40Z",
+        "primary": false,
+        "excerpt": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with itAt face value, it’s just a number.But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature and roots of his antagonism towards its rulers. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e2209e6fc4af68260cc3",
+    "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+    "category": "World",
+    "published_at": "2026-12-30T19:50:05Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+        "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-30T19:50:05Z",
+        "primary": false,
+        "excerpt": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading.Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c0a95f42f5749451f360",
+    "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+    "category": "U.S.",
+    "published_at": "2026-12-31T00:31:26Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+        "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T00:31:26Z",
+        "primary": false,
+        "excerpt": "The Pasadena Tournament of Roses, the organizing body, said its goal is to have the parade Saturday, Jan. 2, but is not yet able to confirm the date."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1e98e8e3b5ab33ae08c5",
+    "title": "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.",
+    "category": "U.S.",
+    "published_at": "2026-12-30T11:00:00Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.",
+        "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2026-12-30T11:00:00Z",
+        "primary": false,
+        "excerpt": "The post A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars. appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "a756697456207d30158e",
+    "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+    "category": "U.S.",
+    "published_at": "2026-12-31T00:13:01Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+        "url": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T00:13:01Z",
+        "primary": false,
+        "excerpt": "Interviews with workers at Jeffrey Epstein's sprawling ranch in New Mexico reveal they saw young women coming and going but didn't believe they were underage or in trouble, according to a nearly yearlong study by state lawmakers released Wednesday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0e36e7d0a601b8583d0d",
+    "title": "What makes this week's storms in California so powerful and dangerous",
+    "category": "U.S.",
+    "published_at": "2026-12-30T23:55:54Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "What makes this week's storms in California so powerful and dangerous",
+        "url": "https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-30T23:55:54Z",
+        "primary": false,
+        "excerpt": "A massive series of storms is starting to pummel California, bringing heavy rain, snow and widespread flooding. The powerful atmospheric river snapped trees and swamped cities north of San Francisco. In Southern California, some communities could see 16 inches of rain by Saturday. William Brangham spoke with Matthew Cappucci, senior meteorologist at MyRadar."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6a4d8c64721facf9188d",
+    "title": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+    "category": "U.S.",
+    "published_at": "2026-12-31T01:42:07Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+        "url": "https://www.bbc.co.uk/news/videos/crpddqddle68o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-31T01:42:07Z",
+        "primary": false,
+        "excerpt": "The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "743eb3a1fa8fa44f0a49",
+    "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+    "category": "U.S.",
+    "published_at": "2026-12-30T23:50:45Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+        "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-30T23:50:45Z",
+        "primary": false,
+        "excerpt": "A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Trump further defended his decision to attack military facilities and again warned of a threat from the island nation. Special correspondent John Yang reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1b4ae89102b1fd5acbdc",
+    "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+    "category": "U.S.",
+    "published_at": "2026-12-30T22:44:09Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-30T22:44:09Z",
+        "primary": false,
+        "excerpt": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e40526e7a03e1f706d16",
+    "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
+    "category": "U.S.",
+    "published_at": "2026-12-30T23:45:54Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
+        "url": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-30T23:45:54Z",
+        "primary": false,
+        "excerpt": "For a closer look at what's happening in Cuba in the days after the American airstrikes, William Brangham spoke with Cristiana Mesquita in Havana. She's The Associated Press's regional editor for Cuba and the Caribbean."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "80313927c5dde5a214c2",
+    "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+    "category": "U.S.",
+    "published_at": "2026-12-30T21:31:57Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+        "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-30T21:31:57Z",
+        "primary": false,
+        "excerpt": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6fae81338350d4ecfe1c",
+    "title": "California will ring in the New Year with heavy rain and snow",
+    "category": "U.S.",
+    "published_at": "2026-12-30T19:57:31Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "California will ring in the New Year with heavy rain and snow",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-30T19:57:31Z",
+        "primary": false,
+        "excerpt": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e9a7f0b53b88f9efcaef",
+    "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+    "category": "U.S.",
+    "published_at": "2026-12-30T23:40:09Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-30T23:40:09Z",
+        "primary": false,
+        "excerpt": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and Google says code for its Gemini 4 AI models was stolen in an attack on Christmas Eve and Christmas Day."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "081a4e72546d9cfce570",
+    "title": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac",
+    "category": "U.S.",
+    "published_at": "2026-12-30T21:25:52Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac",
+        "url": "https://www.bbc.co.uk/news/videos/cmq880kd3g8go",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-30T21:25:52Z",
+        "primary": false,
+        "excerpt": "Both pilots ejected the Taiwan-owned F-16 military planes without injuries but are undergoing further medical evaluation."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "6d1ece7bb18aa7005135",
+    "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+    "category": "U.S.",
+    "published_at": "2026-12-30T17:31:40Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+        "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-30T17:31:40Z",
+        "primary": false,
+        "excerpt": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b73131d43143cce3f461",
+    "title": "António Guterres reflects on decade leading UN and global challenges that remain",
+    "category": "U.S.",
+    "published_at": "2026-12-30T23:35:57Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "António Guterres reflects on decade leading UN and global challenges that remain",
+        "url": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-30T23:35:57Z",
+        "primary": false,
+        "excerpt": "United Nations Secretary-General António Guterres leaves office on Thursday. Over the decade, Guterres has often dealt with a world that seems on fire. For his last interview while in office, the Secretary-General spoke with William Brangham."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "9ae06493018643c7b0d8",
+    "title": "Car leaves path of destruction in Colorado craft store crash",
+    "category": "U.S.",
+    "published_at": "2026-12-30T17:22:24Z",
+    "first_seen_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "sources": [
+      {
+        "title": "Car leaves path of destruction in Colorado craft store crash",
+        "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-30T17:22:24Z",
+        "primary": false,
+        "excerpt": "Local police released footage showing the vehicle inside the damaged store."
       }
     ],
     "tier": "brief",
