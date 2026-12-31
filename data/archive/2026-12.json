@@ -39298,7 +39298,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "aab87a9478a559b3bdd2",
@@ -39325,7 +39326,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5255f37535a95a4d494d",
@@ -39352,7 +39354,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "370513645f1920685fa8",
@@ -39379,7 +39382,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b3d1abb0f4f39d28f739",
@@ -39406,7 +39410,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "656201c909004f1de4b6",
@@ -39433,7 +39438,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "96e938e9157c9609580d",
@@ -39460,7 +39466,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a08fc77b25e88c197e35",
@@ -39487,7 +39494,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "380b569218ae60f6857b",
@@ -39514,7 +39522,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "da08ee6e448bd1d3e582",
@@ -39541,7 +39550,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3bae4be3ae6baf71f749",
@@ -39568,7 +39578,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "87ca1822494f9f48e0b7",
@@ -39588,14 +39599,15 @@
         "excerpt": "​The gaming stories that captured your imagination in 2026 were often as surprising as the games themselves• Don’t get Pushing Buttons delivered to your inbox? Sign up hereHappy new year, Pushing Buttons readers! As is tradition, we’re rounding out the year by rounding up the Guardian’s most-read gaming stories of 2026. Before I joined the Guardian in 2018, I edited the UK arm of a couple of specialist games websites (IGN and Kotaku), and it was always pretty easy to predict which stories would do well: big games, big controversies, and guides. By contrast, even after many years, I still can’t"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a0922d12180f622ce974",
@@ -39622,7 +39634,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e9b3b73856587bc93f98",
@@ -39649,7 +39662,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "df427dac5497ee30d308",
@@ -39676,7 +39690,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "45d8dcee1d33def2b563",
@@ -39703,7 +39718,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8d4cb6eb53c99c892452",
@@ -39730,7 +39746,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d22976a4af099e5eaa15",
@@ -39757,7 +39774,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "2e8e16fd2bfadbdb0539",
@@ -39784,7 +39802,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e2209e6fc4af68260cc3",
@@ -39811,7 +39830,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c0a95f42f5749451f360",
@@ -39838,7 +39858,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1e98e8e3b5ab33ae08c5",
@@ -39865,7 +39886,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "a756697456207d30158e",
@@ -39892,7 +39914,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0e36e7d0a601b8583d0d",
@@ -39919,7 +39942,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6a4d8c64721facf9188d",
@@ -39946,7 +39970,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "743eb3a1fa8fa44f0a49",
@@ -39973,7 +39998,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1b4ae89102b1fd5acbdc",
@@ -40000,7 +40026,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e40526e7a03e1f706d16",
@@ -40027,7 +40054,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "80313927c5dde5a214c2",
@@ -40054,7 +40082,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6fae81338350d4ecfe1c",
@@ -40081,7 +40110,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e9a7f0b53b88f9efcaef",
@@ -40108,7 +40138,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "081a4e72546d9cfce570",
@@ -40135,7 +40166,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6d1ece7bb18aa7005135",
@@ -40162,7 +40194,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b73131d43143cce3f461",
@@ -40189,7 +40222,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9ae06493018643c7b0d8",
@@ -40207,6 +40241,169 @@
         "published_at": "2026-12-30T17:22:24Z",
         "primary": false,
         "excerpt": "Local police released footage showing the vehicle inside the damaged store."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "ff1cccc66ffdeeb8cd35",
+    "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+    "category": "World",
+    "published_at": "2026-12-31T17:05:15Z",
+    "first_seen_at": "2026-12-31T18:45:11.204415Z",
+    "updated_at": "2026-12-31T18:45:11.204415Z",
+    "sources": [
+      {
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-31T17:05:15Z",
+        "primary": false,
+        "excerpt": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aidesDonald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz.The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fb8517f9e0bb2a9f278e",
+    "title": "2026 was the year that AI became impossible to ignore",
+    "category": "U.S.",
+    "published_at": "2026-12-31T17:31:03Z",
+    "first_seen_at": "2026-12-31T18:45:11.204415Z",
+    "updated_at": "2026-12-31T18:45:11.204415Z",
+    "sources": [
+      {
+        "title": "2026 was the year that AI became impossible to ignore",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-31T17:31:03Z",
+        "primary": false,
+        "excerpt": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "419c3dc6a36aac8e6583",
+    "title": "Unemployment benefit applications rise slightly but stay near historic lows",
+    "category": "U.S.",
+    "published_at": "2026-12-31T18:39:13Z",
+    "first_seen_at": "2026-12-31T18:45:11.204415Z",
+    "updated_at": "2026-12-31T18:45:11.204415Z",
+    "sources": [
+      {
+        "title": "Unemployment benefit applications rise slightly but stay near historic lows",
+        "url": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T18:39:13Z",
+        "primary": false,
+        "excerpt": "Despite widespread fears of layoffs stemming from the adoption of AI, the job market has been stable this year, with the unemployment rate at an historically low 4%."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e12d279050f95c3f9f30",
+    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+    "category": "U.S.",
+    "published_at": "2026-12-31T17:24:51Z",
+    "first_seen_at": "2026-12-31T18:45:11.204415Z",
+    "updated_at": "2026-12-31T18:45:11.204415Z",
+    "sources": [
+      {
+        "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+        "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-31T17:24:51Z",
+        "primary": false,
+        "excerpt": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2959ae13a6ab4eeb45ed",
+    "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+    "category": "U.S.",
+    "published_at": "2026-12-31T17:09:55Z",
+    "first_seen_at": "2026-12-31T18:45:11.204415Z",
+    "updated_at": "2026-12-31T18:45:11.204415Z",
+    "sources": [
+      {
+        "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+        "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-31T17:09:55Z",
+        "primary": false,
+        "excerpt": "Washingtonians have opposed overhauling the golf course and a lawsuit sought to stop the meeting"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e8a52cbfe5d9d520957d",
+    "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
+    "category": "U.S.",
+    "published_at": "2026-12-31T18:16:15Z",
+    "first_seen_at": "2026-12-31T18:45:11.204415Z",
+    "updated_at": "2026-12-31T18:45:11.204415Z",
+    "sources": [
+      {
+        "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
+        "url": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T18:16:15Z",
+        "primary": false,
+        "excerpt": "The storms promise to disrupt New Year's plans across the nation's most populous state, with several more days of soaking rains and powerful winds."
       }
     ],
     "tier": "brief",
