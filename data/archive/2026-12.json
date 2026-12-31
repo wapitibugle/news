@@ -39102,7 +39102,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8461b37ecb1d77052269",
@@ -39129,7 +39130,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5c515dc86c5fbf6be46b",
@@ -39147,6 +39149,115 @@
         "published_at": "2026-12-30T21:04:48Z",
         "primary": false,
         "excerpt": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "caada12bc45730805b12",
+    "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+    "category": "U.S.",
+    "published_at": "2026-12-31T01:09:30Z",
+    "first_seen_at": "2026-12-31T02:41:49.112415Z",
+    "updated_at": "2026-12-31T02:41:49.112415Z",
+    "sources": [
+      {
+        "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+        "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-31T01:09:30Z",
+        "primary": false,
+        "excerpt": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuseInterviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women coming and going but did not believe they were underage or in trouble, according to a nearly year-long study by state lawmakers released on Wednesday.The depositions were among new information gathered by the New Mexico Survivors’ Truth Commission in a final report that delivered a scathing attack on law enforcement for not following up on reports of trafficking and sexual abuse at "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2f4eed8274e40be083f3",
+    "title": "Trump reportedly mulling new attacks on Iran",
+    "category": "World",
+    "published_at": "2026-12-31T02:29:02Z",
+    "first_seen_at": "2026-12-31T02:41:49.112415Z",
+    "updated_at": "2026-12-31T02:41:49.112415Z",
+    "sources": [
+      {
+        "title": "Trump reportedly mulling new attacks on Iran",
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-31T02:29:02Z",
+        "primary": false,
+        "excerpt": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next weekDonald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on Cuba.The New York Times, Axios and Reuters reported that Trump was convening a meeting on Iran with his national security team on Wednesday at his Mar-a-Lago residence in Florida, a day after US officials led by Vice-president JD Vance met in Ohio with an Israeli national security delegation. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2683f407a23943c2ed49",
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "category": "U.S.",
+    "published_at": "2026-12-31T02:19:56Z",
+    "first_seen_at": "2026-12-31T02:41:49.112415Z",
+    "updated_at": "2026-12-31T02:41:49.112415Z",
+    "sources": [
+      {
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-31T02:19:56Z",
+        "primary": false,
+        "excerpt": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e84b230b2cc1f6da49e5",
+    "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+    "category": "U.S.",
+    "published_at": "2026-12-31T00:47:30Z",
+    "first_seen_at": "2026-12-31T02:41:49.112415Z",
+    "updated_at": "2026-12-31T02:41:49.112415Z",
+    "sources": [
+      {
+        "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+        "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T00:47:30Z",
+        "primary": false,
+        "excerpt": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security.\""
       }
     ],
     "tier": "brief",
