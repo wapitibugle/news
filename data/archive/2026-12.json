@@ -39447,7 +39447,7 @@
     "category": "U.S.",
     "published_at": "2026-12-31T09:48:34Z",
     "first_seen_at": "2026-12-31T10:54:06.514006Z",
-    "updated_at": "2026-12-31T10:54:06.514006Z",
+    "updated_at": "2027-01-01T17:23:56.570191Z",
     "sources": [
       {
         "title": "Morning news brief",
@@ -39457,6 +39457,15 @@
         "published_at": "2026-12-31T09:48:34Z",
         "primary": false,
         "excerpt": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm."
+      },
+      {
+        "title": "Morning news brief",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T09:03:42Z",
+        "primary": false,
+        "excerpt": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects."
       }
     ],
     "tier": "brief",
