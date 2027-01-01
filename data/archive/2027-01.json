@@ -24,7 +24,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "848f7901c6796c7a898f",
@@ -51,7 +52,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "6317cb3f661d5258d180",
@@ -78,7 +80,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b4ec04fd4373a8fd633c",
@@ -105,7 +108,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "9110ced88556efeae098",
@@ -132,7 +136,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ed4f5c724e6fc5a868b6",
@@ -159,7 +164,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "88e0d24070b78724de69",
@@ -186,7 +192,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d54dbc5f19bf41f07552",
@@ -213,7 +220,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "dd76e39e00aab2138099",
@@ -231,6 +239,961 @@
         "published_at": "2027-01-01T00:06:35Z",
         "primary": false,
         "excerpt": "Chinese President Xi Jinping did not elaborate on a timeline or his plans for Taiwan, a self-ruled island Beijing claims as its own."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "460c5c6819591adfc994",
+    "title": "Democrats won the states. Now, they have a chance to rewrite the US’s voting rules",
+    "category": "Elections",
+    "published_at": "2027-01-01T05:00:11Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Democrats won the states. Now, they have a chance to rewrite the US’s voting rules",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/democrats-voting-electoral-college",
+        "publisher": "Guardian",
+        "category": "Elections",
+        "published_at": "2027-01-01T05:00:11Z",
+        "primary": false,
+        "excerpt": "Midterm wins could give the party enough votes for a compact that could effectively end the electoral collegeThe huge Democratic wins at both the state and congressional level in the November midterms have given the party a huge opportunity to pursue some of its biggest democracy and voting rights ideas.In addition to their commanding majorities in the US House and Senate, Democrats gained a staggering 600 seats in state legislatures across the country. Democrats also gained trifectas – complete control of state government – in six new states. Those states include the presidential battleground"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8a405a92eb3cf6461175",
+    "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+    "category": "U.S.",
+    "published_at": "2027-01-01T05:22:10Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T05:22:10Z",
+        "primary": false,
+        "excerpt": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cd454dad866753ddda4a",
+    "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+    "category": "World",
+    "published_at": "2027-01-01T08:00:13Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+        "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-01T08:00:13Z",
+        "primary": false,
+        "excerpt": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their impact on the climate.However, some experts have warned that developing countries could be placed at a disadvantage by the UK’s new system of green tariffs and say it should be adjusted. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "87296f79a4293fedc6c4",
+    "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+    "category": "Science",
+    "published_at": "2027-01-01T07:50:49Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2027-01-01T07:50:49Z",
+        "primary": false,
+        "excerpt": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1d7aa3cda1e28d09d8ee",
+    "title": "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
+    "category": "Outdoors",
+    "published_at": "2027-01-01T08:00:14Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
+        "url": "https://www.theguardian.com/environment/gallery/2027/jan/01/week-in-wildlife-rare-white-humpback-whale-courting-flamingos-and-a-hungry-fox",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2027-01-01T08:00:14Z",
+        "primary": false,
+        "excerpt": "This week’s best wildlife photographs from around the world Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d7cba276b8b54524360a",
+    "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+    "category": "Technology",
+    "published_at": "2027-01-01T06:00:11Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+        "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2027-01-01T06:00:11Z",
+        "primary": false,
+        "excerpt": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacityBritain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said.MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful safeguards. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "24a5af370e917374709f",
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "category": "World",
+    "published_at": "2027-01-01T07:43:07Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2027-01-01T07:43:07Z",
+        "primary": false,
+        "excerpt": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+      },
+      {
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-31T20:27:00Z",
+        "primary": false,
+        "excerpt": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safetyDonald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval shipyard.“We’re working to get them out,” Trump told NBC News, following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2c4df5dc3c3097d33135",
+    "title": "Trust hopes to return wild beavers to county in 2027",
+    "category": "Science",
+    "published_at": "2027-01-01T07:14:50Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Trust hopes to return wild beavers to county in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2027-01-01T07:14:50Z",
+        "primary": false,
+        "excerpt": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "efa7bc43bf4f16b19eba",
+    "title": "Could we fix the climate crisis by 2050? This is what it would take",
+    "category": "Outdoors",
+    "published_at": "2027-01-01T07:00:13Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Could we fix the climate crisis by 2050? This is what it would take",
+        "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+        "publisher": "Guardian",
+        "category": "Outdoors",
+        "published_at": "2027-01-01T07:00:13Z",
+        "primary": false,
+        "excerpt": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find outImagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels. The planet is 1.6C hotter than in preindustrial times – less hospitable to human life than the present 1.4C but far safer than the ruinous 2.8C that current policies portend for the end of the century. With luck, we will have baked the Earth mildly enough to cool it back to 1.5C, the landmark target world leaders set at the Paris "
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "715ff12c77afefb1c564",
+    "title": "Meteor shower to light up sky",
+    "category": "Science",
+    "published_at": "2027-01-01T06:39:03Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Meteor shower to light up sky",
+        "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o",
+        "publisher": "BBC",
+        "category": "Science",
+        "published_at": "2027-01-01T06:39:03Z",
+        "primary": false,
+        "excerpt": "Meteor shower lights up sky"
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "424e2ddcd19abdd8df6d",
+    "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
+    "category": "U.S.",
+    "published_at": "2027-01-01T01:37:12Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
+        "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T01:37:12Z",
+        "primary": false,
+        "excerpt": "French President Emmanuel Macron said on Thursday that \"history will judge\" his 10 years in office and that it was \"the greatest honor\" of his life to serve France as he delivered his last New Year's Eve address to the nation as president."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2f897fde96f245d2454d",
+    "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+    "category": "U.S.",
+    "published_at": "2026-12-31T12:23:21Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+        "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-31T12:23:21Z",
+        "primary": false,
+        "excerpt": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "22aae91d0be7ed70c29c",
+    "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+    "category": "World",
+    "published_at": "2026-12-31T13:05:51Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+        "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-31T13:05:51Z",
+        "primary": false,
+        "excerpt": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leadersCabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crashRevelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row, former minister saysGet our daily political email, free app or daily news podcastThe Howard government lobbied the UN for Australia to lead military and policing operations in Timor-Leste during its 2006 political crisis, despite oppositio"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7069a4938bbb31e710c9",
+    "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+    "category": "U.S.",
+    "published_at": "2027-01-01T01:48:42Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+        "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T01:48:42Z",
+        "primary": false,
+        "excerpt": "President Donald Trump on Thursday directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist Party and that free speech experts say is a blatant violation of the First Amendment unlikely to withstand legal scrutiny."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "90d30977c887151432e4",
+    "title": "Why has the US banned Chinese cars?",
+    "category": "World",
+    "published_at": "2026-12-31T15:16:36Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Why has the US banned Chinese cars?",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-31T15:16:36Z",
+        "primary": false,
+        "excerpt": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "7ecc4af3fe66f2497bf3",
+    "title": "The year ahead: What the world can expect in 2027",
+    "category": "U.S.",
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "The year ahead: What the world can expect in 2027",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T05:00:00Z",
+        "primary": false,
+        "excerpt": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2e1d5bd27bfe0d7215a0",
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "category": "World",
+    "published_at": "2026-12-31T12:33:17Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2026-12-31T12:33:17Z",
+        "primary": false,
+        "excerpt": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "87ac257d8d153ce4b801",
+    "title": "Exercising to your own playlist is sound advice, research shows. Here's what works best",
+    "category": "U.S.",
+    "published_at": "2027-01-01T00:51:15Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Exercising to your own playlist is sound advice, research shows. Here's what works best",
+        "url": "https://www.pbs.org/newshour/health/exercising-to-your-own-playlist-is-sound-advice-research-shows-heres-what-works-best",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T00:51:15Z",
+        "primary": false,
+        "excerpt": "Weight rooms echo with piped-in rock 'n' roll and aerobics classes throb with picked-by-the-instructor club music, but research points to extra psychological and physiological effects when the person exercising sets their own playlist."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "514271ffce2e02bbecbb",
+    "title": "China accused of crackdown on unofficial Christian groups in 2026",
+    "category": "World",
+    "published_at": "2026-12-31T14:18:30Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "China accused of crackdown on unofficial Christian groups in 2026",
+        "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2026-12-31T14:18:30Z",
+        "primary": false,
+        "excerpt": "Guardian review of data from church and rights groups reveals raids and arrests across the countryChina has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained.As early as 6 January, Early Rain Covenant Church in south-western Sichuan province said its leaders had been detained in a coordinated operation. Every month this year there have been incidents that resulted in at least one detention, a Guardian review of rights groups’ reports suggests. Continu"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "19b32f594e167e500b32",
+    "title": "NSA issues rare public warning on AI's threat to digital security",
+    "category": "U.S.",
+    "published_at": "2026-12-31T23:55:39Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "NSA issues rare public warning on AI's threat to digital security",
+        "url": "https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T23:55:39Z",
+        "primary": false,
+        "excerpt": "The National Security Agency warns that advances in artificial intelligence could threaten the digital security that locks down services like online banking, messaging and web browsing. It has only added to the concern that the rapid advancements made by AI could be used to disrupt society. William Brangham discussed more with Anne Neuberger."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8047d01a5a546129e630",
+    "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+    "category": "U.S.",
+    "published_at": "2026-12-31T11:13:35Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2026-12-31T11:13:35Z",
+        "primary": false,
+        "excerpt": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0c9cc02ff0751970286d",
+    "title": "News Wrap: Torrential rains cause flooding in California",
+    "category": "U.S.",
+    "published_at": "2026-12-31T23:50:47Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "News Wrap: Torrential rains cause flooding in California",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-torrential-rains-cause-flooding-in-california",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T23:50:47Z",
+        "primary": false,
+        "excerpt": "In our news wrap Thursday, torrential rains and floodwaters turned some roads in California into waterways, President Trump signed a bill that bans Chinese vehicles from the U.S. for at least 15 years and Russia and Ukraine are accusing each other of violating the 48-hour New Year's truce."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4b918336228b37bfd638",
+    "title": "Federal funding changes threaten groups fighting housing discrimination",
+    "category": "U.S.",
+    "published_at": "2026-12-31T23:45:29Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Federal funding changes threaten groups fighting housing discrimination",
+        "url": "https://www.pbs.org/newshour/show/federal-funding-cuts-threaten-groups-fighting-housing-discrimination",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T23:45:29Z",
+        "primary": false,
+        "excerpt": "It's been nearly six decades since Congress passed the Fair Housing Act, outlawing housing discrimination on the basis of race, color, religion or national origin. Today, some of the community-based organizations charged with enforcing and educating around this landmark civil rights law are at risk of closing their doors because of changes in federal funding. Lisa Desjardins reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ad0972f26ca8bde0f762",
+    "title": "The growing problem of fabricated scientific research",
+    "category": "U.S.",
+    "published_at": "2026-12-31T23:40:11Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "The growing problem of fabricated scientific research",
+        "url": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T23:40:11Z",
+        "primary": false,
+        "excerpt": "In 2026, thousands of scientific papers were pulled after investigations found fabricated data. A report from the National Academies of Sciences noted that, according to one analysis, approximately 6% of publications are likely fake, and 15% have \"suspicious origins.\" William Brangham spoke with Brian Nosek, a University of Virginia professor and executive director of the Center for Open Science."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "2c3c4d8465cf36b9cb26",
+    "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+    "category": "U.S.",
+    "published_at": "2026-12-31T19:11:20Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+        "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2026-12-31T19:11:20Z",
+        "primary": false,
+        "excerpt": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "699f7eb67057f44137a8",
+    "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+    "category": "U.S.",
+    "published_at": "2027-01-01T05:00:10Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+        "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2027-01-01T05:00:10Z",
+        "primary": false,
+        "excerpt": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economyThe coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise.This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few f"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e656a85c9f6c986d8e4d",
+    "title": "Brown student finds healing in little paintings after campus shooting",
+    "category": "U.S.",
+    "published_at": "2026-12-31T23:35:14Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Brown student finds healing in little paintings after campus shooting",
+        "url": "https://www.pbs.org/newshour/show/brown-student-finds-healing-in-little-paintings-after-campus-shooting",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T23:35:14Z",
+        "primary": false,
+        "excerpt": "December marked one year since the shooting at Brown University that killed two students and injured nine. The campus community has been figuring out how to heal ever since. Ocean State Media's Isabella Jibilian talked to one undergraduate about how art gave her a way forward. It's part of our arts and culture series, CANVAS."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "add8eb6849a5561794e1",
+    "title": "Joe Burrow’s Bengals clinch AFC North as Ravens suffer another late collapse",
+    "category": "U.S.",
+    "published_at": "2027-01-01T04:57:47Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Joe Burrow’s Bengals clinch AFC North as Ravens suffer another late collapse",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2027-01-01T04:57:47Z",
+        "primary": false,
+        "excerpt": "Baltimore Ravens 30-37 Cincinnati Bengals (OT)MVP contender throws for 410 yards and four TDsBaltimore fumble with less than a minute to goJoe Burrow passed for 410 yards and four touchdowns, including an eight-yard score to Andrei Iosivas with 7:07 remaining in overtime, and the Cincinnati Bengals rallied for a 37-30 victory over the visiting Baltimore Ravens on Thursday night to clinch the AFC North division title.Ja’Marr Chase had 12 catches for 185 yards and three touchdowns for Cincinnati, who have won the North for the seventh time since the NFL realigned its divisions in 2002. Continue "
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4fba9f07f50f0469acd3",
+    "title": "Tony Plohetski and Geoff Bennett discuss making peace with parents on 'Settle In'",
+    "category": "U.S.",
+    "published_at": "2026-12-31T23:30:18Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Tony Plohetski and Geoff Bennett discuss making peace with parents on 'Settle In'",
+        "url": "https://www.pbs.org/newshour/show/tony-plohetski-and-geoff-bennett-discuss-making-peace-with-parents-on-settle-in",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T23:30:18Z",
+        "primary": false,
+        "excerpt": "Award-winning investigative journalist Tony Plohetski spent years estranged from his father after coming out as gay while in college. But rather than cut his father off, Plohetski spent the last year of his father's life interviewing him, a process he says brought him closer to a man he'd long struggled to understand. Plohetski joined Geoff Bennett for our podcast, \"Settle In.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e3736889f253443fe506",
+    "title": "The iconic images of 2026 – and the photojournalists who captured them",
+    "category": "U.S.",
+    "published_at": "2026-12-31T23:25:19Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "The iconic images of 2026 – and the photojournalists who captured them",
+        "url": "https://www.pbs.org/newshour/show/the-iconic-images-of-2026-and-the-photojournalists-who-captured-them",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T23:25:19Z",
+        "primary": false,
+        "excerpt": "As we close out 2026, we're looking back at some of the year's biggest stories through the lenses of photojournalists who helped capture them. From protests in Minneapolis to the war in Iran, the midterm elections and many major events in between. Here are four photographers in their own words."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f21204353b8698b084fa",
+    "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+    "category": "U.S.",
+    "published_at": "2026-12-31T20:53:04Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-31T20:53:04Z",
+        "primary": false,
+        "excerpt": "The National Capital Planning Commission held vote days before it loses Republican members in the new yearA key federal panel in Washington DC has approved a controversial plan pushed by Donald Trump to convert a historic public park and golf course into a championship-level golf course, despite the widespread objections of local residents.The 7-4 vote by the National Capital Planning Commission (NCPC) represents a major step for Trump’s proposal just days before Democrats take over Congress and gain the opportunity to change the composition of the commission. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "231afa34131488301e48",
+    "title": "The influential people we lost in 2026",
+    "category": "U.S.",
+    "published_at": "2026-12-31T23:10:16Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "The influential people we lost in 2026",
+        "url": "https://www.pbs.org/newshour/nation/the-influential-people-we-lost-in-2026",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T23:10:16Z",
+        "primary": false,
+        "excerpt": "Here is a roll call of some of the most famous and significant figures who died this year."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "687ed9d12de1c4164a75",
+    "title": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
+    "category": "U.S.",
+    "published_at": "2026-12-31T18:38:36Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-31T18:38:36Z",
+        "primary": false,
+        "excerpt": "Za’Darius Smith could miss next game after skirmishPearce has pending criminal case after February arrest23-year-old was charged in domestic violence incidentThe Atlanta Falcons released former first-round draft pick James Pearce Jr on Thursday.While the Falcons did ⁠not disclose a reason, NFL Network reported the move followed an altercation in practice with fellow pass rusher ⁠Za’Darius Smith. ESPN reported ⁠that Pearce ​and Smith fought again in the locker room, leaving Smith with an undisclosed injury. Smith’s availability reportedly ⁠is in question for Sunday’s game against the visiting N"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ea2d65ddedaca9127828",
+    "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+    "category": "U.S.",
+    "published_at": "2026-12-31T22:01:17Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+        "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2026-12-31T22:01:17Z",
+        "primary": false,
+        "excerpt": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "603c089e95e004527e75",
+    "title": "A look back on Trump's year in 2026 – video explainer",
+    "category": "U.S.",
+    "published_at": "2026-12-31T17:59:49Z",
+    "first_seen_at": "2027-01-01T08:18:15.719073Z",
+    "updated_at": "2027-01-01T08:18:15.719073Z",
+    "sources": [
+      {
+        "title": "A look back on Trump's year in 2026 – video explainer",
+        "url": "https://www.theguardian.com/us-news/video/2026/dec/31/a-look-back-on-trumps-year-in-2026-video-explainer",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2026-12-31T17:59:49Z",
+        "primary": false,
+        "excerpt": "Algae blooms, ballroom renovations and secret catering carts are a few of the notable moments that made up Trump's 2026. Fabiola Cineas, the Guardian's movement building reporter, breaks down some of the significant moments that defined the executive branch this year Continue reading..."
       }
     ],
     "tier": "brief",
