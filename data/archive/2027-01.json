@@ -1265,7 +1265,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "22d724466b2c34d3e2e4",
@@ -1292,7 +1293,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f331ec4f01609f6e52b3",
@@ -1319,7 +1321,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "25b689aedafcac41c2b6",
@@ -1346,7 +1349,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "debf34c55ee8b9ba35e1",
@@ -1373,7 +1377,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "be5d27ce6a5c2fbc1668",
@@ -1391,6 +1396,250 @@
         "published_at": "2027-01-01T16:00:23Z",
         "primary": false,
         "excerpt": "After a wave of election victories, including the mayor’s office, LA’s DSA chapter has emerged as a major political force, built on grassroots organizingAngela Gonzales-Torres was a barista at a Highland Park coffee shop when she got involved with the Los Angeles chapter of the Democratic Socialists of America (DSA) three years ago.In November, she was elected to Congress in a landslide after beating a five-term Democratic incumbent. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "779c0b76d8c561bd5467",
+    "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+    "category": "World",
+    "published_at": "2027-01-01T21:32:45Z",
+    "first_seen_at": "2027-01-01T23:37:06.658699Z",
+    "updated_at": "2027-01-01T23:37:06.658699Z",
+    "sources": [
+      {
+        "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-01T21:32:45Z",
+        "primary": false,
+        "excerpt": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death rowCalifornia’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death sentences.In November, in one of his final major acts in office, the Democrat announced that he was granting clemency to all 548 people in California’s prisons who have been condemned to execution, saying he was changing their sentences to life without the possibility of parole. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cd2e8374127ef3b123c1",
+    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+    "category": "World",
+    "published_at": "2027-01-01T23:06:33Z",
+    "first_seen_at": "2027-01-01T23:37:06.658699Z",
+    "updated_at": "2027-01-01T23:37:06.658699Z",
+    "sources": [
+      {
+        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2027-01-01T23:06:33Z",
+        "primary": false,
+        "excerpt": "The move came before reports in Iran of explosions in cities across the country on Friday night."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5694595192a53d21720f",
+    "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+    "category": "World",
+    "published_at": "2027-01-01T22:48:52Z",
+    "first_seen_at": "2027-01-01T23:37:06.658699Z",
+    "updated_at": "2027-01-01T23:37:06.658699Z",
+    "sources": [
+      {
+        "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+        "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-01T22:48:52Z",
+        "primary": false,
+        "excerpt": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activityDonald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported, as a flurry of diplomatic moves unfurled amid rising fears about renewed military action by the US.Axios reported earlier on Friday on Trump’s plans to convene another meeting on Iran, two days after he met with advisers to discuss potential strikes. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "53c2c71c03709291168e",
+    "title": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+    "category": "U.S.",
+    "published_at": "2027-01-01T22:42:56Z",
+    "first_seen_at": "2027-01-01T23:37:06.658699Z",
+    "updated_at": "2027-01-01T23:37:06.658699Z",
+    "sources": [
+      {
+        "title": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T22:42:56Z",
+        "primary": false,
+        "excerpt": "NPR's Ailsa Chang speaks with American University Professor William LeoGrande about the Trump administration's pressure on the Cuban economy and government through the years."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f1e31f1f3aacdb1c2097",
+    "title": "Trump's Cuba strikes come at the end of a whirlwind year on the global stage",
+    "category": "U.S.",
+    "published_at": "2027-01-01T21:33:54Z",
+    "first_seen_at": "2027-01-01T23:37:06.658699Z",
+    "updated_at": "2027-01-01T23:37:06.658699Z",
+    "sources": [
+      {
+        "title": "Trump's Cuba strikes come at the end of a whirlwind year on the global stage",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T21:33:54Z",
+        "primary": false,
+        "excerpt": "President Trump returned to office promising to stop foreign adventures and put America first, but his second term has increasingly been defined by the projection of U.S. military power abroad."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "4dc60b23c982852c0382",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "category": "U.S.",
+    "published_at": "2027-01-01T21:48:47Z",
+    "first_seen_at": "2027-01-01T23:37:06.658699Z",
+    "updated_at": "2027-01-01T23:37:06.658699Z",
+    "sources": [
+      {
+        "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2027-01-01T21:48:47Z",
+        "primary": false,
+        "excerpt": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f5626b0be85658ffb5c1",
+    "title": "Truck explosion in New York City injures eight people",
+    "category": "U.S.",
+    "published_at": "2027-01-01T20:38:39Z",
+    "first_seen_at": "2027-01-01T23:37:06.658699Z",
+    "updated_at": "2027-01-01T23:37:06.658699Z",
+    "sources": [
+      {
+        "title": "Truck explosion in New York City injures eight people",
+        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2027-01-01T20:38:39Z",
+        "primary": false,
+        "excerpt": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "13132512a7effa67b967",
+    "title": "Iranian state media reports explosions in Tehran and other cities as U.S.-Iran tensions ratchet up",
+    "category": "U.S.",
+    "published_at": "2027-01-01T23:16:01Z",
+    "first_seen_at": "2027-01-01T23:37:06.658699Z",
+    "updated_at": "2027-01-01T23:37:06.658699Z",
+    "sources": [
+      {
+        "title": "Iranian state media reports explosions in Tehran and other cities as U.S.-Iran tensions ratchet up",
+        "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T23:16:01Z",
+        "primary": false,
+        "excerpt": "The latest strikes could bring about a return to wide-scale fighting that could further threaten regional stability."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "36f964d330c24324e99e",
+    "title": "Newsom opts California into federal school choice program dividing Democrats",
+    "category": "U.S.",
+    "published_at": "2027-01-01T21:33:12Z",
+    "first_seen_at": "2027-01-01T23:37:06.658699Z",
+    "updated_at": "2027-01-01T23:37:06.658699Z",
+    "sources": [
+      {
+        "title": "Newsom opts California into federal school choice program dividing Democrats",
+        "url": "https://www.pbs.org/newshour/nation/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T21:33:12Z",
+        "primary": false,
+        "excerpt": "The Federal Scholarship Tax Credit is set to launch New Year's Day, establishing a taxpayer-funded incentive for families to choose private school or homeschooling in participating states."
       }
     ],
     "tier": "brief",
