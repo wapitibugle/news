@@ -530,7 +530,7 @@
         "excerpt": "Meteor shower lights up sky"
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -1433,7 +1433,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cd2e8374127ef3b123c1",
@@ -1460,7 +1461,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5694595192a53d21720f",
@@ -1487,7 +1489,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "53c2c71c03709291168e",
@@ -1514,7 +1517,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f1e31f1f3aacdb1c2097",
@@ -1541,7 +1545,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "4dc60b23c982852c0382",
@@ -1568,7 +1573,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f5626b0be85658ffb5c1",
@@ -1595,7 +1601,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "13132512a7effa67b967",
@@ -1622,7 +1629,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "36f964d330c24324e99e",
@@ -1640,6 +1648,952 @@
         "published_at": "2027-01-01T21:33:12Z",
         "primary": false,
         "excerpt": "The Federal Scholarship Tax Credit is set to launch New Year's Day, establishing a taxpayer-funded incentive for families to choose private school or homeschooling in participating states."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "51ea2b9fb6925cfc45f1",
+    "title": "Trump’s fresh attempt to wipe our Iran’s leadership appears to be a second stab at the same goal",
+    "category": "World",
+    "published_at": "2027-01-02T06:02:31Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Trump’s fresh attempt to wipe our Iran’s leadership appears to be a second stab at the same goal",
+        "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-02T06:02:31Z",
+        "primary": false,
+        "excerpt": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last yearIt bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre.Ten months after launching a war that he believed would herald the downfall of Tehran’s Islamic theocracy by killing off its leaders, Donald Trump is apparently taking a second stab at the same goal. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1aa798594fb5befa8839",
+    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "category": "U.S.",
+    "published_at": "2027-01-02T03:38:24Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+        "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-02T03:38:24Z",
+        "primary": false,
+        "excerpt": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "587d8c9d9d48a7bdb52d",
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "category": "U.S.",
+    "published_at": "2027-01-02T03:30:48Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2027-01-02T03:30:48Z",
+        "primary": false,
+        "excerpt": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1dfb4703b3d4d4f971ec",
+    "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+    "category": "World",
+    "published_at": "2027-01-02T03:52:06Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+        "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-02T03:52:06Z",
+        "primary": false,
+        "excerpt": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’Get our breaking news email, free app or daily news podcastThe Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “immediately halt their continued attacks on commercial shipping and infrastructure”.The United States president, Donald Trump, announced the latest strikes – a joint attack with Israel – on Saturday morning, Australian time, re-escalating the ongo"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "576a8301faa47eab70be",
+    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "category": "U.S.",
+    "published_at": "2027-01-02T03:28:53Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+        "publisher": "BBC",
+        "category": "U.S.",
+        "published_at": "2027-01-02T03:28:53Z",
+        "primary": false,
+        "excerpt": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8540bc570f5eb01f42a6",
+    "title": "APOD: 2027 January 2 – Galaxies in Space",
+    "category": "Science",
+    "published_at": "2027-01-02T05:05:00Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "APOD: 2027 January 2 – Galaxies in Space",
+        "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+        "publisher": "NASA",
+        "category": "Science",
+        "published_at": "2027-01-02T05:05:00Z",
+        "primary": true,
+        "excerpt": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b3b26a58a7c0e1dcc2e3",
+    "title": "The iPhone is turning 20: share your memories",
+    "category": "Technology",
+    "published_at": "2027-01-01T09:00:16Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "The iPhone is turning 20: share your memories",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+        "publisher": "Guardian",
+        "category": "Technology",
+        "published_at": "2027-01-01T09:00:16Z",
+        "primary": false,
+        "excerpt": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memoriesThe iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold since its launch – and it’s not unlikely that you’re using one to read this.To mark 20 years of the iPhone, we’d like to hear your memories. When did you get your first one? What impact did it have on you? Has your relationship with your phone changed over time? Share your pictures and stories below. Continue reading..."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "32a101c7259b972c49a1",
+    "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+    "category": "U.S.",
+    "published_at": "2027-01-01T19:56:35Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+        "url": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T19:56:35Z",
+        "primary": false,
+        "excerpt": "WEST PALM BEACH, Florida (AP) — Mike Waltz wasn't President Donald Trump's official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration. Facing global uproar over Trump's military strikes on Cuba, Waltz took the floor at a United Nations Security Council meeting to counterpunch critics and joust with Cuban officials. Later in television interviews, he echoed Trump's rationale in arguing that Cuba is a national security threat to the..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "475c8d830b044a29829f",
+    "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+    "category": "World",
+    "published_at": "2027-01-02T02:24:40Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-02T02:24:40Z",
+        "primary": false,
+        "excerpt": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rantMiddle East crisis – latest updatesThey used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness.Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words – 56 of which were entirely in capital letters – and three exclamation marks. Cont"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e537754688db1c0e1193",
+    "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+    "category": "World",
+    "published_at": "2027-01-02T02:14:50Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+        "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-02T02:14:50Z",
+        "primary": false,
+        "excerpt": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and MashhadMiddle East crisis liveThe US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting reprisal attacks launched by Tehran at Israel and America’s gulf allies.Donald Trump confirmed the new offensive on social media. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "445baa2ea7a7d41590ef",
+    "title": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
+    "category": "U.S.",
+    "published_at": "2027-01-01T10:00:00Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
+        "url": "https://www.propublica.org/article/death-penalty-future-florida-california",
+        "publisher": "ProPublica",
+        "category": "U.S.",
+        "published_at": "2027-01-01T10:00:00Z",
+        "primary": false,
+        "excerpt": "The post Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row? appeared first on ProPublica."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1899df86b0560094c242",
+    "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+    "category": "World",
+    "published_at": "2027-01-02T00:30:16Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+        "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-02T00:30:16Z",
+        "primary": false,
+        "excerpt": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’Middle East crisis – latest updatesReaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a months-long pause in the 10-month-old conflict.Hakeem Jeffries, the incoming House speaker, vowed that congressional Democrats “will advance binding legislation to end the reckless and costly war of choice in Iran” early next week, as Democrats take control of both the US House and Se"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "e5a8a75596f2a5297920",
+    "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+    "category": "U.S.",
+    "published_at": "2027-01-02T02:25:34Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+        "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-02T02:25:34Z",
+        "primary": false,
+        "excerpt": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "48e395a5ec3617ac1c56",
+    "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+    "category": "World",
+    "published_at": "2027-01-01T13:26:36Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+        "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-01T13:26:36Z",
+        "primary": false,
+        "excerpt": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people”.The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in Ru"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "df62cb051e5874202468",
+    "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+    "category": "U.S.",
+    "published_at": "2027-01-02T01:13:46Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-02T01:13:46Z",
+        "primary": false,
+        "excerpt": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "90ed4c59c735425e9176",
+    "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+    "category": "U.S.",
+    "published_at": "2027-01-01T23:56:36Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+        "url": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T23:56:36Z",
+        "primary": false,
+        "excerpt": "President Trump said the U.S. launched a new \"missile, aerial and drone attack\" in Iran on Friday. An Iranian news agency reports there were three explosions heard in Mashhad, Iran. Other reports indicated there were several explosions heard in central Tehran. William Brangham discussed the latest with former State Department official Alan Eyre, who focused on Iran."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "32148a5dfc904254952d",
+    "title": "The U.S. and Israel have launched new strikes against Iran",
+    "category": "U.S.",
+    "published_at": "2027-01-01T23:48:46Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "The U.S. and Israel have launched new strikes against Iran",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T23:48:46Z",
+        "primary": false,
+        "excerpt": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "ab775f4d50e240415ea1",
+    "title": "Storm system brings flooding, tornadoes to Southern California",
+    "category": "U.S.",
+    "published_at": "2027-01-01T23:55:56Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Storm system brings flooding, tornadoes to Southern California",
+        "url": "https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T23:55:56Z",
+        "primary": false,
+        "excerpt": "Californians are starting the New Year with another powerful winter storm, continuing a pattern of weather that's drenched the coast, caused flooding inland and buried its mountains in snow. William Brangham reports."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "334c7a56249922f744d5",
+    "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+    "category": "U.S.",
+    "published_at": "2027-01-01T17:24:12Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T17:24:12Z",
+        "primary": false,
+        "excerpt": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3c5ff7bc8695fe786891",
+    "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+    "category": "U.S.",
+    "published_at": "2027-01-01T23:50:08Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+        "url": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T23:50:08Z",
+        "primary": false,
+        "excerpt": "In our news wrap Friday, U.S. intelligence agencies told Congress that Cuba has been increasing its drone capabilities but stopped short of calling that threat imminent, a new smoking ban went into effect in the U.K. that is meant to prevent future generations from picking up the habit and health officials in Gaza say at least 18 people were killed by Israeli strikes."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "5a4cfc530c4774f03134",
+    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+    "category": "U.S.",
+    "published_at": "2027-01-01T12:23:19Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+        "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T12:23:19Z",
+        "primary": false,
+        "excerpt": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "8a06e8d29fae6e53de4e",
+    "title": "Congress gets generational makeover as new members take office",
+    "category": "U.S.",
+    "published_at": "2027-01-01T23:40:29Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Congress gets generational makeover as new members take office",
+        "url": "https://www.pbs.org/newshour/show/congress-gets-generational-makeover-as-new-members-take-office",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T23:40:29Z",
+        "primary": false,
+        "excerpt": "When the new Congress convenes this Sunday, it will put Democrats in charge of both chambers and also bring sweeping generational change. Lisa Desjardins reports on who's coming, who's leaving, and what it could mean for how Washington works."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "740fa1b6f57a3617ced6",
+    "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+    "category": "U.S.",
+    "published_at": "2027-01-01T11:50:49Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+        "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T11:50:49Z",
+        "primary": false,
+        "excerpt": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "b58549e500104e24f8f2",
+    "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
+    "category": "U.S.",
+    "published_at": "2027-01-01T23:35:02Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
+        "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T23:35:02Z",
+        "primary": false,
+        "excerpt": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including the U.S. launching new attacks in Iran, the Trump administration's explanation for the strikes in Cuba and the presidential ambitions of Marco Rubio and JD Vance."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "0d20f683c8e743da24f1",
+    "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+    "category": "U.S.",
+    "published_at": "2027-01-01T09:17:40Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T09:17:40Z",
+        "primary": false,
+        "excerpt": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "508870bd60eb1f8ce73a",
+    "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+    "category": "U.S.",
+    "published_at": "2027-01-02T00:17:54Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2027-01-02T00:17:54Z",
+        "primary": false,
+        "excerpt": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airportA JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said.Passengers aboard the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood international airport, the Federal Aviation Administration said. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "c9c638fdf753f9efba0e",
+    "title": "Federal panel rushes to approve projects in Trump's Washington makeover",
+    "category": "U.S.",
+    "published_at": "2027-01-01T23:30:12Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Federal panel rushes to approve projects in Trump's Washington makeover",
+        "url": "https://www.pbs.org/newshour/show/federal-panel-rushes-to-approve-projects-in-trumps-washington-makeover",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T23:30:12Z",
+        "primary": false,
+        "excerpt": "President Trump's ambitious plan to redesign Washington is moving forward after a federal planning commission voted on several major construction proposals during an unusual New Year's Eve meeting. The commission rushed the votes ahead of the new Democratic Congress. John Yang discussed more with Emily Badger of The New York Times."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1e2097fb0719656c7536",
+    "title": "New year, new chapter",
+    "category": "U.S.",
+    "published_at": "2027-01-01T09:17:05Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "New year, new chapter",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T09:17:05Z",
+        "primary": false,
+        "excerpt": "On this New Year's Day, StoryCorps presents two stories about beginnings."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f23ecd20177702a5af96",
+    "title": "Balcony solar panels offer a new way to cut utility bills",
+    "category": "U.S.",
+    "published_at": "2027-01-01T23:25:52Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Balcony solar panels offer a new way to cut utility bills",
+        "url": "https://www.pbs.org/newshour/show/balcony-solar-panels-offer-a-new-way-to-cut-utility-bills",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T23:25:52Z",
+        "primary": false,
+        "excerpt": "This year, new laws in several states will make it easier for residents to add small solar panels to their homes and potentially lower their energy bills. Since 2020, residential energy prices have surged by 30% in the U.S. As many are looking to cut costs, special correspondent Ben Tracy of Climate Central introduces us to \"balcony solar,\" a way consumers are flexing their power."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cb781c37d52e7f5f7242",
+    "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+    "category": "U.S.",
+    "published_at": "2027-01-01T21:54:17Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2027-01-01T21:54:17Z",
+        "primary": false,
+        "excerpt": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer.Evers’s action means that Brendan Dassey will enter extended supervision outside prison in 2036, rather than having to wait until 2048 – an additional 12 years – even to become eligible. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f6ac8c208bf82b50a2d5",
+    "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+    "category": "U.S.",
+    "published_at": "2027-01-01T09:16:06Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-01T09:16:06Z",
+        "primary": false,
+        "excerpt": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "d09ea14f6dcc1e93514f",
+    "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+    "category": "U.S.",
+    "published_at": "2027-01-01T21:20:29Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2027-01-01T21:20:29Z",
+        "primary": false,
+        "excerpt": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New YorkFive people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York city.The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second Avenues. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "3ed7820958ef9338218c",
+    "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+    "category": "U.S.",
+    "published_at": "2027-01-01T20:38:24Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+        "url": "https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T20:38:24Z",
+        "primary": false,
+        "excerpt": "About 1,500 projects nationwide are left undone, including work to fix roads, trails and water systems at such iconic parks as Yellowstone, Yosemite and the Grand Canyon."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "00851c201834fbb069fc",
+    "title": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
+    "category": "U.S.",
+    "published_at": "2027-01-01T20:25:52Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
+        "url": "https://www.pbs.org/newshour/arts/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-01T20:25:52Z",
+        "primary": false,
+        "excerpt": "Louie Pérez, a founding member of the Grammy-winning Chicano rockers Los Lobos, whose songwriting, drumming and guitar work helped lead the band's rise from East Los Angeles to international acclaim, has died at age 73."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "514b3e2c65cee930f21b",
+    "title": "California starts new year drenched by powerful winter storm",
+    "category": "U.S.",
+    "published_at": "2027-01-01T19:29:08Z",
+    "first_seen_at": "2027-01-02T06:12:30.179289Z",
+    "updated_at": "2027-01-02T06:12:30.179289Z",
+    "sources": [
+      {
+        "title": "California starts new year drenched by powerful winter storm",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+        "publisher": "Guardian",
+        "category": "U.S.",
+        "published_at": "2027-01-01T19:29:08Z",
+        "primary": false,
+        "excerpt": "Rain expected to last through much of Friday after brief respite following three days of thunderstormsAnother powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches.Thunder roared across Los Angeles, and meteorologists predicted rainfall of up to 2in (5cm) an hour for some areas. Cars were submerged in rising water, power lines were down, and mudslides closed canyon routes near Malibu. The sidewalk s"
       }
     ],
     "tier": "brief",
