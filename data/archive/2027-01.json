@@ -353,7 +353,7 @@
         "excerpt": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -381,7 +381,7 @@
         "excerpt": "This week’s best wildlife photographs from around the world Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -474,7 +474,7 @@
         "excerpt": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -502,7 +502,7 @@
         "excerpt": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find outImagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels. The planet is 1.6C hotter than in preindustrial times – less hospitable to human life than the present 1.4C but far safer than the ruinous 2.8C that current policies portend for the end of the century. With luck, we will have baked the Earth mildly enough to cool it back to 1.5C, the landmark target world leaders set at the Paris "
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
@@ -1685,7 +1685,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1aa798594fb5befa8839",
@@ -1712,7 +1713,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "587d8c9d9d48a7bdb52d",
@@ -1739,7 +1741,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1dfb4703b3d4d4f971ec",
@@ -1766,7 +1769,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "576a8301faa47eab70be",
@@ -1793,7 +1797,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8540bc570f5eb01f42a6",
@@ -1813,14 +1818,15 @@
         "excerpt": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]"
       }
     ],
-    "tier": "brief",
+    "tier": "second",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b3b26a58a7c0e1dcc2e3",
@@ -1840,14 +1846,15 @@
         "excerpt": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memoriesThe iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold since its launch – and it’s not unlikely that you’re using one to read this.To mark 20 years of the iPhone, we’d like to hear your memories. When did you get your first one? What impact did it have on you? Has your relationship with your phone changed over time? Share your pictures and stories below. Continue reading..."
       }
     ],
-    "tier": "second",
+    "tier": "brief",
     "verification": "source-reported",
     "claims": [],
     "ai_editor": {},
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "32a101c7259b972c49a1",
@@ -1874,7 +1881,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "475c8d830b044a29829f",
@@ -1901,7 +1909,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e537754688db1c0e1193",
@@ -1928,7 +1937,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "445baa2ea7a7d41590ef",
@@ -1955,7 +1965,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1899df86b0560094c242",
@@ -1982,7 +1993,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "e5a8a75596f2a5297920",
@@ -2009,7 +2021,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "48e395a5ec3617ac1c56",
@@ -2036,7 +2049,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "df62cb051e5874202468",
@@ -2063,7 +2077,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "90ed4c59c735425e9176",
@@ -2090,7 +2105,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "32148a5dfc904254952d",
@@ -2117,7 +2133,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "ab775f4d50e240415ea1",
@@ -2144,7 +2161,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "334c7a56249922f744d5",
@@ -2171,7 +2189,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3c5ff7bc8695fe786891",
@@ -2198,7 +2217,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "5a4cfc530c4774f03134",
@@ -2225,7 +2245,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "8a06e8d29fae6e53de4e",
@@ -2252,7 +2273,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "740fa1b6f57a3617ced6",
@@ -2279,7 +2301,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "b58549e500104e24f8f2",
@@ -2306,7 +2329,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "0d20f683c8e743da24f1",
@@ -2333,7 +2357,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "508870bd60eb1f8ce73a",
@@ -2360,7 +2385,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "c9c638fdf753f9efba0e",
@@ -2387,7 +2413,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1e2097fb0719656c7536",
@@ -2414,7 +2441,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f23ecd20177702a5af96",
@@ -2441,7 +2469,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cb781c37d52e7f5f7242",
@@ -2468,7 +2497,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f6ac8c208bf82b50a2d5",
@@ -2495,7 +2525,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "d09ea14f6dcc1e93514f",
@@ -2522,7 +2553,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "3ed7820958ef9338218c",
@@ -2549,7 +2581,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "00851c201834fbb069fc",
@@ -2576,7 +2609,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "514b3e2c65cee930f21b",
@@ -2594,6 +2628,223 @@
         "published_at": "2027-01-01T19:29:08Z",
         "primary": false,
         "excerpt": "Rain expected to last through much of Friday after brief respite following three days of thunderstormsAnother powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches.Thunder roared across Los Angeles, and meteorologists predicted rainfall of up to 2in (5cm) an hour for some areas. Cars were submerged in rising water, power lines were down, and mudslides closed canyon routes near Malibu. The sidewalk s"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "45992f77abd87d4d90ce",
+    "title": "FDA approves a record 61 novel drugs in 2026, from cancer to weight loss",
+    "category": "Health",
+    "published_at": "2027-01-02T12:40:28Z",
+    "first_seen_at": "2027-01-02T13:44:02.378046Z",
+    "updated_at": "2027-01-02T13:44:02.378046Z",
+    "sources": [
+      {
+        "title": "FDA approves a record 61 novel drugs in 2026, from cancer to weight loss",
+        "url": "https://www.npr.org/2027/01/02/nx-s1-6095446/fda-approves-a-record-61-novel-drugs-in-2026-from-cancer-to-weight-loss",
+        "publisher": "NPR",
+        "category": "Health",
+        "published_at": "2027-01-02T12:40:28Z",
+        "primary": false,
+        "excerpt": "The Food and Drug Administration approved more novel drugs in 2026 than any other year: 61. These are new molecular entities that span cancer treatments, weight loss drugs and rare diseases."
+      }
+    ],
+    "tier": "second",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "f7475aced7f12fc50222",
+    "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+    "category": "World",
+    "published_at": "2027-01-02T13:15:23Z",
+    "first_seen_at": "2027-01-02T13:44:02.378046Z",
+    "updated_at": "2027-01-02T13:44:02.378046Z",
+    "sources": [
+      {
+        "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+        "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-02T13:15:23Z",
+        "primary": false,
+        "excerpt": "Declassified documents fail to provide substantial evidence to support claims US president had ‘an absolute duty to act’US and Israel attack Iran – latest updatesA batch of declassified intelligence documents published on the White House website do not provide substantial evidence to support claims by the US president, Donald Trump, that he had “an absolute duty to act” against Iran.The Trump administration declassified intelligence documents to back up its assertions that Iran was developing chemical or biological weapons and plotting to assassinate the US president and other officials. Conti"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "cf444bc9b09db23362be",
+    "title": "How fresh attacks on Iran by US and Israel have unfolded",
+    "category": "World",
+    "published_at": "2027-01-02T11:15:04Z",
+    "first_seen_at": "2027-01-02T13:44:02.378046Z",
+    "updated_at": "2027-01-02T13:44:02.378046Z",
+    "sources": [
+      {
+        "title": "How fresh attacks on Iran by US and Israel have unfolded",
+        "url": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+        "publisher": "BBC",
+        "category": "World",
+        "published_at": "2027-01-02T11:15:04Z",
+        "primary": false,
+        "excerpt": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "18a07f5c2553bbdeb70b",
+    "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+    "category": "World",
+    "published_at": "2027-01-02T12:46:06Z",
+    "first_seen_at": "2027-01-02T13:44:02.378046Z",
+    "updated_at": "2027-01-02T13:44:02.378046Z",
+    "sources": [
+      {
+        "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+        "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-02T12:46:06Z",
+        "primary": false,
+        "excerpt": "British leader reiterated need for ‘meaningful diplomacy’ and ‘restraint’ in call with US president, No 10 saysUS and Israel attack Iran – latest updatesFull reportAndy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone call before renewed US military action in Iran.The British prime minister’s appeal for “restraint” went unheeded, with the US president confirming on Saturday morning that joint action with Israel had resumed. Continue reading..."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "1b449dbb955a55167be9",
+    "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+    "category": "World",
+    "published_at": "2027-01-02T12:00:49Z",
+    "first_seen_at": "2027-01-02T13:44:02.378046Z",
+    "updated_at": "2027-01-02T13:44:02.378046Z",
+    "sources": [
+      {
+        "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+        "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-02T12:00:49Z",
+        "primary": false,
+        "excerpt": "The US leader has targeted an Iranian military only strengthened by previous attacks, and put Gulf states at risk againUS-Israel attacks on Iran – latest updatesFull report: US and Israel launch airstrikes against IranAs Donald Trump launched his third attempt in 19 months to wipe out Iran’s leadership, he likened the entire Islamic Revolutionary Guards Corps to a cancer that had to be eradicated.Judging by the lengthy list of those targeted, the aim was to remove the entire top echelon of Iran’s military leadership in the belief it is their ideology, and central role in Iranian politics, that"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "392e27c0506f24e2149f",
+    "title": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+    "category": "World",
+    "published_at": "2027-01-02T12:00:48Z",
+    "first_seen_at": "2027-01-02T13:44:02.378046Z",
+    "updated_at": "2027-01-02T13:44:02.378046Z",
+    "sources": [
+      {
+        "title": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+        "url": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-02T12:00:48Z",
+        "primary": false,
+        "excerpt": "Adam Hamawy, who hopes to lead delegation to Gaza, to use oversight powers to test whether US transfers are legalAdam Hamawy, the army combat surgeon who treated wounded children in Gaza before winning a House seat in New Jersey, says he intends to use Congress’s oversight powers to test whether US weapons transfers to Israel comply with US and international law – and hopes to lead a congressional delegation into the Gaza Strip itself.In an interview with the Guardian weeks before he is sworn in, Hamawy said Benjamin Netanyahu’s removal as Israel’s prime minister was “an opportunity” but would"
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "192e88199d552735f086",
+    "title": "Trump to hold news conference on renewed attacks on Iran",
+    "category": "U.S.",
+    "published_at": "2027-01-02T13:06:16Z",
+    "first_seen_at": "2027-01-02T13:44:02.378046Z",
+    "updated_at": "2027-01-02T13:44:02.378046Z",
+    "sources": [
+      {
+        "title": "Trump to hold news conference on renewed attacks on Iran",
+        "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+        "publisher": "NPR",
+        "category": "U.S.",
+        "published_at": "2027-01-02T13:06:16Z",
+        "primary": false,
+        "excerpt": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress."
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "fa7ad11802498dd75243",
+    "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+    "category": "U.S.",
+    "published_at": "2027-01-02T13:39:22Z",
+    "first_seen_at": "2027-01-02T13:44:02.378046Z",
+    "updated_at": "2027-01-02T13:44:02.378046Z",
+    "sources": [
+      {
+        "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+        "url": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+        "publisher": "PBS",
+        "category": "U.S.",
+        "published_at": "2027-01-02T13:39:22Z",
+        "primary": false,
+        "excerpt": "President Donald Trump partially justified a return to major military operations against Iran on Friday by accusing Tehran of undertaking \"a rapid development of chemical weapons\" and having plans to use \"aerosolized fentanyl over large population centers.\""
       }
     ],
     "tier": "brief",
