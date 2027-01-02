@@ -2665,7 +2665,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "f7475aced7f12fc50222",
@@ -2692,7 +2693,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "cf444bc9b09db23362be",
@@ -2719,7 +2721,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "18a07f5c2553bbdeb70b",
@@ -2746,7 +2749,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "1b449dbb955a55167be9",
@@ -2773,7 +2777,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "392e27c0506f24e2149f",
@@ -2800,7 +2805,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "192e88199d552735f086",
@@ -2827,7 +2833,8 @@
     "withdrawn": false,
     "correction": "",
     "context": "",
-    "scientific_assessment": ""
+    "scientific_assessment": "",
+    "editorial_excluded": false
   },
   {
     "id": "fa7ad11802498dd75243",
@@ -2845,6 +2852,61 @@
         "published_at": "2027-01-02T13:39:22Z",
         "primary": false,
         "excerpt": "President Donald Trump partially justified a return to major military operations against Iran on Friday by accusing Tehran of undertaking \"a rapid development of chemical weapons\" and having plans to use \"aerosolized fentanyl over large population centers.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": "",
+    "editorial_excluded": false
+  },
+  {
+    "id": "9a000e0cf03bb298aba5",
+    "title": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
+    "category": "Elections",
+    "published_at": "2027-01-02T18:09:31Z",
+    "first_seen_at": "2027-01-02T19:26:44.132581Z",
+    "updated_at": "2027-01-02T19:26:44.132581Z",
+    "sources": [
+      {
+        "title": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
+        "url": "https://www.pbs.org/newshour/politics/gov-deb-haaland-takes-office-with-focus-on-affordability-after-historic-new-mexico-election",
+        "publisher": "PBS",
+        "category": "Elections",
+        "published_at": "2027-01-02T18:09:31Z",
+        "primary": false,
+        "excerpt": "Deb Haaland was sworn into office Friday as New Mexico's governor, making history as the first Native American woman to lead a U.S. state and promising to put \"money back into people's pockets in every way we can.\""
+      }
+    ],
+    "tier": "brief",
+    "verification": "source-reported",
+    "claims": [],
+    "ai_editor": {},
+    "withdrawn": false,
+    "correction": "",
+    "context": "",
+    "scientific_assessment": ""
+  },
+  {
+    "id": "bbc2e9c6ad9c099d2d83",
+    "title": "Trump says Iran’s supreme leader Mojtaba Khamenei killed in airstrikes",
+    "category": "World",
+    "published_at": "2027-01-02T18:52:06Z",
+    "first_seen_at": "2027-01-02T19:26:44.132581Z",
+    "updated_at": "2027-01-02T19:26:44.132581Z",
+    "sources": [
+      {
+        "title": "Trump says Iran’s supreme leader Mojtaba Khamenei killed in airstrikes",
+        "url": "https://www.theguardian.com/world/2027/jan/02/trump-says-irans-supreme-leader-mojtaba-khamenei-killed-in-airstrikes",
+        "publisher": "Guardian",
+        "category": "World",
+        "published_at": "2027-01-02T18:52:06Z",
+        "primary": false,
+        "excerpt": "US president claims ayatollah died ‘along with numerous of his highest ranking Generals’ after renewed campaignIran’s supreme leader, Ayatollah Mojtaba Khamenei, was killed on the first day of the most wide-ranging and intense campaign of airstrikes in the 10-month-old war, Donald Trump said on Saturday,Khamenei died “along with numerous of his highest ranking Generals”, Trump said in a post on social media, describing the assassination as “a colossal Military Victory, and a WIN for the World. It is, by far, the Biggest, and Most Important, Moment of the War.” Continue reading..."
       }
     ],
     "tier": "brief",
